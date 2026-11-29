@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-29",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "ASI完成3.25亿美元C轮融资，估值30亿美元，助力美国AI发展",
+      "link": "https://www.asi.com/company",
+      "snippet": "ASI以30亿美元估值获3.25亿美元C轮融资，用于强化美国AI基础设施与算力布局。",
+      "raw_snippet": "ASI secures $325M Series C at $3B valuation to power America’s critical infrastructure with AI.\n\nASI office, Boston, MA\n\nHQ\n\nBoston  \nMA\n\nASI builds AI systems that orchestrate physical assets across the most critical industries: air traffic control, joint combat operations, energy grids, and global logistics. Where the consequences are real and the margin is zero, ASI is the engine underneath.\n\nWe are building the intelligence that runs the physical world. [...] The frontier of intelligence will not stop at language.\n\nMost recent progress in AI has come from systems that understand, generate, and reason over words. That changed how people interact with computers. But the most important decisions do not happen in documents or chat windows. They happen in the physical world, in transportation networks, energy grids, and military operations.\n\nWe build intelligent systems that orchestrate the physical world. [...] ASI awarded $875 million multi-year software and AI contract by FAA.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "英国知识产权局（UK IPO）发布AI透明度声明",
+      "link": "https://casrai.org/news/uk-ipo-artificial-intelligence-transparency-statement-patent-examination-2026",
+      "snippet": "声明要求AI相关程序或服务在部署前满足透明度与问责要求，推动可信AI治理。",
+      "raw_snippet": "The statement mandates that before any artificial intelligence tool is deployed, the IPO must conduct risk assessments evaluating data protection implications, model bias, and potential impacts on rights holders. All data processing must comply with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018. Where external vendors supply software, tools must satisfy Crown Commercial Service procurement standards, including explainability and data-residency obligations. [...] - UK Intellectual Property Office: IPO Artificial Intelligence Transparency Statement, checked 2026-11-28\n- Central Digital and Data Office and Department for Science, Innovation and Technology: Algorithmic Transparency Recording Standard Hub, checked 2026-11-28\n- World Intellectual Property Organization: IPOs initiatives, checked 2026-11-28\n- Patent Lawyer Magazine: UKIPO changes AI patent examination practice following Supreme Court ruling, checked 2026-11-28 [...] The disclosure also fulfills public-sector governance mandates established by the Central Digital and Data Office and the Department for Science, Innovation and Technology. Specifically, the IPO committed to recording algorithmic systems under the official Algorithmic Transparency Recording Standard Hub, which requires government bodies to publish standardized records detailing algorithm architecture, training data provenance, and risk mitigations.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "25亿美元C轮融资，估值30亿美元，助力美国AI发展",
+      "link": "https://www.eventbrite.com/e/vanguard-capital-smb-valuation-ai-strategy-roundtable-tickets-2004640512737",
+      "snippet": "ASI以30亿美元估值获3.25亿美元C轮融资，用于强化美国AI基础设施与算力布局。",
+      "raw_snippet": "Title: Vanguard Capital: SMB Valuation AI Strategy Roundtable Tickets, Saturday, November 28  •  6 PM - 9 PM | Eventbrite\nVanguard Capital: SMB Valuation AI Strategy Roundtable. # Vanguard Capital: SMB Valuation AI Strategy Roundtable. Vanguard Capital hosts an in-person roundtable on AI strategy for SMB valuation. ## Event details. Join a small executive table for an educational discussion on how privately held small and midsize businesses can approach valuation, financial readiness, operational diligence, and AI-assisted analysis. Rather than treating valuation as a single number, participants will examine how assumptions around cash flow, customer concentration, recurring revenue, operating risk, working capital, management dependency, and business resilience can influence different valuation scenarios. A Lead Valuation Analyst and Executive Host will remain on-site throughout the evening to manage QR check-in, facilitate the discussion, guide the working exercises, and maintain clear boundaries between educational analysis and individualized financial recommendations. The session also explores responsible uses of AI in diligence workflows—including document organization, scenario comparison, anomaly identification, summarization, and structured questioning. AI-generated output is not treated as an independent valuation, investment recommendation, or substitute for qualified professional review. Participants use hypothetical, anonymized, or appropriately sanitized information. Confidential financial records, customer information, passwords, private deal documents, proprietary datasets, or other sensitive material should not be entered into shared AI exercises. The evening includes a seasonal three-course dinner, dessert, espresso, coffee, tea, botanical sparkling beverages, and other non-alcoholic refreshments. This is an educational executive roundtable. It is not a securities offering, fundraising event, broker introduction service, investment solicitation, or guarantee of financing, valuation, transaction, or investment outcomes. ## Good to know. Refunds up to 7 days before event. ### Location. ### Community Tavern. ## More events from NORTHSTAR BUSINESS LAB. ### Discover more events from NORTHSTAR BUSINESS LAB, from Business to other experiences you might love. ## You might also like... ### Browse more events with different dates, prices, and formats to find your next great experience. ## Still looking for the right event? ### Explore all events in Chicago and filter by date, category, and more to find the perfect fit. ### Use Eventbrite. ### Plan Events. ### Find Events. ### Connect with Us.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "SVA：并购后整合咨询与Claude 11月AI新品盘点",
+      "link": "https://www.sva.com/solution/post-merger-integration",
+      "snippet": "文章梳理Claude在11月的更新，包括新AI模型、七种Artifact类型等关键进展。",
+      "raw_snippet": "### Claude's Busy November: New AI Models, Seven Artifact Types, and a Meeting Assistant\n\n→Claude's Busy November: New AI Models, Seven Artifact Types, and a Meeting Assistant\n\nMergers and acquisitions are among the most complex and high-stakes moments in an organization’s lifecycle. While financial and legal diligence are critical, many deals struggle after closing due to unclear processes, misaligned operating models, and insufficient attention to people and change. [...] We believe speed and care are not mutually exclusive. Clear communication, documented processes, and thoughtful change management enable both.\n\nBoth. Successful M&A requires operational clarity and human-centered change. We intentionally address both dimensions together.\n\nM&A work often integrates Strategic Alignment, Operating Model Design, Systems & Data Strategy, Program Management, and Change Management. [...] SVA’s Post-Merger Integration offering helps organizations, whether acquiring or being acquired, navigate the full M&A journey with structure, transparency, and care. We support you in documenting processes, aligning operating models, and guiding people through change so the transaction delivers on its intended value.\n\nOur approach ensures integration is not only efficient, but humane, helping employees feel informed, supported, and part of the future being built.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "人工智能/计算机科学：AI、机器人与无线网络",
+      "link": "https://cs.kaust.edu.sa/topics/artificial-intelligence",
+      "snippet": "研究范畴涵盖人工智能、机器人、无线网络和通信技术等交叉方向。",
+      "raw_snippet": "artificial intelligence robotics wireless networks communications\n\n### Silvio Giancola\n\nComputer Vision artificial intelligence Technology Transfer Deep learning 3D understanding Sports start-up robotics\n\n### Shahad Qathan, Computer Science\")\n\nartificial intelligence machine learning Deep learning bioinformatics\n\n### Sarah Alghamdi, Computer Science\")\n\nartificial intelligence statistical methods genomics healthcare\n\n### Sara Rojas Martinez [...] personalized recommendations machine learning artificial intelligence Generative Adversarial Networks\n\n### Lia Coleman\n\nartificial intelligence Computer Vision\n\n### Klemens Katterbauer\n\n4D seismic EM History Matching sustainability Energy Transition artificial intelligence Oil and Gas Formation Evaluation robotics software development edge computing\n\n### Khalil Allouch\n\nsatellite communication artificial intelligence\n\n### Kexin Niu, Bioengineering\")\n\nbioinformatics artificial intelligence [...] Computer Vision image processing artificial intelligence\n\n### Sakhaa Alsaedi, Computer Science\")\n\nartificial intelligence machine learning\n\n### Safa Khemiri\n\nwireless communication artificial intelligence\n\n### Runar Reve, Bio-Ontology Research Group\")\n\ngenome artificial intelligence\n\n### Robert Hoehndorf\n\nartificial intelligence bioinformatics biomedical data knowledge representation Neuro-Symbolic AI neuro-symbolic methods\n\n### Qizhou Wang",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "Reflection AI CEO谈美国如何在开源AI上超越中国",
+      "link": "https://www.fastcompany.com/91648657/reflection-ais-ceo-on-how-america-can-beat-china-at-open-source-ai",
+      "snippet": "Reflection AI被视为西方抗衡中国的开源AI代表，CEO阐释竞争路径与技术策略。",
+      "raw_snippet": "Reflection AI has quickly become the West’s best hope to rival China on open-source AI. Misha Laskin, its cofounder and CEO, joins Rapid Response shortly after the release of Beam, Reflection’s first open-weight model, to explain why he sees open models as a way to own intelligence rather than rent it. Plus, Laskin makes the national security case for American models that win on merit, and where Nvidia chips fit into the race with China. [...] The intelligence market is a lot more nascent than the real estate market. Artificial intelligence started off in rental because that is the easiest way to consume intelligence. You just take it off the shelf and run with it. For enterprises, startups, and government agencies, as they get large in their consumption of AI, there are often reasons to start considering open models for certain workloads. Typically, if you’re consuming, let’s say, $100 million or more a year in closed models, there [...] much worse world to live in than a world where there are good open models coming from one place.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Box CEO：AI有望让研究人员效率提升百倍并加速自我演进",
+      "link": "https://www.tradingview.com/news/benzinga:b98615ecd094b:0-box-ceo-aaron-levie-says-ai-could-soon-make-researchers-100x-more-productive-accelerating-its-own-evolution",
+      "snippet": "Aaron Levie称AI可将科研人员生产力提高100倍，进而推动AI自身更快迭代。",
+      "raw_snippet": "In August, Chamath Palihapitiya, founder and CEO of Social Capital, said the AI industry had entered a cycle of recursive self-improvement, predicting rapid capability gains and near-zero marginal costs for AI models over the next 18 months.\n\nDisclaimer\n\nThis content was partially produced with the help of AI tools and was reviewed and published by Benzinga editors.\n\nPreview Photo courtesy: Shutterstock\n\nRead the full article [...] # Box CEO Aaron Levie Says AI Could Soon Make Researchers 100X More Productive, Accelerating Its Own Evolution\n\nBOX\n\nBox Corp. BOXAaron Levie warned that artificial intelligence (AI) could soon accelerate its own evolution, potentially magnifying researchers’ efforts by as much as 100 times and transforming industries ranging from biotechnology to finance.\n\nAI Could Make Researchers 100X More Productive [...] Earlier this month, Anthropic warned that its AI systems could be approaching recursive self-improvement (RSI), raising concerns about accelerated AI development and human oversight. The company cautioned that AI-driven development could pose “a considerable safety risk.”\n\nMeanwhile, Superseed founder David Iach warned that 2026 could be the last “normal year,” reflecting his concerns about how rapidly AI capabilities could advance.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "雇主为AI技能培训买单，职业发展呈新趋势",
+      "link": "https://founderz.com/blog/how-to-ask-your-employer-to-pay-for-ai-training",
+      "snippet": "越来越多雇主承担员工AI技能学习费用，并将其纳入职业发展与晋升预期。",
+      "raw_snippet": "Yes, and many employers now expect professional development in AI. According to the Microsoft Work Trend Index (2024), 75% of knowledge workers already use generative AI, the branch of machine learning that creates text, images or video from your instructions. [...] Act as my manager at a (industry) company. I am going to ask you to fund a $(amount) AI program. Raise one objection at a time, wait for my reply, and at the end score my arguments from 1 to 10. Do not invent facts about my company. [...] To bring your manager a proposal with a named program and a clear price, review the Certificate Program in Artificial Intelligence and Innovation, see the syllabus or request information. It includes the Founderz + Microsoft certification and official Microsoft badges. More than 800,000 learners and 2,500+ companies have already trained with Founderz.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "Edra招聘纽约AI战略师，Built In NYC发布职位",
+      "link": "https://www.builtinnyc.com/job/ai-strategist-new-york/9822500",
+      "snippet": "Edra在纽约招募AI战略师，并同步推出A轮融资公告视频与博客文章。",
+      "raw_snippet": "- Watch our Series A announcement video\n- Read our blog post from our launch\n- Learn more about what we're building\n- Our founders point of view on the market\n\nCompensation & Benefits\n\nEdra offers generous compensation and benefits in both New York & London: [...] We're a Series A startup, backed by Sequoia and other leading VC firms, led by Co-Founders who created and led Forward Deployed AI Engineering at Palantir, and we're growing our team in New York and London. We're a deeply technical team of engineers, AI researchers, and strategists with a high bar for talent and a shared belief that exceptional people are the foundation of everything great we'll build.\n\nThe Role [...] - You have product instinct. You can connect what you see in the field to what's worth building, and you know the difference between a one-off ask and a real pattern.\n- You can hold a room. You turn an unrealistic executive demand into a workable plan without picking a fight, and you manage up and sideways in the same conversation.\n- You communicate with precision. You structure your thinking, choose concrete words over abstractions, and are upfront when you don't know something.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "Vantage Point：AI RFP响应工作流应先治理后工具",
+      "link": "https://vantagepoint.io/blog/ai/ai-rfp-response-workflow-governance",
+      "snippet": "构建基于已审批内容的AI RFP响应流程，强调先建立治理框架再引入自动化工具。",
+      "raw_snippet": "Build an AI RFP response workflow with approved content, review gates, and clear ownership. Plan the process before selecting a platform.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-29",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "ASI完成3.25亿美元C轮融资，估值30亿美元，助力美国AI发展",
+          "link": "https://www.asi.com/company",
+          "snippet": "ASI以30亿美元估值获3.25亿美元C轮融资，用于强化美国AI基础设施与算力布局。",
+          "index": 1
+        },
+        {
+          "title": "英国知识产权局（UK IPO）发布AI透明度声明",
+          "link": "https://casrai.org/news/uk-ipo-artificial-intelligence-transparency-statement-patent-examination-2026",
+          "snippet": "声明要求AI相关程序或服务在部署前满足透明度与问责要求，推动可信AI治理。",
+          "index": 2
+        },
+        {
+          "title": "25亿美元C轮融资，估值30亿美元，助力美国AI发展",
+          "link": "https://www.eventbrite.com/e/vanguard-capital-smb-valuation-ai-strategy-roundtable-tickets-2004640512737",
+          "snippet": "ASI以30亿美元估值获3.25亿美元C轮融资，用于强化美国AI基础设施与算力布局。",
+          "index": 3
+        },
+        {
+          "title": "SVA：并购后整合咨询与Claude 11月AI新品盘点",
+          "link": "https://www.sva.com/solution/post-merger-integration",
+          "snippet": "文章梳理Claude在11月的更新，包括新AI模型、七种Artifact类型等关键进展。",
+          "index": 4
+        },
+        {
+          "title": "人工智能/计算机科学：AI、机器人与无线网络",
+          "link": "https://cs.kaust.edu.sa/topics/artificial-intelligence",
+          "snippet": "研究范畴涵盖人工智能、机器人、无线网络和通信技术等交叉方向。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Reflection AI CEO谈美国如何在开源AI上超越中国",
+          "link": "https://www.fastcompany.com/91648657/reflection-ais-ceo-on-how-america-can-beat-china-at-open-source-ai",
+          "snippet": "Reflection AI被视为西方抗衡中国的开源AI代表，CEO阐释竞争路径与技术策略。",
+          "index": 6
+        },
+        {
+          "title": "Box CEO：AI有望让研究人员效率提升百倍并加速自我演进",
+          "link": "https://www.tradingview.com/news/benzinga:b98615ecd094b:0-box-ceo-aaron-levie-says-ai-could-soon-make-researchers-100x-more-productive-accelerating-its-own-evolution",
+          "snippet": "Aaron Levie称AI可将科研人员生产力提高100倍，进而推动AI自身更快迭代。",
+          "index": 7
+        },
+        {
+          "title": "雇主为AI技能培训买单，职业发展呈新趋势",
+          "link": "https://founderz.com/blog/how-to-ask-your-employer-to-pay-for-ai-training",
+          "snippet": "越来越多雇主承担员工AI技能学习费用，并将其纳入职业发展与晋升预期。",
+          "index": 8
+        },
+        {
+          "title": "Edra招聘纽约AI战略师，Built In NYC发布职位",
+          "link": "https://www.builtinnyc.com/job/ai-strategist-new-york/9822500",
+          "snippet": "Edra在纽约招募AI战略师，并同步推出A轮融资公告视频与博客文章。",
+          "index": 9
+        },
+        {
+          "title": "Vantage Point：AI RFP响应工作流应先治理后工具",
+          "link": "https://vantagepoint.io/blog/ai/ai-rfp-response-workflow-governance",
+          "snippet": "构建基于已审批内容的AI RFP响应流程，强调先建立治理框架再引入自动化工具。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
