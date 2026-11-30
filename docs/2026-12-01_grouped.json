@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-01",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "NC State大学图书馆：AI与IRB教育研究工作坊",
+          "link": "https://www.lib.ncsu.edu/workshops/artificial-intelligence-ai-and-irb-educational-research-section/2026-11-30",
+          "snippet": "北卡州立大学图书馆开设“AI与IRB：教育研究”工作坊，学员需满足选课条件或获教师许可。",
+          "index": 1
+        },
+        {
+          "title": "法国人工智能创新考察团（巴黎，2026年11月30日）",
+          "link": "https://www.briefia.fr/meetups/innovation-mission-to-france-artificial-intelligence-ai-paris-2026-11-30",
+          "snippet": "该AI赴法创新考察活动将于2026年11月30日在巴黎举行，提供官方票务链接与简要议程。",
+          "index": 2
+        },
+        {
+          "title": "2026-2027年美国人工智能会议列表",
+          "link": "https://www.allconferencealert.com/usa/responsible-ai",
+          "snippet": "未来两年美国AI大会覆盖纽约、波士顿、拉斯维加斯、芝加哥和迈阿密等主要城市。",
+          "index": 3
+        },
+        {
+          "title": "Beyond the Bedside：AI如何变革医疗护理",
+          "link": "https://www.eventbrite.com/e/beyond-the-bedside-how-artificial-intelligence-is-transforming-healthcare-tickets-2004409412510",
+          "snippet": "该活动将于11月30日晚探讨AI在临床实践与患者护理中带来的创新应用与挑战。",
+          "index": 4
+        },
+        {
+          "title": "欧盟数据驱动劳工监察高级别国际研讨会",
+          "link": "https://euagenda.eu/events/2026/11/30/high-level-international-workshop-on-data-driven-labour-inspection-artificial-intelligence-advanced-risk-analysis-and-international-best-practices",
+          "snippet": "研讨会聚焦AI、高级风险分析及国际最佳实践，促进成员国在劳工监察领域的合作。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "伦敦商学院AI课程：聚焦人工智能前沿",
+          "link": "https://www.london.edu/executive-education/ai",
+          "snippet": "伦敦商学院推出AI相关课程，Santiago Maestri等学者参与人工智能教学与研究。",
+          "index": 6
+        },
+        {
+          "title": "Ceres AI预计收入增长30%并任命新CEO",
+          "link": "https://agfundernews.com/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ags-last-mile-ai-challenge",
+          "snippet": "Ceres AI瞄准30%收入增长，并在Krishna Gupta领导下聘请新任首席执行官推动发展。",
+          "index": 7
+        },
+        {
+          "title": "远程AI联合创始人/CPO招聘",
+          "link": "https://jobs.lever.co/ewor/480ef146-4a45-420c-b403-3937279b8a8f?lever-source%5B%5D=Greenline",
+          "snippet": "该远程岗位招募AI初创公司联合创始人兼CPO，要求应聘者具有创业热情与产品战略能力。",
+          "index": 8
+        },
+        {
+          "title": "CEO采纳AI必须了解的两大原则",
+          "link": "https://board.fastcompany.com/fast-company-executive-board/the-2-principles-every-ceo-adopting-ai-needs-to-know/91643739",
+          "snippet": "文章指出，各部门AI素养及另一关键原则是企业CEO成功落地人工智能应用的基础。",
+          "index": 9
+        },
+        {
+          "title": "Hochul州长宣布EliseAI在纽约扩张：创造600岗位、投资1亿美元研发",
+          "link": "https://www.governor.ny.gov/news/governor-hochul-announces-eliseai-create-600-new-jobs-and-invest-100-million-research-and",
+          "snippet": "纽约州州长宣布EliseAI扩建纽约总部，将创造600个就业岗位并投入1亿美元研发。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

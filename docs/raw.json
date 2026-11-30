@@ -1,75 +1,32 @@
 {
-  "date": "2026-11-29",
-  "count": 32,
+  "date": "2026-12-01",
+  "count": 30,
   "items": [
     {
-      "title": "ASI完成3.25亿美元C轮融资，估值30亿美元，助力美国AI发展",
-      "link": "https://www.asi.com/company",
-      "snippet": "ASI以30亿美元估值获3.25亿美元C轮融资，用于强化美国AI基础设施与算力布局。",
-      "raw_snippet": "ASI secures $325M Series C at $3B valuation to power America’s critical infrastructure with AI.\n\nASI office, Boston, MA\n\nHQ\n\nBoston  \nMA\n\nASI builds AI systems that orchestrate physical assets across the most critical industries: air traffic control, joint combat operations, energy grids, and global logistics. Where the consequences are real and the margin is zero, ASI is the engine underneath.\n\nWe are building the intelligence that runs the physical world. [...] The frontier of intelligence will not stop at language.\n\nMost recent progress in AI has come from systems that understand, generate, and reason over words. That changed how people interact with computers. But the most important decisions do not happen in documents or chat windows. They happen in the physical world, in transportation networks, energy grids, and military operations.\n\nWe build intelligent systems that orchestrate the physical world. [...] ASI awarded $875 million multi-year software and AI contract by FAA.",
+      "title": "artificial intelligence | Computer Science",
+      "link": "https://cs.kaust.edu.sa/topics/artificial-intelligence",
+      "snippet": "artificial intelligence robotics wireless networks communications\n\n### Silvio Gi...",
+      "raw_snippet": "artificial intelligence robotics wireless networks communications\n\n### Silvio Giancola\n\nComputer Vision artificial intelligence Technology Transfer Deep learning 3D understanding Sports start-up robotics\n\n### Shahad Qathan, Computer Science\")\n\nartificial intelligence machine learning Deep learning bioinformatics\n\n### Sarah Alghamdi, Computer Science\")\n\nartificial intelligence statistical methods genomics healthcare\n\n### Sara Rojas Martinez [...] personalized recommendations machine learning artificial intelligence Generative Adversarial Networks\n\n### Lia Coleman\n\nartificial intelligence Computer Vision\n\n### Klemens Katterbauer\n\n4D seismic EM History Matching sustainability Energy Transition artificial intelligence Oil and Gas Formation Evaluation robotics software development edge computing\n\n### Khalil Allouch\n\nsatellite communication artificial intelligence\n\n### Kexin Niu, Bioengineering\")\n\nbioinformatics artificial intelligence [...] Computer Vision image processing artificial intelligence\n\n### Sakhaa Alsaedi, Computer Science\")\n\nartificial intelligence machine learning\n\n### Safa Khemiri\n\nwireless communication artificial intelligence\n\n### Runar Reve, Bio-Ontology Research Group\")\n\ngenome artificial intelligence\n\n### Robert Hoehndorf\n\nartificial intelligence bioinformatics biomedical data knowledge representation Neuro-Symbolic AI neuro-symbolic methods\n\n### Qizhou Wang",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "NC State大学图书馆：AI与IRB教育研究工作坊",
+      "link": "https://www.lib.ncsu.edu/workshops/artificial-intelligence-ai-and-irb-educational-research-section/2026-11-30",
+      "snippet": "北卡州立大学图书馆开设“AI与IRB：教育研究”工作坊，学员需满足选课条件或获教师许可。",
+      "raw_snippet": "workshop, or have instructor permission to enroll. Non-student faculty and staff are exempt from the training prerequisite. [...] translation, or accessibility tools. Attendees must have a basic understanding of standard IRB procedures, FERPA, and secondary data. [...] Workshop Prerequisite & Eligibility: Students—including graduate students who hold faculty or staff roles—must successfully complete IRB Basics Part 1 or obtain instructor permission to enroll. REPORTER will not allow students to register for this workshop unless they have either already completed IRB Basics: Part 1, have an active registration for a IRB Basics Part 1 instance that will take place before the Artificial Intelligence (AI) and the IRB (Educational Research section) workshop, or",
       "is_chinese": false,
       "source_type": "funding",
       "index": 1
     },
     {
-      "title": "英国知识产权局（UK IPO）发布AI透明度声明",
-      "link": "https://casrai.org/news/uk-ipo-artificial-intelligence-transparency-statement-patent-examination-2026",
-      "snippet": "声明要求AI相关程序或服务在部署前满足透明度与问责要求，推动可信AI治理。",
-      "raw_snippet": "The statement mandates that before any artificial intelligence tool is deployed, the IPO must conduct risk assessments evaluating data protection implications, model bias, and potential impacts on rights holders. All data processing must comply with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018. Where external vendors supply software, tools must satisfy Crown Commercial Service procurement standards, including explainability and data-residency obligations. [...] - UK Intellectual Property Office: IPO Artificial Intelligence Transparency Statement, checked 2026-11-28\n- Central Digital and Data Office and Department for Science, Innovation and Technology: Algorithmic Transparency Recording Standard Hub, checked 2026-11-28\n- World Intellectual Property Organization: IPOs initiatives, checked 2026-11-28\n- Patent Lawyer Magazine: UKIPO changes AI patent examination practice following Supreme Court ruling, checked 2026-11-28 [...] The disclosure also fulfills public-sector governance mandates established by the Central Digital and Data Office and the Department for Science, Innovation and Technology. Specifically, the IPO committed to recording algorithmic systems under the official Algorithmic Transparency Recording Standard Hub, which requires government bodies to publish standardized records detailing algorithm architecture, training data provenance, and risk mitigations.",
+      "title": "法国人工智能创新考察团（巴黎，2026年11月30日）",
+      "link": "https://www.briefia.fr/meetups/innovation-mission-to-france-artificial-intelligence-ai-paris-2026-11-30",
+      "snippet": "该AI赴法创新考察活动将于2026年11月30日在巴黎举行，提供官方票务链接与简要议程。",
+      "raw_snippet": "Lien vers la billetterie officielle (createwith.com) [...] Innovation Mission to France: Artificial Intelligence (AI)\n\nPrésentiel · Demain\n\nÉcosystème IA · Innovation\n\n# Innovation Mission to France: Artificial Intelligence (AI)\n\nMission de quatre jours dédiée aux collaborations et opportunités de partenariat dans l’écosystème français de l’IA.\n\nQuand\n\nlundi 30 novembre 2026 à 01h00\n\nOù\n\nParis\n\nOrganisateur\n\nNetherlands Enterprise Agency, Dutch Innovation Attaché Network in France, AIC4NL, Digital Holland\n\nFormat\n\nPrésentiel\n\nS'inscrire au meetup",
       "is_chinese": false,
       "source_type": "funding",
       "index": 2
-    },
-    {
-      "title": "25亿美元C轮融资，估值30亿美元，助力美国AI发展",
-      "link": "https://www.eventbrite.com/e/vanguard-capital-smb-valuation-ai-strategy-roundtable-tickets-2004640512737",
-      "snippet": "ASI以30亿美元估值获3.25亿美元C轮融资，用于强化美国AI基础设施与算力布局。",
-      "raw_snippet": "Title: Vanguard Capital: SMB Valuation AI Strategy Roundtable Tickets, Saturday, November 28  •  6 PM - 9 PM | Eventbrite\nVanguard Capital: SMB Valuation AI Strategy Roundtable. # Vanguard Capital: SMB Valuation AI Strategy Roundtable. Vanguard Capital hosts an in-person roundtable on AI strategy for SMB valuation. ## Event details. Join a small executive table for an educational discussion on how privately held small and midsize businesses can approach valuation, financial readiness, operational diligence, and AI-assisted analysis. Rather than treating valuation as a single number, participants will examine how assumptions around cash flow, customer concentration, recurring revenue, operating risk, working capital, management dependency, and business resilience can influence different valuation scenarios. A Lead Valuation Analyst and Executive Host will remain on-site throughout the evening to manage QR check-in, facilitate the discussion, guide the working exercises, and maintain clear boundaries between educational analysis and individualized financial recommendations. The session also explores responsible uses of AI in diligence workflows—including document organization, scenario comparison, anomaly identification, summarization, and structured questioning. AI-generated output is not treated as an independent valuation, investment recommendation, or substitute for qualified professional review. Participants use hypothetical, anonymized, or appropriately sanitized information. Confidential financial records, customer information, passwords, private deal documents, proprietary datasets, or other sensitive material should not be entered into shared AI exercises. The evening includes a seasonal three-course dinner, dessert, espresso, coffee, tea, botanical sparkling beverages, and other non-alcoholic refreshments. This is an educational executive roundtable. It is not a securities offering, fundraising event, broker introduction service, investment solicitation, or guarantee of financing, valuation, transaction, or investment outcomes. ## Good to know. Refunds up to 7 days before event. ### Location. ### Community Tavern. ## More events from NORTHSTAR BUSINESS LAB. ### Discover more events from NORTHSTAR BUSINESS LAB, from Business to other experiences you might love. ## You might also like... ### Browse more events with different dates, prices, and formats to find your next great experience. ## Still looking for the right event? ### Explore all events in Chicago and filter by date, category, and more to find the perfect fit. ### Use Eventbrite. ### Plan Events. ### Find Events. ### Connect with Us.",
-      "is_chinese": false,
-      "source_type": "funding",
-      "index": 3
-    },
-    {
-      "title": "SVA：并购后整合咨询与Claude 11月AI新品盘点",
-      "link": "https://www.sva.com/solution/post-merger-integration",
-      "snippet": "文章梳理Claude在11月的更新，包括新AI模型、七种Artifact类型等关键进展。",
-      "raw_snippet": "### Claude's Busy November: New AI Models, Seven Artifact Types, and a Meeting Assistant\n\n→Claude's Busy November: New AI Models, Seven Artifact Types, and a Meeting Assistant\n\nMergers and acquisitions are among the most complex and high-stakes moments in an organization’s lifecycle. While financial and legal diligence are critical, many deals struggle after closing due to unclear processes, misaligned operating models, and insufficient attention to people and change. [...] We believe speed and care are not mutually exclusive. Clear communication, documented processes, and thoughtful change management enable both.\n\nBoth. Successful M&A requires operational clarity and human-centered change. We intentionally address both dimensions together.\n\nM&A work often integrates Strategic Alignment, Operating Model Design, Systems & Data Strategy, Program Management, and Change Management. [...] SVA’s Post-Merger Integration offering helps organizations, whether acquiring or being acquired, navigate the full M&A journey with structure, transparency, and care. We support you in documenting processes, aligning operating models, and guiding people through change so the transaction delivers on its intended value.\n\nOur approach ensures integration is not only efficient, but humane, helping employees feel informed, supported, and part of the future being built.",
-      "is_chinese": false,
-      "source_type": "funding",
-      "index": 4
-    },
-    {
-      "title": "人工智能/计算机科学：AI、机器人与无线网络",
-      "link": "https://cs.kaust.edu.sa/topics/artificial-intelligence",
-      "snippet": "研究范畴涵盖人工智能、机器人、无线网络和通信技术等交叉方向。",
-      "raw_snippet": "artificial intelligence robotics wireless networks communications\n\n### Silvio Giancola\n\nComputer Vision artificial intelligence Technology Transfer Deep learning 3D understanding Sports start-up robotics\n\n### Shahad Qathan, Computer Science\")\n\nartificial intelligence machine learning Deep learning bioinformatics\n\n### Sarah Alghamdi, Computer Science\")\n\nartificial intelligence statistical methods genomics healthcare\n\n### Sara Rojas Martinez [...] personalized recommendations machine learning artificial intelligence Generative Adversarial Networks\n\n### Lia Coleman\n\nartificial intelligence Computer Vision\n\n### Klemens Katterbauer\n\n4D seismic EM History Matching sustainability Energy Transition artificial intelligence Oil and Gas Formation Evaluation robotics software development edge computing\n\n### Khalil Allouch\n\nsatellite communication artificial intelligence\n\n### Kexin Niu, Bioengineering\")\n\nbioinformatics artificial intelligence [...] Computer Vision image processing artificial intelligence\n\n### Sakhaa Alsaedi, Computer Science\")\n\nartificial intelligence machine learning\n\n### Safa Khemiri\n\nwireless communication artificial intelligence\n\n### Runar Reve, Bio-Ontology Research Group\")\n\ngenome artificial intelligence\n\n### Robert Hoehndorf\n\nartificial intelligence bioinformatics biomedical data knowledge representation Neuro-Symbolic AI neuro-symbolic methods\n\n### Qizhou Wang",
-      "is_chinese": false,
-      "source_type": "funding",
-      "index": 5
-    },
-    {
-      "title": "Frontiers in Artificial Intelligence",
-      "link": "https://www.frontiersin.org/journals/artificial-intelligence",
-      "snippet": "AI in Food, Agriculture and Water [...] apply to articles that are accepted for ...",
-      "raw_snippet": "AI in Food, Agriculture and Water [...] apply to articles that are accepted for publication by our external editors, following rigorous peer review.\n\nBloomberg School of Public Health, Johns Hopkins University\n\nBaltimore, United States\n\nField Chief Editor\n\nFrontiers in Artificial Intelligence\n\nUniversity of Bologna\n\nBologna, Italy\n\nSpecialty Chief Editor\n\nComputational Linguistics and Natural Language Processing\n\nOklahoma State University\n\nStillwater, United States\n\nAI in Business\n\nClark University\n\nWorcester, United States",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Report: Artificial Intelligence – the Australian way – Parliament of Australia",
-      "link": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence/ArtificialIntelligence/Report",
-      "snippet": "Recommendation 2\n\n8.2The JSCAI recommends that the Australian Government urgentl...",
-      "raw_snippet": "Recommendation 2\n\n8.2The JSCAI recommends that the Australian Government urgently consider and deliver on the need to provide additional funding to the AI Safety Institute (AISI) in recognition of the fast-paced growth of, and risks associated with, developing frontier capabilities.\n\nRecommendation 3 [...] Recommendation 29\n\n8.29The JSCAI also recommends that the Australian Government provide ongoing and consistent funding for public interest compute directly, through programs like the National Collaborative Research Infrastructure Strategy (NCRIS) to meet national research needs that cannot be met by LLM training data centres.\n\nRecommendation 30 [...] payment for the use of their work. Further, there should be strong penalties for failure to comply with the law, including breaches of technical protections.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "ESE Seminar - Boryann Liaw: \"Building Sustainable Artificial ...",
-      "link": "https://events.stanford.edu/event/ese-seminar-boryann-liaw-building-sustainable-artificial-intelligence-guided-energy-systems-from-fundamental-science",
-      "snippet": "Future society needs a sustainable energy supply to support economic growth, and artificial intelligence (AI)-aided, data-driven approaches are rapidly",
-      "raw_snippet": "Future society needs a sustainable energy supply to support economic growth, and artificial intelligence (AI)-aided, data-driven approaches are rapidly",
-      "is_chinese": false,
-      "source_type": "funding"
     },
     {
       "title": "artificial intelligence | ‌InfoCloud",
@@ -120,153 +77,180 @@
       "source_type": "funding"
     },
     {
-      "title": "Free (Saas Funded) Data Scientist: Python with AI & ML Course @ Edinburgh — Edinburgh | 28 Nov 2026 | EventsList.co.uk",
-      "link": "https://eventslist.co.uk/edinburgh/events/free-saas-funded-data-scientist-python-with-ai-ml-course-edinburgh-2026-11-28",
-      "snippet": "Title: Free (Saas Funded) Data Scientist: Python with AI & ML Course @ Edinburgh...",
-      "raw_snippet": "Title: Free (Saas Funded) Data Scientist: Python with AI & ML Course @ Edinburgh — Edinburgh | 28 Nov 2026 | EventsList.co.uk\nFree (SAAS Funded) Data Scientist: Python with AI & ML Course @ Edinburgh. Tue, 15 Sept 2026Launch your Business - October Cohort (Tuesday, Day). Tue, 20 Oct 2026Research into Practice: shaping Return Discussions for people with dementia. The free Data Scientist: Python with AI & ML Course is available at 21 Calder Rd in Edinburgh on 28 November 2026, where students can attend tutor-led classes in person or online. \\*\\*\\* For this course students have a choice to attend the course with Tutor-led (face to face) or Tutor-led (Live - Online) classes\\*\\*\\*. \\*Please note that you must be a resident in Scotland to join this course and use SAAS part-time funding. IT Professional Training is offering free (fully funded by SAAS) Data Science – Python Programming with Artificial Intelligence (AI) & Machine Learning (ML) Course. Students have the option of attending this tutor-led course in the classroom in Edinburgh or via our virtual learning classroom from home. Note: This course is fully funded by SAAS part-time funding and only eligible students will be able to join this course for free, please see below for the eligibility. 21 Calder RdFree (SAAS Funded) Python Programming Course @ Edinburgh. ## More at 21 Calder Rd. NAT 5 Tuitions - Computing Science Courses @ EdinburghFree Entry. Mon, 21 Sept 2026Free (funded by SAAS) Cyber Security Essentials (Cisco) Course @ EdinburghFree Entry. Free (funded by SAAS) Cyber Security Essentials (Cisco) Course @ Edinburgh. Mon, 28 Sept 2026Certified Cloud Security Professional (CCSP) Bootcamp at Edinburgh.Free Entry. Check-in: Saturday, 28 November 2026. Free (SAAS Funded) Data Scientist: Python with AI & ML Course @ Edinburgh takes place on Saturday, 28 November 2026 at 09:00. Entry to Free (SAAS Funded) Data Scientist: Python with AI & ML Course @ Edinburgh is free. Tickets for Free (SAAS Funded) Data Scientist: Python with AI & ML Course @ Edinburgh can be booked via Eventbrite using the \"Check Tickets & Live Prices\" button on this page, which opens the official booking site in a new tab. Free (SAAS Funded) Data Scientist: Python with AI & ML Course @ Edinburgh. 📅 Saturday, 28 November 2026🕖 09:00📍 21 Calder Rd💰 Free Entry.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Artificial Intelligence Conferences in USA 2026 & 2027 | ACA",
+      "title": "2026-2027年美国人工智能会议列表",
       "link": "https://www.allconferencealert.com/usa/responsible-ai",
-      "snippet": "01. New York\n02. Boston\n03. Las Vegas\n04. Chicago\n05. Miami\n06. Washington\n07. L...",
+      "snippet": "未来两年美国AI大会覆盖纽约、波士顿、拉斯维加斯、芝加哥和迈阿密等主要城市。",
       "raw_snippet": "01. New York\n02. Boston\n03. Las Vegas\n04. Chicago\n05. Miami\n06. Washington\n07. Los Angeles\n08. Houston\n09. Philadelphia\n10. Orlando\n11. San Diego\n12. Denver\n13. New Orleans\n14. Atlanta\n15. Santa Clara\n16. Salem\n17. Dallas\n18. Seattle\n19. Texas\n20. San Antonio\n21. Phoenix\n22. San Francisco\n23. Hawaii\n24. Oklahoma City\n25. Memphis\n26. Oakland\n27. springfield\n28. Florida\n29. Honolulu\n30. Charleston\n31. Columbus\n32. California\n33. Austin\n34. Kansas City\n35. El Paso\n36. Tampa\n37. Augusta [...] |  | International Conference on Robotics, Automation & Intelligent Systems | 18–19 Apr 2027 · New Orleans, USA |\n|  | International Conference on Artificial Intelligence, Machine Learning and Computer Engineering | 18–19 May 2027 · New Orleans, USA |\n|  | International Conference on AI-Enabled Precision Medicine & Healthcare Innovation | 17–18 Jun 2027 · Las Vegas, USA |\n|  | International Conference on Artificial Intelligence & Future Engineering Systems | 17–18 Jun 2027 · Orlando, USA | [...] The busiest states are New York (110), California (81), and Florida (63), and the leading cities are New York (110), Boston (58), and Las Vegas (51). Many Artificial Intelligence events also cover Computer Science (130), Engineering (100), and Technology (100). January 2027 is the busiest month, with 124 events.",
       "is_chinese": false,
-      "source_type": "funding"
+      "source_type": "funding",
+      "index": 3
     },
     {
-      "title": "Founding Product Marketing Manager - Letter AI | Built In Chicago",
-      "link": "https://www.builtinchicago.org/job/founding-product-marketing-manager/9185594",
-      "snippet": "- Build our Product Marketing from 0-1. Gain a deep understanding of our market ...",
-      "raw_snippet": "- Build our Product Marketing from 0-1. Gain a deep understanding of our market and audience, develop our positioning and messaging, and communicate about the product and its benefits.\n- Launches. Lead GTM launch execution, including overall strategy, messaging, internal training/communications. You will be responsible for post-launch optimization and the creation of case studies.\n- Sales enablement. Arm our growing sales team with GTM materials, case studies, and competitive intelligence [...] technology. It’s also a major hiring center for tech companies on both coasts. [...] Build EULER’s product marketing function from the ground up. Own positioning, messaging, category narrative, product launch strategy, sales and customer success enablement, customer proof, competitive intelligence, and thought leadership. Establish launch processes, partner with executives and cross-functional teams, and measure product marketing’s impact on revenue, win rates, adoption, and expansion. This role requires strong B2B SaaS product marketing expertise and partner ecosystem fluency.",
+      "title": "Beyond the Bedside：AI如何变革医疗护理",
+      "link": "https://www.eventbrite.com/e/beyond-the-bedside-how-artificial-intelligence-is-transforming-healthcare-tickets-2004409412510",
+      "snippet": "该活动将于11月30日晚探讨AI在临床实践与患者护理中带来的创新应用与挑战。",
+      "raw_snippet": "these innovations bring to clinical practice and patient care. [...] # Beyond the Bedside: How Artificial Intelligence Is Transforming Healthcare\n\nC\n\nOverview\n\nJoin us for an exciting evening welcoming back Matthew Butler, Director of Artificial Intelligence at Brown Health! [...] The Sigma Theta Tau International Honor Society of Nursing, Delta Upsilon Chapter-at-Large, is pleased to welcome back Matthew Butler, Director of Artificial Intelligence at Brown Health. In this presentation, Matt will explore the latest advancements in artificial intelligence and its evolving integration into healthcare. Particular attention will be given to the development, implementation, and application of AI technologies, as well as the opportunities and implications these innovations",
       "is_chinese": false,
-      "source_type": "people"
+      "source_type": "funding",
+      "index": 4
     },
     {
-      "title": "Reflection AI CEO谈美国如何在开源AI上超越中国",
-      "link": "https://www.fastcompany.com/91648657/reflection-ais-ceo-on-how-america-can-beat-china-at-open-source-ai",
-      "snippet": "Reflection AI被视为西方抗衡中国的开源AI代表，CEO阐释竞争路径与技术策略。",
-      "raw_snippet": "Reflection AI has quickly become the West’s best hope to rival China on open-source AI. Misha Laskin, its cofounder and CEO, joins Rapid Response shortly after the release of Beam, Reflection’s first open-weight model, to explain why he sees open models as a way to own intelligence rather than rent it. Plus, Laskin makes the national security case for American models that win on merit, and where Nvidia chips fit into the race with China. [...] The intelligence market is a lot more nascent than the real estate market. Artificial intelligence started off in rental because that is the easiest way to consume intelligence. You just take it off the shelf and run with it. For enterprises, startups, and government agencies, as they get large in their consumption of AI, there are often reasons to start considering open models for certain workloads. Typically, if you’re consuming, let’s say, $100 million or more a year in closed models, there [...] much worse world to live in than a world where there are good open models coming from one place.",
+      "title": "欧盟数据驱动劳工监察高级别国际研讨会",
+      "link": "https://euagenda.eu/events/2026/11/30/high-level-international-workshop-on-data-driven-labour-inspection-artificial-intelligence-advanced-risk-analysis-and-international-best-practices",
+      "snippet": "研讨会聚焦AI、高级风险分析及国际最佳实践，促进成员国在劳工监察领域的合作。",
+      "raw_snippet": "It supports cooperation between Member States in the area of social security coordination and contributes to wider European discussions on modern, data-driven approaches to combat labour fraud and undeclared work. The workshop also brings together strategic decision-makers and specialised experts to exchange experiences on data-driven labour inspections, advanced risk analysis and artificial intelligence. [...] Source: ELA · added 6 Nov 2026 · AI reviewed · Report a bug\n\nthe International Labour Organization (ILO), Benelux and the European Labour Authority (ELA). [...] English en\n\nSocial & Employment news, events, publications and jobs, every Monday. Free.\n\nOrganising an EU event? Publish it on EU Agenda",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "伦敦商学院AI课程：聚焦人工智能前沿",
+      "link": "https://www.london.edu/executive-education/ai",
+      "snippet": "伦敦商学院推出AI相关课程，Santiago Maestri等学者参与人工智能教学与研究。",
+      "raw_snippet": "Santiago Maestri in blue jumper standing beside textured palm tree trunk in outdoor setting with soft natural lighting.\n\n> \"It's always risky launching a business in uncertain circumstances, but if anything, COVID-19 has accelerated the need for what we do\"\n\nInna Malaia photo wearing a navy blazer and white shirt smiling in modern home interior with staircase visible.\n\nInna Malaia\n\nFounder and Virtual CEO at Bevel World\n\nRead Inna's story [...] Read Inna's story\n\nInna Malaia photo wearing a navy blazer and white shirt smiling in modern home interior with staircase visible.\n\n> \"This course has instilled in me the confidence to engage with clients effectively and propose optimal AI strategies integrated with existing enterprise initiatives\"\n\nGoki Ganesan photo against white backround.\n\nGoki Ganesan\n\nFounder and CEO, Pixous Technologies Private Limited\n\nGoki Ganesan photo against white backround. [...] The De Beers Group\n\nRead Ekaterina's Story\n\nEkaterina Yakovenko wearing a blue textured jacket standing by a window with wooden frames, arms crossed.\n\n> \"Within two months of finishing the programme, I turned a bigger profit.\"\n\nSantiago Maestri in blue jumper standing beside textured palm tree trunk in outdoor setting with soft natural lighting.\n\nSantiago Maestri\n\nTech entrepreneur and CEO of RepuestoLibre\n\nView Santiago's profile",
       "is_chinese": false,
       "source_type": "people",
       "index": 6
     },
     {
-      "title": "OpenAI Hiring Leaders Share How to Land a Job in AI Now - Business Insider",
-      "link": "https://www.businessinsider.com/openai-hiring-leaders-how-to-land-a-job-in-ai-2026-11",
-      "snippet": "\"We try to hire and screen for and then develop internally people who truly act ...",
-      "raw_snippet": "\"We try to hire and screen for and then develop internally people who truly act as owners on the product as a whole, not just engineers,\" he said.\n\n### Want more Business Insider in your news feed?\n\nAdd BI in Google so our reporting is easier to find when you’re searching for what matters.\n\nJimmy Lai, who leads infrastructure for ChatGPT and Codex on the web and desktop, said people should focus on showing off \"taste,\" even if it has become a meme in Silicon Valley. [...] OpenAI is also looking outside the developer community, says product leader Matt Silverlock, who works on AI agents.\n\n\"Maybe you aren't like, an AI-pilled software engineer that lives in the Bay Area,\" Silverlock said. That's OK.\"\n\nHe said that people can help OpenAI if they have deep expertise in biology, another life science, or another field where AI is beginning to show progress. [...] This month, Business Insider spoke about how to get hired with five product and engineering employees at the company, including the head of core product and platform, Thibault Sottiaux. Here's their advice.\n\n## OpenAI wants 'owners' who show real 'human effort'\n\nEven if \"coding is solved,\" as some AI-pilled people say, engineering isn't.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Box CEO：AI有望让研究人员效率提升百倍并加速自我演进",
-      "link": "https://www.tradingview.com/news/benzinga:b98615ecd094b:0-box-ceo-aaron-levie-says-ai-could-soon-make-researchers-100x-more-productive-accelerating-its-own-evolution",
-      "snippet": "Aaron Levie称AI可将科研人员生产力提高100倍，进而推动AI自身更快迭代。",
-      "raw_snippet": "In August, Chamath Palihapitiya, founder and CEO of Social Capital, said the AI industry had entered a cycle of recursive self-improvement, predicting rapid capability gains and near-zero marginal costs for AI models over the next 18 months.\n\nDisclaimer\n\nThis content was partially produced with the help of AI tools and was reviewed and published by Benzinga editors.\n\nPreview Photo courtesy: Shutterstock\n\nRead the full article [...] # Box CEO Aaron Levie Says AI Could Soon Make Researchers 100X More Productive, Accelerating Its Own Evolution\n\nBOX\n\nBox Corp. BOXAaron Levie warned that artificial intelligence (AI) could soon accelerate its own evolution, potentially magnifying researchers’ efforts by as much as 100 times and transforming industries ranging from biotechnology to finance.\n\nAI Could Make Researchers 100X More Productive [...] Earlier this month, Anthropic warned that its AI systems could be approaching recursive self-improvement (RSI), raising concerns about accelerated AI development and human oversight. The company cautioned that AI-driven development could pose “a considerable safety risk.”\n\nMeanwhile, Superseed founder David Iach warned that 2026 could be the last “normal year,” reflecting his concerns about how rapidly AI capabilities could advance.",
+      "title": "Ceres AI预计收入增长30%并任命新CEO",
+      "link": "https://agfundernews.com/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ags-last-mile-ai-challenge",
+      "snippet": "Ceres AI瞄准30%收入增长，并在Krishna Gupta领导下聘请新任首席执行官推动发展。",
+      "raw_snippet": "Chairman Krishna Gupta, who founded ones of Ceres AI’s key investors Remus Capital, said the firm’s proprietary datasets, agronomic expertise and relationships with hundreds of large agribusinesses give it a head start over a new generation of AI startups targeting the sector. [...] Founded in 2014, Ceres AI (formerly Ceres Imaging) emerged from Stanford University with the aim of delivering plant-level intelligence using aerial imaging tech.\n\nWhile it still primarily sources imagery from manned aircraft and satellites, Ceres AI has since evolved into a broader ag intelligence platform capable of ingesting data from multiple sources and generating actionable insights into crop health, irrigation, fertilization and yield. [...] Ag intelligence firm Ceres AI is on course to grow revenues by 30% this year and has brought in a new CEO— agtech veteran Lance Donny—to help tackle the “last mile” AI challenge: how to make AI work in the physical world in ways that generate tangible returns.",
       "is_chinese": false,
       "source_type": "people",
       "index": 7
     },
     {
-      "title": "AI Product Development Consulting | BCG",
-      "link": "https://www.bcg.com/capabilities/artificial-intelligence/ai-product-development-consulting",
-      "snippet": "BCG Answer))BCG Answer   Image 39 BCG AnswerDiscover the answer to your most imp...",
-      "raw_snippet": "BCG Answer))BCG Answer   Image 39 BCG AnswerDiscover the answer to your most important business challenges. BCG Answer delivers integrated insights powered by our latest cross-functional expertise. Ask us a question    \n       The CEO Agenda))The CEO Agenda   Image 40: THE-CEO-AGENDA-static.jpg The CEO AgendaA forward-thinking CEO agenda has never been more crucial. Our insights give you greater clarity on what lies ahead, helping you lead with confidence. Visit Page [...] Within Careers \n       Search Jobs\n       Early Careers\n       Culture, Values, and Inclusion\n       Experienced Professionals\n       Locations\n       Events\n\nArtificial Intelligence\n\n# AI Product Development\n\nAI is changing what companies can afford to build. BCG's AI product development services help organizations accelerate innovation, bring new products to market more quickly, and develop the engineering capabilities needed to deliver lasting customer value.\n\nImage 50 [...] )Artificial Intelligence   \n\nImage 17: AI V2 Hero Video Artificial IntelligenceScaling artificial intelligence can create a massive competitive advantage. Learn how our AI-driven initiatives have helped clients extract value. Visit Page  \n\n  \n\nWithin Artificial Intelligence \n               AI Agents\n               AI Product Development\n               Generative AI\n               Responsible AI",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "雇主为AI技能培训买单，职业发展呈新趋势",
-      "link": "https://founderz.com/blog/how-to-ask-your-employer-to-pay-for-ai-training",
-      "snippet": "越来越多雇主承担员工AI技能学习费用，并将其纳入职业发展与晋升预期。",
-      "raw_snippet": "Yes, and many employers now expect professional development in AI. According to the Microsoft Work Trend Index (2024), 75% of knowledge workers already use generative AI, the branch of machine learning that creates text, images or video from your instructions. [...] Act as my manager at a (industry) company. I am going to ask you to fund a $(amount) AI program. Raise one objection at a time, wait for my reply, and at the end score my arguments from 1 to 10. Do not invent facts about my company. [...] To bring your manager a proposal with a named program and a clear price, review the Certificate Program in Artificial Intelligence and Innovation, see the syllabus or request information. It includes the Founderz + Microsoft certification and official Microsoft badges. More than 800,000 learners and 2,500+ companies have already trained with Founderz.",
+      "title": "远程AI联合创始人/CPO招聘",
+      "link": "https://jobs.lever.co/ewor/480ef146-4a45-420c-b403-3937279b8a8f?lever-source%5B%5D=Greenline",
+      "snippet": "该远程岗位招募AI初创公司联合创始人兼CPO，要求应聘者具有创业热情与产品战略能力。",
+      "raw_snippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. A salary while you build your startup as you will directly be employed by",
       "is_chinese": false,
       "source_type": "people",
       "index": 8
     },
     {
-      "title": "The Best Artificial Intelligence Companies - Nov 2026 | The Manifest",
-      "link": "https://themanifest.com/artificial-intelligence/companies",
-      "snippet": "Industries\n- 24Cheesecake Labs – AI, Data, & Product Logo Cheesecake Labs – AI, ...",
-      "raw_snippet": "Industries\n- 24Cheesecake Labs – AI, Data, & Product Logo Cheesecake Labs – AI, Data, & Product $50,000+50 - 249 employeesSan Francisco, CACheesecake Labs – AI, Data, & Product is an AI Consulting company located in San Francisco, California and Florianopolis, Brazil. The midsize agency was launched in 2013. Their team offers AI Consulting, Custom Software Development, Artificial Intelligence, and Enterprise App Modernization. Read More\n  \n  Clients [...] Industries\n- 27Riseup Labs Logo Riseup Labs $5,000+250 - 999 employeesDhaka, BangladeshArtificial intelligence company Riseup Labs is based in Dhaka, Bangladesh; London, England; Dubai, United Arab Emirates and Dhaka, Bangladesh. The agency focuses on Artificial Intelligence, AI Agents, AI Consulting, Custom Software Development, and more and is midsize.The agency was launched in 2010. Read More\n  \n  Industries [...] Industries\n- 14SOTATEK JSC Logo SOTATEK JSC $10,000+1,000 - 9,999 employeesHanoi, VietnamSOTATEK JSC is a large AI firm. Located in Hanoi, Vietnam; Sydney, Australia; Costa Mesa, California and Ha Noi, Vietnam, the company was launched in 2015. Their team provides Artificial Intelligence, Blockchain, AI Consulting, Custom Software Development, and more. Read More\n  \n  Clients\n  \n  Klaytn Foundation\n  \n  Industries",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "AI Consulting: What It Costs and How to Hire a Consultant",
-      "link": "https://aibusinessweekly.net/p/ai-consulting",
-      "snippet": "AI consulting is advisory work that helps a business decide how to use artificia...",
-      "raw_snippet": "AI consulting is advisory work that helps a business decide how to use artificial intelligence and then put that decision into practice. An AI consultant looks at how your company works today, finds the tasks where AI can save time or money, recommends tools, and guides the first rollout. [...] | Freelance AI business consultant | Small businesses, single projects | Lowest cost, flexible | Quality varies a lot; check references |\n| Vendor implementation partner | Companies already on a platform | Deep knowledge of one product | May recommend only that vendor's tools |\n| Fractional chief AI officer | Growing firms without an AI lead | Ongoing ownership a few days a month | Needs clear goals or becomes a costly advisor | [...] At the large end, some firms run dedicated AI practices. McKinsey's QuantumBlack, AI by McKinsey, for example, describes itself as blending AI and engineering with \"deep strategic thinking and domain expertise,\" and joined McKinsey in 2015 as a 45-person start-up. Firms of that size suit enterprises; most small businesses get better value from a freelancer or boutique.\n\n## How to Choose an AI Consultant",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Co-Founder, GTM + Strategic Partnerships at Subconscious AI - RevPath",
-      "link": "https://revpath.dealhub.io/jobs/613044954-co-founder-gtm-+-strategic-partnerships",
-      "snippet": "&lt;iframe src=\" Jobs Companies DealHub AI Login Post a Job Jobs Companies DealH...",
-      "raw_snippet": "&lt;iframe src=\" Jobs Companies DealHub AI Login Post a Job Jobs Companies DealHub AI Login Post a Job Info Jobs search Related Jobs GTM Lead, Verticals (Hybrid) Rippling • Full-time • New York, NY, US • 2d ago GTM Strategy & Operations 2d ago Apply Vice President - Insurance Product GTM JPMorganChase • Full-time • New York, NY, US • $104.50k - $195k / year • 2d ago GTM Strategy & Operations 2d ago Apply GTM Product Manager - Private Assets MSCI Inc. • Full-time • New York, United States, US • [...] Strategy Lead Anthropic • Full-time • New York, NY, US • 1w ago GTM Strategy & Operations 1w ago Apply [...] United States, US • 4d ago GTM Strategy & Operations 4d ago Apply Senior Manager, Global Ads GTM Strategy & Operations Snap Inc. • Full-time • New York, NY, US • 5d ago GTM Strategy & Operations 5d ago Apply Sr Manager Sales CRM GTM ServiceNow • Full-time • New York, NY, US • 6d ago GTM Strategy & Operations 6d ago Apply Director of GTM Strategy & Operations – Third Party Sales & Partner Distribution Block • Full-time • Remote (New York, NY, US) • 6d ago GTM Strategy & Operations 6d ago Apply",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Applied AI Engineer, Business Automation - Interface AI | Built In San Francisco",
-      "link": "https://www.builtinsf.com/job/applied-ai-engineer-hiring-automation-ceo-s-office/10575040",
-      "snippet": "You'll own our internal automation platform: the integrations, agents, and tools...",
-      "raw_snippet": "You'll own our internal automation platform: the integrations, agents, and tools that take work from request to finished outcome. Recruiting is the first priority. You'll build the systems that source, screen, and coordinate candidates. You'll work directly with CEO Srinivas Njay and with the teams who use what you build.\n\nWhat you'll own [...] About interface.ai\n\ninterface.ai builds AI agents for the banks and credit unions that serve everyday Americans. Our products help members get support and complete banking tasks, while giving frontline teams better tools to serve them. Banks and credit unions across the US use interface.ai. Our mission is to make intelligent, personalized financial services accessible to everyone.\n\nThe role [...] Experience building recruiting or ATS automation, or working as an early engineer at a startup, is a plus.\n\nBenefits\n\nCompany-paid employee medical, dental, and vision coverage, a 401(k), paid parental leave, discretionary PTO, commuter and wellness benefits, office meals, and access to advanced AI tools.\n\ninterface.ai is an equal opportunity employer committed to an inclusive workplace.\n\n## Similar Jobs\n\nAnalytics8 LogoAnalytics8 LogoJPMorganChase Logo",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "GTM Technology Product Owner - Quote to Cash - Harvey",
-      "link": "https://www.harvey.ai/company/careers/ca7b2332-c32f-4d68-b8d6-16ce3de9efb9",
-      "snippet": "here\n\n#LI-RB1\n\nWe are an AI company and we use AI to improve all of our processe...",
-      "raw_snippet": "here\n\n#LI-RB1\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output. [...] - AI Expertise: Ability to demonstrate a portfolio of AI first principles. You will be expected to both explain the technical nature of different models and platforms, and show micro-apps you have built on agentic applications.\n- The \"Glue\" Tech: Proven experience understanding the relationship between technology and users. Strong ability to extrapolate data structures across platforms into a baseline that can be used by both end users and agents. [...] - Usage-Based Metering: Partner with Billing, Engineering and Revenue Accounting to define how metered usage maps to entitlements, credits and invoices, and how that data is surfaced back to sales, customers and finance.\n- Data & Agentic Processes: Leverage AI agents and tools to streamline quote creation, deal review and contract workflows. Work closely with managers and ICs across functions to provide expert level advice about what AI is ready to do, and what should be left to humans.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Medium",
-      "link": "https://medium.com/@guvencanguven965/my-company-asked-me-to-train-the-ai-that-would-eventually-replace-me-i-asked-for-a-raise-262662896953",
-      "snippet": "The arrangement feels somewhat different when the recipient of your knowledge is...",
-      "raw_snippet": "The arrangement feels somewhat different when the recipient of your knowledge is an AI system owned by your employer.\n\nConsider a fictional engineering department where an experienced developer is asked to document his technical knowledge, contribute to an internal AI assistant, and help automate the investigations that previously required his involvement. Management describes the initiative as an opportunity for him to demonstrate technical leadership. [...] Member-only story\n\n# My Company Asked Me to Train the AI That Would Eventually Replace Me. I Asked for a Raise\n\n## Management called it knowledge sharing. I started wondering why I was giving away the very expertise that made me difficult to replace.\n\nArchitecture Unfiltered | By Devrim [...] There is something strange about spending fifteen years becoming exceptionally good at your profession and then being assigned a project to make your expertise available to somebody considerably cheaper. Under ordinary circumstances, transferring knowledge to younger engineers feels like a natural part of professional development. You help somebody become more capable, the organization becomes healthier, and perhaps one day that person helps you solve a problem you cannot solve alone.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Edra招聘纽约AI战略师，Built In NYC发布职位",
-      "link": "https://www.builtinnyc.com/job/ai-strategist-new-york/9822500",
-      "snippet": "Edra在纽约招募AI战略师，并同步推出A轮融资公告视频与博客文章。",
-      "raw_snippet": "- Watch our Series A announcement video\n- Read our blog post from our launch\n- Learn more about what we're building\n- Our founders point of view on the market\n\nCompensation & Benefits\n\nEdra offers generous compensation and benefits in both New York & London: [...] We're a Series A startup, backed by Sequoia and other leading VC firms, led by Co-Founders who created and led Forward Deployed AI Engineering at Palantir, and we're growing our team in New York and London. We're a deeply technical team of engineers, AI researchers, and strategists with a high bar for talent and a shared belief that exceptional people are the foundation of everything great we'll build.\n\nThe Role [...] - You have product instinct. You can connect what you see in the field to what's worth building, and you know the difference between a one-off ask and a real pattern.\n- You can hold a room. You turn an unrealistic executive demand into a workable plan without picking a fight, and you manage up and sideways in the same conversation.\n- You communicate with precision. You structure your thinking, choose concrete words over abstractions, and are upfront when you don't know something.",
+      "title": "CEO采纳AI必须了解的两大原则",
+      "link": "https://board.fastcompany.com/fast-company-executive-board/the-2-principles-every-ceo-adopting-ai-needs-to-know/91643739",
+      "snippet": "文章指出，各部门AI素养及另一关键原则是企业CEO成功落地人工智能应用的基础。",
+      "raw_snippet": "1. AI literacy across every department. Artificial intelligence is only as secure and effective as the human using it. True literacy is not",
       "is_chinese": false,
       "source_type": "people",
       "index": 9
     },
     {
-      "title": "Software Engineer I - Marketplace Data & AI in Tel Aviv, Israel",
-      "link": "https://jobs.booking.com/booking/jobs/30733?lang=en-us",
-      "snippet": "Deep hands-on experience building and operating production ML or AI systems, tak...",
-      "raw_snippet": "Deep hands-on experience building and operating production ML or AI systems, taking intelligence capabilities from prototype to accountable product at scale.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "AI ML engineer - NewYork, NY - Posted by Sage IT INC - 3635200 | TechFetch.com",
-      "link": "https://www.techfetch.com/job-description/ai-ml-engineer-new-york-ny-j3635200",
-      "snippet": "Role PurposeThe purpose of this role is to develop minimum viable product (MVP) ...",
-      "raw_snippet": "Role PurposeThe purpose of this role is to develop minimum viable product (MVP) and comprehensive AI solutions that meet and exceed client s expectations and add value to business.\n\nDo\n\nDeliver",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Vantage Point：AI RFP响应工作流应先治理后工具",
-      "link": "https://vantagepoint.io/blog/ai/ai-rfp-response-workflow-governance",
-      "snippet": "构建基于已审批内容的AI RFP响应流程，强调先建立治理框架再引入自动化工具。",
-      "raw_snippet": "Build an AI RFP response workflow with approved content, review gates, and clear ownership. Plan the process before selecting a platform.",
+      "title": "Hochul州长宣布EliseAI在纽约扩张：创造600岗位、投资1亿美元研发",
+      "link": "https://www.governor.ny.gov/news/governor-hochul-announces-eliseai-create-600-new-jobs-and-invest-100-million-research-and",
+      "snippet": "纽约州州长宣布EliseAI扩建纽约总部，将创造600个就业岗位并投入1亿美元研发。",
+      "raw_snippet": "EliseAI Co-Founder and CEO Minna Song said, “EliseAI started in New York City with the belief that AI could improve the industries people depend on most. The talent here has helped us put that idea to work in housing and healthcare. This expansion will help us grow our team and keep building in New York, helping make it a hub for AI that actually improves people’s everyday lives.” [...] Empire State Development President, CEO and Commissioner Hope Knight said, “EliseAI is a clear example of artificial intelligence delivering real, practical value in the industries people rely on most, from housing to healthcare. By investing significantly in research and development as it expands into new markets, the company is showing how emerging technology can make established industries work better. ESD is proud to support businesses that turn breakthrough ideas into practical products [...] Founded in New York City in 2017, EliseAI develops artificial intelligence-powered technology that helps housing and healthcare providers manage customer interactions and streamline everyday operations. The company will expand its New York City workforce across engineering, product development, research, deployment and sales, drawing on the city's top tier technology talent.",
       "is_chinese": false,
       "source_type": "people",
       "index": 10
+    },
+    {
+      "title": "The Next Era of Enterprise AI with Netomi Founder & CEO Puneet Mehta - Metis Strategy",
+      "link": "https://www.metisstrategy.com/interview/puneet-mehta",
+      "snippet": "In this episode of Technovation, Peter High speaks with Puneet Mehta, Founder an...",
+      "raw_snippet": "In this episode of Technovation, Peter High speaks with Puneet Mehta, Founder and CEO of Netomi, about the evolving role of artificial intelligence in the enterprise and the opportunities it presents for business and technology leaders.\n\nPuneet reflects on Netomi’s evolution alongside the broader AI landscape, exploring how emerging capabilities are reshaping customer experiences, enterprise architecture, and traditional approaches to business value. [...] The conversation also examines the growing importance of trust and governance, the changing economics of AI, and how organizations can think beyond automation to pursue more meaningful outcomes.\n\nListen to discover what the next chapter of enterprise AI could mean for your organization.\n\nPodcast: Play in new window | Download\n\nSubscribe: Apple Podcasts | Spotify | Amazon Music | Android | Podcast Index | Deezer | Youtube Music | RSS | More [...] Back to All Episodes\n\n# The Next Era of Enterprise AI with Netomi Founder & CEO Puneet Mehta\n\nLISTEN TO PODCAST\n\n- \n- \n- \n-  Other Platforms\n\n## About the Guest\n\n#### Puneet Mehta\n\n## Episode Overview\n\nWhat will the next era of enterprise AI mean for businesses and their customers?",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Use AI in your small business | Use AI tools safely | Founderz",
+      "link": "https://founderz.com/blog/how-to-use-ai-in-a-small-business",
+      "snippet": "The most common mistakes are buying a tool before defining the problem and shari...",
+      "raw_snippet": "The most common mistakes are buying a tool before defining the problem and sharing customer data without controls. Both disappear when one person owns the process and the rules. Incorporating AI is a management decision before it becomes a technical one. [...] In most small businesses AI takes over tasks, not whole roles. It drafts, summarizes and sorts, while people decide, check and talk to customers. Use the recovered time to sell, serve better and grow your business, and keep a person reviewing anything that reaches a customer.\n\n### How long until a small business sees benefits from AI? [...] AI chatbots can answer frequently asked questions on your website after hours, but test their answers internally before customers see them. Once basic automation works, AI agents for business can chain steps such as sorting an email and creating a task.\n\nFor a marketing team, content creation is the usual first test. Use AI to write the first draft of a newsletter or blog post. Then rewrite the claims in your own voice, since only you know the consumer behavior behind your sales.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Hiring Now: 10,672 Artificial Intelligence Part Time Jobs in Remote – Great Pay & Flexible Hours (November 29, 2026) | Indeed",
+      "link": "https://www.indeed.com/q-artificial-intelligence-part-time-l-remote-jobs.html",
+      "snippet": "- Build innovative products for global users and create meaningful impacts world...",
+      "raw_snippet": "- Build innovative products for global users and create meaningful impacts worldwide.\n- Work with a passionate team to explore emerging technologies and turn ideas into impact.\n- Collaborate with talented professionals from diverse backgrounds around the world, grow through open collaboration, broaden your perspective, and gain global experience.\n- Grow through real business challenges, strengthen your expertise, and unlock new career opportunities. [...] - Build innovative products for global users and create meaningful impacts worldwide.\n- Work with a passionate team to explore emerging technologies and turn ideas into impact.\n- Collaborate with talented professionals from diverse backgrounds around the world, grow through open collaboration, broaden your perspective, and gain global experience.\n- Grow through real business challenges, strengthen your expertise, and unlock new career opportunities. [...] Our team brings together talents from leading global universities such as Cornell, CMU, UMich, Oxford, NUS, and HKU, along with professionals from top technology companies. At Vocalbeats, you will work with exceptional talents to explore the possibilities of AI and build innovative products for global users.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "AI Strategy Services | EY - US",
+      "link": "https://www.ey.com/en_us/services/strategy/ai-strategy-consulting-mergers-acquisitions",
+      "snippet": "Ideate and develop artificial intelligence (AI) products and AI-infused business...",
+      "raw_snippet": "Ideate and develop artificial intelligence (AI) products and AI-infused business models to unlock growth [...] EY helps clients create long-term value for all stakeholders. Enabled by data and technology, our services and solutions provide trust through assurance and help clients transform, grow and operate.\n\nExplore\n\n 1||##\n 2||##\n 3||##\n 4||##\n 5||##\n 6||##\n 7||##\n 8||##\n 9||##\n 10||##\n\nSpotlight\n\nArtificial Intelligence (AI)\n\nStrategy, Transaction & Transformation\n\nAudit\n\nTax Function Operations\n\nClimate Change & Sustainability\n\nEY Partner Ecosystem\n\nTechnology Transformation [...] Jeff Schumacher\n\n3D rendered brain object on top of integrated chips on a computer board \n\nHow neurosymbolic AI finds growth that others cannot see\n\nArtificial intelligence should help companies grow, not just be efficient. Neurosymbolic AI is the AI platform for a company’s growth strategy.\n\nJeff Schumacher\n\nProfessional woman designing pid diagram \n\nAI-powered growth: GenAI as a new engine of US economic performance",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Contact Center AI product Lead / Contact Center Production support ...",
+      "link": "https://www.dice.com/job-detail/16a3e1cb-eac3-489d-b397-bbf84c35ce48",
+      "snippet": "Employers have access to artificial intelligence language tools (“AI”) that help...",
+      "raw_snippet": "Employers have access to artificial intelligence language tools (“AI”) that help generate and enhance job descriptions and AI may have been",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Artificial Intelligence (AI) and Data Science Jobs | Accenture",
+      "link": "https://www.accenture.com/us-en/careers/explore-careers/area-of-interest/ai-data-science-careers",
+      "snippet": "Current Country: United States\n\nBuild AI that changes how the world works.\n\nTry ...",
+      "raw_snippet": "Current Country: United States\n\nBuild AI that changes how the world works.\n\nTry searching using a descriptive phrase or sentence describing your dream job to see customized AI-powered results\n\nPress enter to see the search results\n\nThere are currently no jobs available that match your search criteria.\n\nClick here to view our equal opportunity and other employement statements. [...] Our AI ecosystem partners span, AWS, Google, Snowflake, Databricks, Anthropic, OpenAI, Palantir, and SAP. OpenAI's Frontier Alliance assigned Accenture the systems-integration role: the deployment work AI labs themselves cannot do inside enterprise environments. You'd be joining the team that answers the call. And makes the models work. [...] Only 8% of organizations scale AI at enterprise level. The gap is rarely the technology. It's governance, trust, and responsible integration. At Accenture, responsible AI is embedded in how work gets done, from the first advisory conversation to the final deployment. You'd be building AI that holds up.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in",
+      "link": "https://www.unesco.org/en/articles/artificial-intelligence-and-human-rights-protecting-human-dignity-age-ai",
+      "snippet": "creativity, cultural diversity and sustainable development for the benefit of al...",
+      "raw_snippet": "creativity, cultural diversity and sustainable development for the benefit of all. [...] The event will also highlight the _UNESCO Recommendation on the Ethics of Artificial Intelligence_, the first global standard-setting instrument in this field, and provide a platform for dialogue on how AI can be designed, developed and deployed in ways that are ethical, inclusive, human-centred and rights-based. Discussions will explore the implications of AI for peacebuilding, social cohesion and information integrity, while highlighting its potential to foster innovation, creativity, [...] What we do\n\n       People we serveImage 7People we serve \n       Core functionsImage 8Core functions \n       ObjectivesImage 9Objectives \n       ProgrammesImage 10Programmes \n\n   Resources",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Strategic Product Proposal: The Future of ChatGPT — Affordable Intelligence, Personal AI Continuity and Accelerated Global Integration - ChatGPT - OpenAI Developer Community",
+      "link": "https://community.openai.com/t/strategic-product-proposal-the-future-of-chatgpt-affordable-intelligence-personal-ai-continuity-and-accelerated-global-integration/1422557",
+      "snippet": "Why Competitive Timing Matters&lt;/h2&gt; &lt;p&gt;The artificial intelligence i...",
+      "raw_snippet": "Why Competitive Timing Matters&lt;/h2&gt; &lt;p&gt;The artificial intelligence industry is developing rapidly.&lt;/p&gt; &lt;p&gt;Technology companies are competing not only in model intelligence, but also in accessibility, personalization, distribution, hardware, software integration, and consumer convenience.&lt;/p&gt; &lt;p&gt;Having an exceptional AI model is a major advantage.&lt;/p&gt; &lt;p&gt;However, it may not be sufficient on its own.&lt;/p&gt; &lt;p&gt;A competing AI product with [...] creates lasting value.&lt;/p&gt; &lt;p&gt;Timely execution strengthens competitive leadership.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;OpenAI has an opportunity not merely to participate in this future, but to help define it.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;One AI. One Identity. One Memory. Everywhere.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Thank you for your time, consideration, and continued commitment to the development of artificial intelligence.&lt;/p&gt; &lt;p&gt;Respectfully [...] than a distant possibility.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;The future of artificial intelligence will not be determined solely by who builds the smartest model, but also by who makes intelligence most accessible, useful, and naturally integrated into everyday life.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;OpenAI should pursue innovation proactively while maintaining its commitments to safety, reliability, privacy, and responsible development.&lt;/p&gt; &lt;p&gt;Speed should not replace",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Chief of Staff - talentpluto | Built In",
+      "link": "https://builtin.com/job/chief-staff/12419790",
+      "snippet": "The Opportunity\n\nAs Chief of Staff, you will work directly alongside the CEO of ...",
+      "raw_snippet": "The Opportunity\n\nAs Chief of Staff, you will work directly alongside the CEO of a fast-growing AI infrastructure startup, operating as a high-caliber generalist across strategy, operations, and execution. This is a high-agency, high-trust role for someone who thrives on ambiguity and outsized ownership.\n\nYou will act as a force multiplier for the leadership team, stepping into the highest-priority problems wherever the business needs them most.\n\nResponsibilities [...] ## What We Do\n\nTalentPluto, which brands its product as Pluto, builds an AI voice agent that learns a professional’s experience, strengths, goals, preferences, and privacy choices through a conversation. It turns that context into a controlled, discoverable career profile so people and AI agents can find and understand candidates. For employers, Pluto identifies and qualifies people who fit open roles, confirms their interest, and facilitates warm introductions when both sides want to connect. [...] About the Company\n\nOur partner is a fast-growing, seed-stage AI infrastructure startup building an end-to-end testing and observability platform for conversational AI, spanning both voice and chat agents. In under a year they have surpassed seven figures in ARR, backed by top-tier investors, and count global enterprises and Fortune 500 brands among their customers.\n\nThe Opportunity",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Principal AI Product Manager, Agent Experience Insights - Conviva | Built In San Francisco",
+      "link": "https://www.builtinsf.com/job/principal-ai-product-manager-agent-experience-insights/12600194",
+      "snippet": "Agent effectiveness is the defining problem of the AI agent industry, and it is ...",
+      "raw_snippet": "Agent effectiveness is the defining problem of the AI agent industry, and it is still unsolved. Conviva has the technology, the customers and the head start to be the company that solves it. Agent Experience Insights (AEI) is our answer to the core of that problem: understanding how well an agent actually works, where and why it falls short, and what to change to make it better. We are hiring a Principal AI Product Manager to build industry-leading AI solutions in AEI.\n\nAbout Conviva [...] - Move fast. Prioritize ruthlessly, manage tradeoffs, unblock teams and ship at a pace that keeps us ahead of the industry.\n- Represent the product. Explain our point of view clearly to customers, prospects and the market. [...] Who you are\n\nProduct leadership",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "AI Product Builder at The Cigna Group - United States Remote",
+      "link": "https://www.remoterocketship.com/us/company/thecignagroup/jobs/ai-product-builder-united-states-remote-9",
+      "snippet": "The Cigna Group is hiring remotely in United States. Apply now. Find more great ...",
+      "raw_snippet": "The Cigna Group is hiring remotely in United States. Apply now. Find more great remote jobs like this on Remote Rocketship.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Post - X",
+      "link": "https://x.com/CNN/status/2127448849643983316",
+      "snippet": "Anthropic has paused the general release of new advanced artificial intelligence...",
+      "raw_snippet": "Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Approaches to Measuring the Impact of Artificial Intelligence in Government | OECD",
+      "link": "https://www.oecd.org/en/publications/approaches-to-measuring-the-impact-of-artificial-intelligence-in-government_ce9b3ad9-en.html",
+      "snippet": "Coherent implementation enables the conditions for credible evaluation. Implemen...",
+      "raw_snippet": "Coherent implementation enables the conditions for credible evaluation. Implementation decisions, particularly those concerning data collection, determine whether AI impacts can later be measured reliably. Approval and funding processes can assess measurement readiness and resource evaluation beyond launch, proportionate to the investment. It helps to adapt project management to AI, with change management treated as a distinct workstream, since even a technically capable system may show weak [...] AI is the right solution, and turn intended public value outcomes into measurable indicators with baselines and targets. It examines the delivery decisions that determine whether impact can later be assessed credibly, from funding and project management to data collection and procurement. It also addresses what to do once systems are live, from monitoring performance and evaluating results to using the evidence to decide whether to continue, adapt, scale or stop an investment. Throughout, the [...] many systems are probabilistic, behave differently across contexts and can change as data, models and user behaviour evolve. Outcomes also depend on organisational and behavioural change, not technical deployment alone. Generative AI outputs vary and often have multiple correct answers, while agentic systems can take actions across multiple steps of a workflow.",
+      "is_chinese": false,
+      "source_type": "people"
     }
   ]
 }
