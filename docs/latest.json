@@ -1,99 +1,81 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "header": {
     "title": "🤖 AI业界动态早报",
     "subtitle": "machinariumAIsupport | 每日早8点自动推送"
   },
   "news": [
     {
-      "title": "NC State大学图书馆：AI与IRB教育研究工作坊",
-      "link": "https://www.lib.ncsu.edu/workshops/artificial-intelligence-ai-and-irb-educational-research-section/2026-11-30",
-      "snippet": "北卡州立大学图书馆开设“AI与IRB：教育研究”工作坊，学员需满足选课条件或获教师许可。",
-      "raw_snippet": "workshop, or have instructor permission to enroll. Non-student faculty and staff are exempt from the training prerequisite. [...] translation, or accessibility tools. Attendees must have a basic understanding of standard IRB procedures, FERPA, and secondary data. [...] Workshop Prerequisite & Eligibility: Students—including graduate students who hold faculty or staff roles—must successfully complete IRB Basics Part 1 or obtain instructor permission to enroll. REPORTER will not allow students to register for this workshop unless they have either already completed IRB Basics: Part 1, have an active registration for a IRB Basics Part 1 instance that will take place before the Artificial Intelligence (AI) and the IRB (Educational Research section) workshop, or",
+      "title": "OpenAI融资轮次难以完成，投资者对AI日益存疑",
+      "link": "https://gizmodo.com/openai-struggles-to-close-funding-round-as-investors-grow-skeptical-of-ai-2000847597",
+      "snippet": "据《金融时报》援引匿名财务顾问称，...",
+      "raw_snippet": "The Financial Times cites anonymous financial advisers, who reportedly said that not a single high net-worth client of theirs has expressed interest in OpenAI’s latest funding round, a first-of-its-kind indifference among AI investment rounds. If AI investment sentiment continues as is, or perhaps worsens, then OpenAI can expect to IPO at a lower valuation than what they have in mind. The company was reportedly pursuing a $1.4 trillion valuation before setting its sights on a lower $1.25 [...] OpenAI has long been an investor’s darling, acing through funding rounds and inking record deals. But now, a new Financial Times report paints a dramatically different picture, one that shows increasing worries about OpenAI’s valuation. [...] on a lower $1.25 trillion valuation. As for where OpenAI’s valuation will be next year? At this point, who knows.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 1
     },
     {
-      "title": "法国人工智能创新考察团（巴黎，2026年11月30日）",
-      "link": "https://www.briefia.fr/meetups/innovation-mission-to-france-artificial-intelligence-ai-paris-2026-11-30",
-      "snippet": "该AI赴法创新考察活动将于2026年11月30日在巴黎举行，提供官方票务链接与简要议程。",
-      "raw_snippet": "Lien vers la billetterie officielle (createwith.com) [...] Innovation Mission to France: Artificial Intelligence (AI)\n\nPrésentiel · Demain\n\nÉcosystème IA · Innovation\n\n# Innovation Mission to France: Artificial Intelligence (AI)\n\nMission de quatre jours dédiée aux collaborations et opportunités de partenariat dans l’écosystème français de l’IA.\n\nQuand\n\nlundi 30 novembre 2026 à 01h00\n\nOù\n\nParis\n\nOrganisateur\n\nNetherlands Enterprise Agency, Dutch Innovation Attaché Network in France, AIC4NL, Digital Holland\n\nFormat\n\nPrésentiel\n\nS'inscrire au meetup",
+      "title": "Anthropic IPO募资916亿美元，算力账单持续攀升",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-raised-91-6-billion-001802600.html",
+      "snippet": "尽管该银行预计AI采用率将增长，但其更青睐...",
+      "raw_snippet": "While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the infrastructure.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 2
     },
     {
-      "title": "2026-2027年美国人工智能会议列表",
-      "link": "https://www.allconferencealert.com/usa/responsible-ai",
-      "snippet": "未来两年美国AI大会覆盖纽约、波士顿、拉斯维加斯、芝加哥和迈阿密等主要城市。",
-      "raw_snippet": "01. New York\n02. Boston\n03. Las Vegas\n04. Chicago\n05. Miami\n06. Washington\n07. Los Angeles\n08. Houston\n09. Philadelphia\n10. Orlando\n11. San Diego\n12. Denver\n13. New Orleans\n14. Atlanta\n15. Santa Clara\n16. Salem\n17. Dallas\n18. Seattle\n19. Texas\n20. San Antonio\n21. Phoenix\n22. San Francisco\n23. Hawaii\n24. Oklahoma City\n25. Memphis\n26. Oakland\n27. springfield\n28. Florida\n29. Honolulu\n30. Charleston\n31. Columbus\n32. California\n33. Austin\n34. Kansas City\n35. El Paso\n36. Tampa\n37. Augusta [...] |  | International Conference on Robotics, Automation & Intelligent Systems | 18–19 Apr 2027 · New Orleans, USA |\n|  | International Conference on Artificial Intelligence, Machine Learning and Computer Engineering | 18–19 May 2027 · New Orleans, USA |\n|  | International Conference on AI-Enabled Precision Medicine & Healthcare Innovation | 17–18 Jun 2027 · Las Vegas, USA |\n|  | International Conference on Artificial Intelligence & Future Engineering Systems | 17–18 Jun 2027 · Orlando, USA | [...] The busiest states are New York (110), California (81), and Florida (63), and the leading cities are New York (110), Boston (58), and Las Vegas (51). Many Artificial Intelligence events also cover Computer Science (130), Engineering (100), and Technology (100). January 2027 is the busiest month, with 124 events.",
+      "title": "独家｜Khosla领投芯片初创公司Etched新融资，估值达400亿美元——WSJ",
+      "link": "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742",
+      "snippet": "据WSJ Pro，Etched正洽谈新一轮融资。",
+      "raw_snippet": "WSJ Pro\n\nEtched is in talks to raise a new round of funding led by Khosla Ventures that would value the artificial intelligence hardware startup at $40 billion, not including capital raised in the round, according to people familiar with the matter.\n\nEtched didn’t respond to requests for comment. The round isn’t finalized, and terms could change.\n\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8",
       "is_chinese": false,
       "source_type": "funding",
       "index": 3
     },
     {
-      "title": "Beyond the Bedside：AI如何变革医疗护理",
-      "link": "https://www.eventbrite.com/e/beyond-the-bedside-how-artificial-intelligence-is-transforming-healthcare-tickets-2004409412510",
-      "snippet": "该活动将于11月30日晚探讨AI在临床实践与患者护理中带来的创新应用与挑战。",
-      "raw_snippet": "these innovations bring to clinical practice and patient care. [...] # Beyond the Bedside: How Artificial Intelligence Is Transforming Healthcare\n\nC\n\nOverview\n\nJoin us for an exciting evening welcoming back Matthew Butler, Director of Artificial Intelligence at Brown Health! [...] The Sigma Theta Tau International Honor Society of Nursing, Delta Upsilon Chapter-at-Large, is pleased to welcome back Matthew Butler, Director of Artificial Intelligence at Brown Health. In this presentation, Matt will explore the latest advancements in artificial intelligence and its evolving integration into healthcare. Particular attention will be given to the development, implementation, and application of AI technologies, as well as the opportunities and implications these innovations",
+      "title": "Augment完成1亿美元B轮融资",
+      "link": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding",
+      "snippet": "据DC Velocity，旧金山AI公司Augment已融资1亿美元。",
+      "raw_snippet": "San Francisco-based AI company Augment has raised $100 million in Series B funding, bringing the start-up’s total funding to $210 million, the company said Tuesday. [...] Augment’s AI operating platform was built to eliminate that waste from the supply chain, while freeing operators to spend more time on customers and growth. [...] “For decades, we’ve accepted that supply chains can only run at the speed of the slowest email responses,” Harish Abbott, Augment’s co-founder and CEO, said in a press release. “For the first time, AI represents a breakthrough that can finally eliminate this costly coordination tax in the supply chain. We’re thrilled to partner with investors like Generation who share that vision.”",
       "is_chinese": false,
       "source_type": "funding",
       "index": 4
     },
     {
-      "title": "欧盟数据驱动劳工监察高级别国际研讨会",
-      "link": "https://euagenda.eu/events/2026/11/30/high-level-international-workshop-on-data-driven-labour-inspection-artificial-intelligence-advanced-risk-analysis-and-international-best-practices",
-      "snippet": "研讨会聚焦AI、高级风险分析及国际最佳实践，促进成员国在劳工监察领域的合作。",
-      "raw_snippet": "It supports cooperation between Member States in the area of social security coordination and contributes to wider European discussions on modern, data-driven approaches to combat labour fraud and undeclared work. The workshop also brings together strategic decision-makers and specialised experts to exchange experiences on data-driven labour inspections, advanced risk analysis and artificial intelligence. [...] Source: ELA · added 6 Nov 2026 · AI reviewed · Report a bug\n\nthe International Labour Organization (ILO), Benelux and the European Labour Authority (ELA). [...] English en\n\nSocial & Employment news, events, publications and jobs, every Monday. Free.\n\nOrganising an EU event? Publish it on EU Agenda",
+      "title": "NeuralGarage完成300万美元A轮融资",
+      "link": "https://justraisedfunding.com/companies/neuralgarage",
+      "snippet": "据JustRaised，NeuralGarage于2026年12月完成300万美元A轮融资。",
+      "raw_snippet": "NeuralGarage raised $3M in a Series A round in December 2026. See the founders, investors and company details on JustRaised.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 5
     },
     {
-      "title": "伦敦商学院AI课程：聚焦人工智能前沿",
-      "link": "https://www.london.edu/executive-education/ai",
-      "snippet": "伦敦商学院推出AI相关课程，Santiago Maestri等学者参与人工智能教学与研究。",
-      "raw_snippet": "Santiago Maestri in blue jumper standing beside textured palm tree trunk in outdoor setting with soft natural lighting.\n\n> \"It's always risky launching a business in uncertain circumstances, but if anything, COVID-19 has accelerated the need for what we do\"\n\nInna Malaia photo wearing a navy blazer and white shirt smiling in modern home interior with staircase visible.\n\nInna Malaia\n\nFounder and Virtual CEO at Bevel World\n\nRead Inna's story [...] Read Inna's story\n\nInna Malaia photo wearing a navy blazer and white shirt smiling in modern home interior with staircase visible.\n\n> \"This course has instilled in me the confidence to engage with clients effectively and propose optimal AI strategies integrated with existing enterprise initiatives\"\n\nGoki Ganesan photo against white backround.\n\nGoki Ganesan\n\nFounder and CEO, Pixous Technologies Private Limited\n\nGoki Ganesan photo against white backround. [...] The De Beers Group\n\nRead Ekaterina's Story\n\nEkaterina Yakovenko wearing a blue textured jacket standing by a window with wooden frames, arms crossed.\n\n> \"Within two months of finishing the programme, I turned a bigger profit.\"\n\nSantiago Maestri in blue jumper standing beside textured palm tree trunk in outdoor setting with soft natural lighting.\n\nSantiago Maestri\n\nTech entrepreneur and CEO of RepuestoLibre\n\nView Santiago's profile",
+      "title": "Anthropic CEO详述AI训练延迟，OpenAI呼应AI护栏呼吁",
+      "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+      "snippet": "OpenAI CEO Sam Altman与总裁Greg Brockman呼应...",
+      "raw_snippet": "- OpenAI CEO Sam Altman and President Greg Brockman echoed those concerns in a separate essay Monday, proposing limits on how far AI intelligence should surpass human intelligence.\n\nThe big picture: For months, researchers and industry leaders have called for slower AI development amid concerns about a widening gap between models' capabilities and humans' ability to control them, and questions over how much power humans may one day cede to superintelligent systems. [...] Zoom out: Altman and Brockman wrote later Monday that AI development must \"preserve individual agency, freedom, and humanity's control over its own future.\"\n\n- They proposed evolving limits on how smart superintelligence can get and shared safety standards for increasingly powerful models. [...] What's inside: A key part of Amodei's thesis in the essay, where he outlined AI legislative priorities, was that \"the risks of AI depend heavily on the choices made by the people who build it, and the societies that govern it.\"",
       "is_chinese": false,
       "source_type": "people",
       "index": 6
     },
     {
-      "title": "Ceres AI预计收入增长30%并任命新CEO",
-      "link": "https://agfundernews.com/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ags-last-mile-ai-challenge",
-      "snippet": "Ceres AI瞄准30%收入增长，并在Krishna Gupta领导下聘请新任首席执行官推动发展。",
-      "raw_snippet": "Chairman Krishna Gupta, who founded ones of Ceres AI’s key investors Remus Capital, said the firm’s proprietary datasets, agronomic expertise and relationships with hundreds of large agribusinesses give it a head start over a new generation of AI startups targeting the sector. [...] Founded in 2014, Ceres AI (formerly Ceres Imaging) emerged from Stanford University with the aim of delivering plant-level intelligence using aerial imaging tech.\n\nWhile it still primarily sources imagery from manned aircraft and satellites, Ceres AI has since evolved into a broader ag intelligence platform capable of ingesting data from multiple sources and generating actionable insights into crop health, irrigation, fertilization and yield. [...] Ag intelligence firm Ceres AI is on course to grow revenues by 30% this year and has brought in a new CEO— agtech veteran Lance Donny—to help tackle the “last mile” AI challenge: how to make AI work in the physical world in ways that generate tangible returns.",
+      "title": "人工智能时代的消费者政策",
+      "link": "https://www.oecd.org/en/events/2026/12/consumer-policy-in-the-age-of-artificial-intelligence.html",
+      "snippet": "探讨AI驱动营销的机遇与风险...",
+      "raw_snippet": "- the opportunities and risks of AI-powered marketing,\n- the impact of AI-enabled products such as chatbots, humanoid robots and AI toys on consumer health and safety,\n- how consumer and product safety authorities can use AI to strengthen policy and enforcement,\n- key opportunities and challenges for international, cross-border and cross-policy co-operation. [...] The 2026 GFCP inaugural event will focus on consumer policy in the age of artificial intelligence. A high-level opening discussion will explore how consumer policy can enable trust, innovation and growth. Thematic sessions will then examine: [...] The Global Forum on Consumer Policy (GFCP) serves as a forum to discuss pressing and future-oriented consumer policy issues from a societal and economic perspective in a multistakeholder process. It draws on behavioural insights and interdisciplinary approaches and fosters co-operation and experience sharing among and within countries including across relevant policy communities.",
       "is_chinese": false,
       "source_type": "people",
       "index": 7
     },
     {
-      "title": "远程AI联合创始人/CPO招聘",
-      "link": "https://jobs.lever.co/ewor/480ef146-4a45-420c-b403-3937279b8a8f?lever-source%5B%5D=Greenline",
-      "snippet": "该远程岗位招募AI初创公司联合创始人兼CPO，要求应聘者具有创业热情与产品战略能力。",
-      "raw_snippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. A salary while you build your startup as you will directly be employed by",
+      "title": "ISACA人工智能基础｜速成课程",
+      "link": "https://firebrand.training/en-be/courses/isaca/artificial-intelligence-fundamentals-certification",
+      "snippet": "课程名称：ISACA人工智能基础｜速成课程...",
+      "raw_snippet": "Title: ISACA Artificial Intelligence (AI) Fundamentals | Accelerated course\n* ISACA Artificial Intelligence (AI) Fundamentals. # ISACA Artificial Intelligence (AI) Fundamentals. Overview   Curriculum   Exam Track   Prerequisites   What's Included   Benefits   Course Dates. On this accelerated **ISACA Artificial Intelligence Fundamentals course,** you will gain a fundamental understanding of AI concepts, principles and uses. At the end of this course, **you’ll sit the ISACA Artificial Intelligence Fundamentals exam**and achieve your certification. Firebrand’s **Lecture | Lab | Review methodology** means you’ll get certified at twice the speed of traditional training, and our status as an ISACA Elite+ Partner means you’ll get access to official courseware, learn from certified instructors, and train in a distraction-free environment. You’ll be provided with the official, self-guided Lab Package provided through **ISACA PERFORM learning experience platform.**. At the end of this accelerated course, you’ll sit the following exam at the **Firebrand Training** centre, covered **Certification Guarantee**:. ### ISACA Artificial Intelligence Fundamentals exam. There are no prerequisites for this accelerated course. Accommodation is included from the night before the course starts. This doesn't apply to online courses. \\*\\*\\* Pass the first time or train again for free as many times as it takes, unlimited for 1 year. ### Seven reasons why you should sit your course with Firebrand Training. * **Two training options.** Choose between residential classroom-based and online courses. * **You'll be certified fast.** With us, you’ll be trained in record time. * **Our course is all-inclusive.** A one-off fee covers all course materials, exams\\*\\*, accommodation\\* and meals\\*. We’re confident you’ll pass your course the first time. * **You’ll learn more.** A day with a traditional training provider generally runs from 9am–5pm, with a nice long break for lunch. With Firebrand, you’ll get at least 12 hours/day of quality learning time with your instructor. Doesn't apply for online courses. ### Are you ready for the course? Get access to free **practice tests** for your course  Free Practice Test. Contact Us See Prices Book course >. ### Thanks you for your interest in this course. Sorry, there are currently no dates available for this course. This course is available in the following Study Modes:. Benefits of our City Centre Courses:. Benefits of our Online Live Courses:. Benefits of our Residential Courses:.",
       "is_chinese": false,
       "source_type": "people",
       "index": 8
-    },
-    {
-      "title": "CEO采纳AI必须了解的两大原则",
-      "link": "https://board.fastcompany.com/fast-company-executive-board/the-2-principles-every-ceo-adopting-ai-needs-to-know/91643739",
-      "snippet": "文章指出，各部门AI素养及另一关键原则是企业CEO成功落地人工智能应用的基础。",
-      "raw_snippet": "1. AI literacy across every department. Artificial intelligence is only as secure and effective as the human using it. True literacy is not",
-      "is_chinese": false,
-      "source_type": "people",
-      "index": 9
-    },
-    {
-      "title": "Hochul州长宣布EliseAI在纽约扩张：创造600岗位、投资1亿美元研发",
-      "link": "https://www.governor.ny.gov/news/governor-hochul-announces-eliseai-create-600-new-jobs-and-invest-100-million-research-and",
-      "snippet": "纽约州州长宣布EliseAI扩建纽约总部，将创造600个就业岗位并投入1亿美元研发。",
-      "raw_snippet": "EliseAI Co-Founder and CEO Minna Song said, “EliseAI started in New York City with the belief that AI could improve the industries people depend on most. The talent here has helped us put that idea to work in housing and healthcare. This expansion will help us grow our team and keep building in New York, helping make it a hub for AI that actually improves people’s everyday lives.” [...] Empire State Development President, CEO and Commissioner Hope Knight said, “EliseAI is a clear example of artificial intelligence delivering real, practical value in the industries people rely on most, from housing to healthcare. By investing significantly in research and development as it expands into new markets, the company is showing how emerging technology can make established industries work better. ESD is proud to support businesses that turn breakthrough ideas into practical products [...] Founded in New York City in 2017, EliseAI develops artificial intelligence-powered technology that helps housing and healthcare providers manage customer interactions and streamline everyday operations. The company will expand its New York City workforce across engineering, product development, research, deployment and sales, drawing on the city's top tier technology talent.",
-      "is_chinese": false,
-      "source_type": "people",
-      "index": 10
     }
   ]
 }

@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-02",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "OpenAI融资轮次难以完成，投资者对AI日益存疑",
+      "link": "https://gizmodo.com/openai-struggles-to-close-funding-round-as-investors-grow-skeptical-of-ai-2000847597",
+      "snippet": "据《金融时报》援引匿名财务顾问称，...",
+      "raw_snippet": "The Financial Times cites anonymous financial advisers, who reportedly said that not a single high net-worth client of theirs has expressed interest in OpenAI’s latest funding round, a first-of-its-kind indifference among AI investment rounds. If AI investment sentiment continues as is, or perhaps worsens, then OpenAI can expect to IPO at a lower valuation than what they have in mind. The company was reportedly pursuing a $1.4 trillion valuation before setting its sights on a lower $1.25 [...] OpenAI has long been an investor’s darling, acing through funding rounds and inking record deals. But now, a new Financial Times report paints a dramatically different picture, one that shows increasing worries about OpenAI’s valuation. [...] on a lower $1.25 trillion valuation. As for where OpenAI’s valuation will be next year? At this point, who knows.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "Anthropic IPO募资916亿美元，算力账单持续攀升",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-raised-91-6-billion-001802600.html",
+      "snippet": "尽管该银行预计AI采用率将增长，但其更青睐...",
+      "raw_snippet": "While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the infrastructure.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "独家｜Khosla领投芯片初创公司Etched新融资，估值达400亿美元——WSJ",
+      "link": "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742",
+      "snippet": "据WSJ Pro，Etched正洽谈新一轮融资。",
+      "raw_snippet": "WSJ Pro\n\nEtched is in talks to raise a new round of funding led by Khosla Ventures that would value the artificial intelligence hardware startup at $40 billion, not including capital raised in the round, according to people familiar with the matter.\n\nEtched didn’t respond to requests for comment. The round isn’t finalized, and terms could change.\n\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "Augment完成1亿美元B轮融资",
+      "link": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding",
+      "snippet": "据DC Velocity，旧金山AI公司Augment已融资1亿美元。",
+      "raw_snippet": "San Francisco-based AI company Augment has raised $100 million in Series B funding, bringing the start-up’s total funding to $210 million, the company said Tuesday. [...] Augment’s AI operating platform was built to eliminate that waste from the supply chain, while freeing operators to spend more time on customers and growth. [...] “For decades, we’ve accepted that supply chains can only run at the speed of the slowest email responses,” Harish Abbott, Augment’s co-founder and CEO, said in a press release. “For the first time, AI represents a breakthrough that can finally eliminate this costly coordination tax in the supply chain. We’re thrilled to partner with investors like Generation who share that vision.”",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "NeuralGarage完成300万美元A轮融资",
+      "link": "https://justraisedfunding.com/companies/neuralgarage",
+      "snippet": "据JustRaised，NeuralGarage于2026年12月完成300万美元A轮融资。",
+      "raw_snippet": "NeuralGarage raised $3M in a Series A round in December 2026. See the founders, investors and company details on JustRaised.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "Anthropic CEO详述AI训练延迟，OpenAI呼应AI护栏呼吁",
+      "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+      "snippet": "OpenAI CEO Sam Altman与总裁Greg Brockman呼应...",
+      "raw_snippet": "- OpenAI CEO Sam Altman and President Greg Brockman echoed those concerns in a separate essay Monday, proposing limits on how far AI intelligence should surpass human intelligence.\n\nThe big picture: For months, researchers and industry leaders have called for slower AI development amid concerns about a widening gap between models' capabilities and humans' ability to control them, and questions over how much power humans may one day cede to superintelligent systems. [...] Zoom out: Altman and Brockman wrote later Monday that AI development must \"preserve individual agency, freedom, and humanity's control over its own future.\"\n\n- They proposed evolving limits on how smart superintelligence can get and shared safety standards for increasingly powerful models. [...] What's inside: A key part of Amodei's thesis in the essay, where he outlined AI legislative priorities, was that \"the risks of AI depend heavily on the choices made by the people who build it, and the societies that govern it.\"",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "人工智能时代的消费者政策",
+      "link": "https://www.oecd.org/en/events/2026/12/consumer-policy-in-the-age-of-artificial-intelligence.html",
+      "snippet": "探讨AI驱动营销的机遇与风险...",
+      "raw_snippet": "- the opportunities and risks of AI-powered marketing,\n- the impact of AI-enabled products such as chatbots, humanoid robots and AI toys on consumer health and safety,\n- how consumer and product safety authorities can use AI to strengthen policy and enforcement,\n- key opportunities and challenges for international, cross-border and cross-policy co-operation. [...] The 2026 GFCP inaugural event will focus on consumer policy in the age of artificial intelligence. A high-level opening discussion will explore how consumer policy can enable trust, innovation and growth. Thematic sessions will then examine: [...] The Global Forum on Consumer Policy (GFCP) serves as a forum to discuss pressing and future-oriented consumer policy issues from a societal and economic perspective in a multistakeholder process. It draws on behavioural insights and interdisciplinary approaches and fosters co-operation and experience sharing among and within countries including across relevant policy communities.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "ISACA人工智能基础｜速成课程",
+      "link": "https://firebrand.training/en-be/courses/isaca/artificial-intelligence-fundamentals-certification",
+      "snippet": "课程名称：ISACA人工智能基础｜速成课程...",
+      "raw_snippet": "Title: ISACA Artificial Intelligence (AI) Fundamentals | Accelerated course\n* ISACA Artificial Intelligence (AI) Fundamentals. # ISACA Artificial Intelligence (AI) Fundamentals. Overview   Curriculum   Exam Track   Prerequisites   What's Included   Benefits   Course Dates. On this accelerated **ISACA Artificial Intelligence Fundamentals course,** you will gain a fundamental understanding of AI concepts, principles and uses. At the end of this course, **you’ll sit the ISACA Artificial Intelligence Fundamentals exam**and achieve your certification. Firebrand’s **Lecture | Lab | Review methodology** means you’ll get certified at twice the speed of traditional training, and our status as an ISACA Elite+ Partner means you’ll get access to official courseware, learn from certified instructors, and train in a distraction-free environment. You’ll be provided with the official, self-guided Lab Package provided through **ISACA PERFORM learning experience platform.**. At the end of this accelerated course, you’ll sit the following exam at the **Firebrand Training** centre, covered **Certification Guarantee**:. ### ISACA Artificial Intelligence Fundamentals exam. There are no prerequisites for this accelerated course. Accommodation is included from the night before the course starts. This doesn't apply to online courses. \\*\\*\\* Pass the first time or train again for free as many times as it takes, unlimited for 1 year. ### Seven reasons why you should sit your course with Firebrand Training. * **Two training options.** Choose between residential classroom-based and online courses. * **You'll be certified fast.** With us, you’ll be trained in record time. * **Our course is all-inclusive.** A one-off fee covers all course materials, exams\\*\\*, accommodation\\* and meals\\*. We’re confident you’ll pass your course the first time. * **You’ll learn more.** A day with a traditional training provider generally runs from 9am–5pm, with a nice long break for lunch. With Firebrand, you’ll get at least 12 hours/day of quality learning time with your instructor. Doesn't apply for online courses. ### Are you ready for the course? Get access to free **practice tests** for your course  Free Practice Test. Contact Us See Prices Book course >. ### Thanks you for your interest in this course. Sorry, there are currently no dates available for this course. This course is available in the following Study Modes:. Benefits of our City Centre Courses:. Benefits of our Online Live Courses:. Benefits of our Residential Courses:.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    }
+  ]
+}

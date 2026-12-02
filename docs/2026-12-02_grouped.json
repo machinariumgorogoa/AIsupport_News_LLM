@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "OpenAI融资轮次难以完成，投资者对AI日益存疑",
+          "link": "https://gizmodo.com/openai-struggles-to-close-funding-round-as-investors-grow-skeptical-of-ai-2000847597",
+          "snippet": "据《金融时报》援引匿名财务顾问称，...",
+          "index": 1
+        },
+        {
+          "title": "Anthropic IPO募资916亿美元，算力账单持续攀升",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-raised-91-6-billion-001802600.html",
+          "snippet": "尽管该银行预计AI采用率将增长，但其更青睐...",
+          "index": 2
+        },
+        {
+          "title": "独家｜Khosla领投芯片初创公司Etched新融资，估值达400亿美元——WSJ",
+          "link": "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742",
+          "snippet": "据WSJ Pro，Etched正洽谈新一轮融资。",
+          "index": 3
+        },
+        {
+          "title": "Augment完成1亿美元B轮融资",
+          "link": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding",
+          "snippet": "据DC Velocity，旧金山AI公司Augment已融资1亿美元。",
+          "index": 4
+        },
+        {
+          "title": "NeuralGarage完成300万美元A轮融资",
+          "link": "https://justraisedfunding.com/companies/neuralgarage",
+          "snippet": "据JustRaised，NeuralGarage于2026年12月完成300万美元A轮融资。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Anthropic CEO详述AI训练延迟，OpenAI呼应AI护栏呼吁",
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+          "snippet": "OpenAI CEO Sam Altman与总裁Greg Brockman呼应...",
+          "index": 6
+        },
+        {
+          "title": "人工智能时代的消费者政策",
+          "link": "https://www.oecd.org/en/events/2026/12/consumer-policy-in-the-age-of-artificial-intelligence.html",
+          "snippet": "探讨AI驱动营销的机遇与风险...",
+          "index": 7
+        },
+        {
+          "title": "ISACA人工智能基础｜速成课程",
+          "link": "https://firebrand.training/en-be/courses/isaca/artificial-intelligence-fundamentals-certification",
+          "snippet": "课程名称：ISACA人工智能基础｜速成课程...",
+          "index": 8
+        }
+      ]
+    }
+  ]
+}
