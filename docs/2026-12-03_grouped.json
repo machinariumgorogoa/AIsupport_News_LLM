@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-03",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "Listen Labs 收购、估值、融资及投资者动态 | Multiples | Presight AI 数字化转型服务",
+          "link": "https://multiples.vc/private-comps/listen-labs",
+          "snippet": "[Presight AI 提供数字化转型服务；Listen Labs 收购、估值及投资者动态受关注。]",
+          "index": 1
+        },
+        {
+          "title": "AI 如何动摇收购案例",
+          "link": "https://www.winstontaylor.com/insights/how-ai-is-unsettling-the-acquisition-case",
+          "snippet": "[AI 正改变并购逻辑：早期阶段的部分收购越来越多地由数据与算法驱动，传统评估框架面临挑战。]",
+          "index": 2
+        },
+        {
+          "title": "IPOPulse-AI：一项探索性机器学习决策研究",
+          "link": "https://www.mdpi.com/1911-8074/19/12/980/pdf",
+          "snippet": "[IPOPulse-AI 是一款由 AI 驱动的金融决策工具，用于探索性机器学习分析。]",
+          "index": 3
+        },
+        {
+          "title": "Shield AI 股票：估值、融资及投资方式",
+          "link": "https://nextroundcap.com/companies/shield-ai",
+          "snippet": "[该公司于 2026 年 3 月宣布 15 亿美元 G 轮融资，估值达 120 亿美元，引发投资者广泛关注。]",
+          "index": 4
+        },
+        {
+          "title": "智源 AI 估值达 600 亿元：囤积资源、放缓技术竞赛节奏",
+          "link": "https://eu.36kr.com/en/p/4095900425623431",
+          "snippet": "[在成熟的一级市场交易结构下，智源 AI 估值突破 600 亿元，储备充足资源以放慢紧迫的技术竞赛节奏。]",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "赛诺菲 AI 解决方案数字产品负责人",
+          "link": "https://jobs.sanofi.com/en/job/toronto/digital-product-owner-ai-solutions/2649/47433009472",
+          "snippet": "[赛诺菲招聘数字产品负责人，主导 AI 解决方案落地；其将 AI 定义为任何使用自动化或自主系统的技术。]",
+          "index": 6
+        },
+        {
+          "title": "大学 Launch AI 人工智能项目经理",
+          "link": "https://www.higheredjobs.com/institution/details.cfm?JobCode=179631265&Title=Launch+AI+Project+Manager+for+Artificial+Intelligence+in+Higher+Education",
+          "snippet": "[Launch AI 是该校全校范围的 AI 学习与倡议项目，现招募人工智能项目经理推动实施。]",
+          "index": 7
+        },
+        {
+          "title": "雇主希望员工会用 AI 且能独立思考：Lumina 与盖洛普调查",
+          "link": "https://foxbaltimore.com/news/nation-world/employers-want-workers-who-can-use-ai-but-think-for-themselves-lumina-gallup-survey",
+          "snippet": "[Lumina 与 Gallup 调查显示，雇主希望员工善用 AI 工具，同时保持独立思考和判断能力。]",
+          "index": 8
+        },
+        {
+          "title": "Parag Agrawal 如何为 AI 世界重建互联网",
+          "link": "https://www.globalindian.com/story/cover-story/from-his-twitter-exit-to-founding-parallel-parag-agrawal-is-winning-the-next-chapter-of-internet-with-ai",
+          "snippet": "[Parag Agrawal 的职业轨迹引人注目，他正致力于在 AI 时代重塑互联网基础设施与生态。]",
+          "index": 9
+        },
+        {
+          "title": "人工智能与区块链讨论——圣地亚哥科技圈",
+          "link": "https://sdtechscene.org/event/artificial-intelligence-and-blockchain-discussion-2/2026-12-03",
+          "snippet": "[圣地亚哥科技圈举办 AI 与区块链主题讨论，聚焦两大技术融合及未来发展前景。]",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
