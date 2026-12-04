@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-04",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "AI初创公司Cognition估值达780亿美元",
+      "link": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03",
+      "snippet": "Cognition周四宣布完成超30亿美元融资，公司估值达780亿美元。",
+      "raw_snippet": "AI startup Cognition said on Thursday it has raised more than $3 ​billion at a $78 billion valuation, more ‌than 60% higher than the $48 billion valuation",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "以色列AI智能体公司Wonderful融资1.5亿美元，估值20亿美元",
+      "link": "https://en.globes.co.il/en/article-israeli-ai-agents-co-wonderful-raises-150m-at-2b-valuation-1001537395",
+      "snippet": "由CEO Bar Winkler于2025年初创立，本轮融资后估值达20亿美元。",
+      "raw_snippet": "Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "人工智能与医学教育成本：条件性前景、结构性障碍与政策要务",
+      "link": "https://www.im.org/learning/textbooks-guides-primers/publication/artificial-intelligence-and-the-cost-of-medical-education",
+      "snippet": "文章探讨AI降低医学教育成本的条件性前景、结构性障碍及治理政策。",
+      "raw_snippet": "oversight, and governance. [...] Jorge Cervantes, MD, PhD, Vijay Rajput, MD\n\nIntroduction:  \nTechnological innovations have often reduced production costs by automating labor, increasing productivity, and enabling economies of scale.1 Advocates of artificial intelligence (AI) in medical education suggest that large-scale automation of certain teaching and administrative tasks will yield substantial cost savings.2 [...] While AI offers unprecedented opportunities to transform how future clinicians learn, there are substantial and unavoidable costs associated with integrating AI into medical education. Different from the pharmaceutical industry, here the “product” is a competent clinician whose skills must meet legal, ethical, and patient safety standards. AI systems must support skill acquisition, assessment validity, and accreditation compliance. These requirements impose costs for validation, oversight, and",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "人工智能与区块链讨论——圣地亚哥科技圈",
+      "link": "https://sdtechscene.org/event/artificial-intelligence-and-blockchain-discussion-2/2026-12-03",
+      "snippet": "圣地亚哥科技圈举办人工智能与区块链技术及应用讨论活动。",
+      "raw_snippet": "Title: Artificial Intelligence and Blockchain Discussion - San Diego Tech Scene\nEvent Series:   Artificial Intelligence and Blockchain Discussion. ## Artificial Intelligence and Blockchain Discussion. ### December 3 @ 4:00 pm - 5:00 pm. Join us for an engaging discussion on the latest advancements in Artificial Intelligence and Blockchain technology. Our event will cover topics such as Machine Learning, Ethereum, Smart Contracts, and how these innovations are shaping the future of Decentralized Systems & Applications. Whether you are a tech enthusiast, developer, or industry professional, this event will offer valuable insights into the intersection of AI and Blockchain. In this meetup, we will dive deep into the potential of leveraging AI within Blockchain networks, the impact of Cryptocurrency on decentralized systems, and the evolution of Bitcoin in the digital landscape. From understanding the basics of Blockchain to exploring real-world applications of Smart Contracts, this event is designed to cater to individuals at all levels of expertise. Don’t miss this opportunity to network with like-minded individuals and gain valuable knowledge about the dynamic world of Artificial Intelligence and Blockchain. ## Details. 4:00 pm - 5:00 pm. * Event Categories: AI, Blockchain, Discussions. ## Venue. ## Related Events. * From Science to Scale: Financing, Licensing & Strategic Growth in Life Sciences. November 2 @ 10:30 am - 12:00 pm. ### AI Open Office Hours. * From AI Experiments to Real Customer Impact: Human-Centered AI Is the New Way to Build Businesses That Last. ### Event Navigation. ### COMMUNITY PARTNERS:. ### Site Links. ### About SD Tech Scene. Weekly Coffee ChatLet’s Code.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "南澳住房不安全与癌症：基于AI的全州癌症支持服务洞察",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42983804",
+      "snippet": "研究利用AI分析全州癌症支持服务数据，揭示住房不安全与癌症的关联。",
+      "raw_snippet": "## Keywords\n\nartificial intelligence, cancer, cancer support services, health equity, homelessness, housing insecurity, large language model, social determinants of health\n\n## MeSH Terms\n\n- Humans\n- Artificial Intelligence\n- Neoplasms / epidemiology, therapy\n- Housing / statistics & numerical data\n- Retrospective Studies\n- South Australia / epidemiology\n- Ill-Housed Persons / statistics & numerical data [...] ## Objective\n\nThis study demonstrates the use of a locally hosted, offline artificial intelligence approach to identify, quantify, and describe housing-related needs documented in routine case notes from a statewide cancer support service.\n\n## Methods [...] ## Conclusions\n\nFindings highlight the utility of a privacy-preserving artificial intelligence approach to identify, quantify, and describe community needs at the intersection of housing and cancer care within large-scale, routinely collected service data. Although drawn from a single service, the findings align with existing evidence supporting coordinated pathways linking oncology, social, and housing services, and greater policy recognition of housing within cancer care.\n\n## Keywords",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "Marketing AI Institute",
+      "link": "https://www.marketingaiinstitute.com",
+      "snippet": "面向营销的人工智能 | 2026年11月13日 | 该书由Marketing AI Institute创始人撰写，探讨人工智能在营销中的应用。",
+      "raw_snippet": "Nov 13, 2026\n\nIn this book, Marketing AI Institute’s Founder & CEO, Paul Roetzer, and Chief Content Officer, Mike Kaput, join forces to show marketers how to embrace AI and make it their competitive advantage.\n\nIt is an essential blueprint to understanding and applying AI in marketing. [...] Take the next step in transforming your company and career with AI. Join us for a 60-minute free webinar to learn how to scale AI responsibly in your organization.\n\nMarketing AI Institute is a media, event, and online education company making AI approachable and accessible to marketing and business leaders around the world. [...] ✓ AI agents, automation, and marketing workflows\n\n✓ AI strategy, transformation, and ROI\n\n✓ Insights from Paul Roetzer, Andrew Yang, Karen Hao, Kevin Roose, and more\n\nDecember 2\n\nOur live Intro to AI class is free and will help you understand the latest trends in AI and what it’s capable of doing. Professionals of all levels are encouraged to join. Take 1 hour to launch your AI transformation!\n\nDate to be announced",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Go.AI融资8500万美元内幕：为受监管行业扩展AI",
+      "link": "https://www.eventbrite.com/e/inside-goais-85-million-raise-scaling-ai-for-regulated-industries-tickets-2002770206601?aff=ebdssbdestsearch",
+      "snippet": "Eventbrite活动 | 活动探讨Go.AI如何在医疗等受监管行业构建和规模化AI应用。",
+      "raw_snippet": "What does it take to build and scale AI that healthcare and other regulated industries can confidently adopt? Join MATTER CEO Steven Collens for a fireside chat with David Moscatelli, CEO and co-founder of Go.AI, following the company’s $85 million Series A funding round. Led by Updata Partners, with participation from existing investors GFT Ventures and LAUNCH, the round brings Go.AI’s total funding to $90 million to date. The Chicago-based company combines hardware and software to enable [...] Moscatelli will share insights from his entrepreneurial and fundraising journey, including how Go.AI has grown to serve more than 200 customers while remaining profitable. The conversation will explore the challenges of bringing AI into regulated settings and the company’s plans to expand its engineering team, advance its technology and invest in customer education. The conversation will also examine how education builds trust in AI, how the technology can support people in their work and what [...] software to enable organizations to deploy AI within their own secure environments, keeping sensitive data under their control.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "创业者AI工具",
+      "link": "https://projectcandor.com/guest/ai-tools-for-entrepreneurs-jason-francis",
+      "snippet": "Jason Francis | 连续创业者、投资人Jason Francis介绍面向创业者的AI工具与经验。",
+      "raw_snippet": "Jason Francis is a serial entrepreneur, investor, and co-founder of Willo, an AI platform designed to help anyone build and grow a business without",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "企业风险管理：战略决策、治理与组织韧性",
+      "link": "https://www.garp.org/membership/chapters/meetings/2026-12-03-latam-chapter-meeting",
+      "snippet": "讨论风险偏好、新兴风险、人工智能及治理对企业韧性的影响。",
+      "raw_snippet": "on risk appetite, emerging risks, artificial intelligence, business continuity and crisis governance. [...] Attendees will gain insights into:\n\n Integrating risks and opportunities into strategy and business decision-making;\n Clarifying the respective roles of boards and executive leadership in risk oversight and management;\n Using risk appetite, tolerance, and capacity to inform strategic choices;\n Assessing the implications of emerging and interconnected risks, artificial intelligence and polycrisis;\n Strengthening organizational resilience, business continuity and crisis preparedness. [...] Abraham Mohamed Izquierdo Garcia  \n Managing Director Traded & Treasury Risks, Grupo Financiero Banorte, Mexico\n\n## See What's Upcoming\n\nExplore our calendar of events on financial risk, AI, sustainability and climate, and more.\n\nView Events",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "NEJM AI",
+      "link": "https://www.ai.nejm.org",
+      "snippet": "以严格随机对照试验和研究标准评估AI与机器学习的临床应用 | NEJM AI刊文通过严格RCT标准评估AI与机器学习在诊疗中的应用。",
+      "raw_snippet": "### Targeted Therapy in Guillain–Barré Syndrome: Is IgG Cleavage the Next Step?\n\n  K.Y. Batley and Z. Gonzalez Castillo\n + Review Article\n  + Nov 24, 2026\n\n  ### Diagnostic Genetic Testing — Indications, Effectiveness, and Evolving Practice\n\n  J. Ji and M. A. Deardorff\n + Original Article\n  + Nov 24, 2026\n\n  ### Lumigolix versus Ganirelix in Controlled Ovarian Hyperstimulation for Assisted Reproductive Technologies\n\n  Y. Song and Others\n\n + Conversation\n  + Nov 24, 2026\n  + FREE [...] M. Nedoszytko\n\n  AI tools allow clinicians to build prototypes of clinical software, but they must partner with engineers, security specialists, and regulators to create products that are ready for clinical use.\n\n + Perspective\n  + Nov 04, 2026\n\n  ### Physical Limits to AI Substitution across Physician Specialties — Implications for the Physician Workforce\n\n  D. Zeltzer and Others [...] ### IVUS or Angiography to Guide Complex High-Risk PCI\n + Correspondence\n  + Dec 03, 2026\n\n  ### A Liver-Targeted CIDEB siRNA in Adults with MASLD\n\n + Case Study\n  + Dec 02, 2026\n\n  ### A Man with Periorbital Edema and Conjunctival Injection\n\n  K.M. McKay and Others\n + Guideline Watch\n  + Dec 02, 2026\n\n  ### Updated Guidance on Asthma Management\n\n  D.J. Amrol\n + Journal Watch\n  + Dec 01, 2026\n\n  ### When Newborns Don’t Receive Vitamin K Prophylaxis\n\n  A. Cheung\n\n + Editorial\n  + Nov 24, 2026",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}

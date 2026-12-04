@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-04",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "AI初创公司Cognition估值达780亿美元",
+          "link": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03",
+          "snippet": "Cognition周四宣布完成超30亿美元融资，公司估值达780亿美元。",
+          "index": 1
+        },
+        {
+          "title": "以色列AI智能体公司Wonderful融资1.5亿美元，估值20亿美元",
+          "link": "https://en.globes.co.il/en/article-israeli-ai-agents-co-wonderful-raises-150m-at-2b-valuation-1001537395",
+          "snippet": "由CEO Bar Winkler于2025年初创立，本轮融资后估值达20亿美元。",
+          "index": 2
+        },
+        {
+          "title": "人工智能与医学教育成本：条件性前景、结构性障碍与政策要务",
+          "link": "https://www.im.org/learning/textbooks-guides-primers/publication/artificial-intelligence-and-the-cost-of-medical-education",
+          "snippet": "文章探讨AI降低医学教育成本的条件性前景、结构性障碍及治理政策。",
+          "index": 3
+        },
+        {
+          "title": "人工智能与区块链讨论——圣地亚哥科技圈",
+          "link": "https://sdtechscene.org/event/artificial-intelligence-and-blockchain-discussion-2/2026-12-03",
+          "snippet": "圣地亚哥科技圈举办人工智能与区块链技术及应用讨论活动。",
+          "index": 4
+        },
+        {
+          "title": "南澳住房不安全与癌症：基于AI的全州癌症支持服务洞察",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/42983804",
+          "snippet": "研究利用AI分析全州癌症支持服务数据，揭示住房不安全与癌症的关联。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Marketing AI Institute",
+          "link": "https://www.marketingaiinstitute.com",
+          "snippet": "面向营销的人工智能 | 2026年11月13日 | 该书由Marketing AI Institute创始人撰写，探讨人工智能在营销中的应用。",
+          "index": 6
+        },
+        {
+          "title": "Go.AI融资8500万美元内幕：为受监管行业扩展AI",
+          "link": "https://www.eventbrite.com/e/inside-goais-85-million-raise-scaling-ai-for-regulated-industries-tickets-2002770206601?aff=ebdssbdestsearch",
+          "snippet": "Eventbrite活动 | 活动探讨Go.AI如何在医疗等受监管行业构建和规模化AI应用。",
+          "index": 7
+        },
+        {
+          "title": "创业者AI工具",
+          "link": "https://projectcandor.com/guest/ai-tools-for-entrepreneurs-jason-francis",
+          "snippet": "Jason Francis | 连续创业者、投资人Jason Francis介绍面向创业者的AI工具与经验。",
+          "index": 8
+        },
+        {
+          "title": "企业风险管理：战略决策、治理与组织韧性",
+          "link": "https://www.garp.org/membership/chapters/meetings/2026-12-03-latam-chapter-meeting",
+          "snippet": "讨论风险偏好、新兴风险、人工智能及治理对企业韧性的影响。",
+          "index": 9
+        },
+        {
+          "title": "NEJM AI",
+          "link": "https://www.ai.nejm.org",
+          "snippet": "以严格随机对照试验和研究标准评估AI与机器学习的临床应用 | NEJM AI刊文通过严格RCT标准评估AI与机器学习在诊疗中的应用。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

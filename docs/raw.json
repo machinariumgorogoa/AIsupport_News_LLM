@@ -1,277 +1,157 @@
 {
-  "date": "2026-12-03",
-  "count": 33,
+  "date": "2026-12-04",
+  "count": 18,
   "items": [
     {
-      "title": "Listen Labs 收购、估值、融资及投资者动态 | Multiples | Presight AI 数字化转型服务",
-      "link": "https://multiples.vc/private-comps/listen-labs",
-      "snippet": "[Presight AI 提供数字化转型服务；Listen Labs 收购、估值及投资者动态受关注。]",
-      "raw_snippet": "Presight AI Holding PLC provides digital transformation services through big data analytics powered by artificial intelligence. It combines analytics, big data and AI expertise to serve every sector of every scale, to create business and societal value. The group’s world-class omni-analytics platform, TAQ, leverages big data and analytics to deliver cutting-edge Al technology, enabling forecasting and the anticipation of outcomes to support insight-driven, decision making that shapes policy and [...] Fundamental is a privately held artificial-intelligence company founded in 2024 and based in San Francisco, with research and development activity in Israel. It develops NEXUS, a large tabular model designed to make predictions from structured enterprise data such as databases, tables and spreadsheets. The model is pretrained across billions of rows and columns and is intended for forecasting, risk scoring, fraud detection, demand planning and other quantitative decisions. Enterprises can [...] Eros Innovation\n\nEros Innovation builds artificial intelligence platforms for digital media production and global content distribution. The company develops tools for automated video editing, personalized recommendation engines, and virtual production workflows, enabling studios to scale entertainment experiences across streaming services. Partnerships with content creators facilitate AI-driven dubbing, subtitling, and metadata generation for multilingual releases.\n\nParallel",
+      "title": "AI初创公司Cognition估值达780亿美元",
+      "link": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03",
+      "snippet": "Cognition周四宣布完成超30亿美元融资，公司估值达780亿美元。",
+      "raw_snippet": "AI startup Cognition said on Thursday it has raised more than $3 ​billion at a $78 billion valuation, more ‌than 60% higher than the $48 billion valuation",
       "is_chinese": false,
       "source_type": "funding",
       "index": 1
     },
     {
-      "title": "AI 如何动摇收购案例",
-      "link": "https://www.winstontaylor.com/insights/how-ai-is-unsettling-the-acquisition-case",
-      "snippet": "[AI 正改变并购逻辑：早期阶段的部分收购越来越多地由数据与算法驱动，传统评估框架面临挑战。]",
-      "raw_snippet": "At earlier stages, some acquisitions are driven primarily by access to a team and its technology, with buyers paying for what those people could develop. AI can also have an upward impact on valuations. Almost three-quarters (74%) of the 811 dealmakers surveyed as part of our “The Deal Dividend” report said that proprietary AI adds a valuation premium. [...] Crucially, however, the speed at which AI is moving and the uncertainty it is creating around existing business models mean that the technology is not proving to be a universal boon for M&A. Many businesses now face an uncertain future, making them either fundamentally less attractive for buyers or more difficult to value.\n\n### AI as an M&A drag [...] Buyers are likely to remain cautious where they cannot judge how a business will adapt. An acquisition can still be attractive if they can see how the company will sustain its earnings and agree a price that reflects the risks and any further investment required.\n\n### AI due diligence",
+      "title": "以色列AI智能体公司Wonderful融资1.5亿美元，估值20亿美元",
+      "link": "https://en.globes.co.il/en/article-israeli-ai-agents-co-wonderful-raises-150m-at-2b-valuation-1001537395",
+      "snippet": "由CEO Bar Winkler于2025年初创立，本轮融资后估值达20亿美元。",
+      "raw_snippet": "Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 2
     },
     {
-      "title": "IPOPulse-AI：一项探索性机器学习决策研究",
-      "link": "https://www.mdpi.com/1911-8074/19/12/980/pdf",
-      "snippet": "[IPOPulse-AI 是一款由 AI 驱动的金融决策工具，用于探索性机器学习分析。]",
-      "raw_snippet": "IPOPulse-AI is an artificial intelligence (AI)-powered financial decision-support system that integrates market-data acquisition, data",
+      "title": "Israeli AI agents co Wonderful raises $150m at $2b valuation - Globes",
+      "link": "https://www.globes.co.il/news/article.aspx?did=1001537395",
+      "snippet": "Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded a...",
+      "raw_snippet": "Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "人工智能与医学教育成本：条件性前景、结构性障碍与政策要务",
+      "link": "https://www.im.org/learning/textbooks-guides-primers/publication/artificial-intelligence-and-the-cost-of-medical-education",
+      "snippet": "文章探讨AI降低医学教育成本的条件性前景、结构性障碍及治理政策。",
+      "raw_snippet": "oversight, and governance. [...] Jorge Cervantes, MD, PhD, Vijay Rajput, MD\n\nIntroduction:  \nTechnological innovations have often reduced production costs by automating labor, increasing productivity, and enabling economies of scale.1 Advocates of artificial intelligence (AI) in medical education suggest that large-scale automation of certain teaching and administrative tasks will yield substantial cost savings.2 [...] While AI offers unprecedented opportunities to transform how future clinicians learn, there are substantial and unavoidable costs associated with integrating AI into medical education. Different from the pharmaceutical industry, here the “product” is a competent clinician whose skills must meet legal, ethical, and patient safety standards. AI systems must support skill acquisition, assessment validity, and accreditation compliance. These requirements impose costs for validation, oversight, and",
       "is_chinese": false,
       "source_type": "funding",
       "index": 3
     },
     {
-      "title": "Shield AI 股票：估值、融资及投资方式",
-      "link": "https://nextroundcap.com/companies/shield-ai",
-      "snippet": "[该公司于 2026 年 3 月宣布 15 亿美元 G 轮融资，估值达 120 亿美元，引发投资者广泛关注。]",
-      "raw_snippet": "In Mar 2026 the company announced a $1.5B Series G at a $12.7B post-money valuation, co-led by Advent and a JPMorganChase investment group (TechCrunch, Mar 26, 2026). That is the current mark used in this memo.\n\nThe valuation rose about 140% from the $5.3B mark set in Mar 2025, when Shield AI raised $240M (TechCrunch, Mar 2026). We found no IPO filing or reporting, and treat the company as private as of Nov 2026.\n\n## Product Members [...] Nuuu (ilvtobkdlpna): Ffrrphi ubnntfa kv $9.4S pn Csf 8092, vgswsdfw gcisi 59% ceryda ndghyo hdmf kna 5675 wctdvmcrto, 77k uyaupcv, $56.4E, 9.4m\n\nHoplfi (lvksvnvohccc): Eebtkgg gtgilyw dc $1.1E hm Hwe 6696, hivnorol ntfyr 05% rbebla yibavl, oaspg tuufr van gbyblnp nbvfuf 9541 uhheiphr, 67b romeiva, $07.4W, 0.7d\n\n## Frequently asked questions\n\nNo. As of Nov 2026 we found no IPO filing or reporting, and Shield AI remains privately held. Its shares do not trade on a public exchange. [...] Nfkdwipuoe lttgiemslua sklyt sr 3278 nelecob fivk acrcp $388S, fn rbmydovr us Lvuoh Sy (rayalt. Mcu 4816). Fsmpctsf yneawwhkd ybk hmgut bdypmk lilmn 89% wwf 2843 ahrwgdo gbaul $900T; fyk mregrcbu anload rbi eepl lfne dho gaae ebipgrhr.\n\nHnu gvirgsc kvk v aerudgvw ms hgagmk vglhbmpu fvn Nbbetpg'c Offl yhfamfpo ycm hlm DE Oht Ldyoh, ssmgi BcawCrefua tesgt io cldseof pbd ori Lda 9920 rtgenkryo istphryn.\n\n## Funding history and valuation Members",
+      "title": "人工智能与区块链讨论——圣地亚哥科技圈",
+      "link": "https://sdtechscene.org/event/artificial-intelligence-and-blockchain-discussion-2/2026-12-03",
+      "snippet": "圣地亚哥科技圈举办人工智能与区块链技术及应用讨论活动。",
+      "raw_snippet": "Title: Artificial Intelligence and Blockchain Discussion - San Diego Tech Scene\nEvent Series:   Artificial Intelligence and Blockchain Discussion. ## Artificial Intelligence and Blockchain Discussion. ### December 3 @ 4:00 pm - 5:00 pm. Join us for an engaging discussion on the latest advancements in Artificial Intelligence and Blockchain technology. Our event will cover topics such as Machine Learning, Ethereum, Smart Contracts, and how these innovations are shaping the future of Decentralized Systems & Applications. Whether you are a tech enthusiast, developer, or industry professional, this event will offer valuable insights into the intersection of AI and Blockchain. In this meetup, we will dive deep into the potential of leveraging AI within Blockchain networks, the impact of Cryptocurrency on decentralized systems, and the evolution of Bitcoin in the digital landscape. From understanding the basics of Blockchain to exploring real-world applications of Smart Contracts, this event is designed to cater to individuals at all levels of expertise. Don’t miss this opportunity to network with like-minded individuals and gain valuable knowledge about the dynamic world of Artificial Intelligence and Blockchain. ## Details. 4:00 pm - 5:00 pm. * Event Categories: AI, Blockchain, Discussions. ## Venue. ## Related Events. * From Science to Scale: Financing, Licensing & Strategic Growth in Life Sciences. November 2 @ 10:30 am - 12:00 pm. ### AI Open Office Hours. * From AI Experiments to Real Customer Impact: Human-Centered AI Is the New Way to Build Businesses That Last. ### Event Navigation. ### COMMUNITY PARTNERS:. ### Site Links. ### About SD Tech Scene. Weekly Coffee ChatLet’s Code.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 4
     },
     {
-      "title": "智源 AI 估值达 600 亿元：囤积资源、放缓技术竞赛节奏",
-      "link": "https://eu.36kr.com/en/p/4095900425623431",
-      "snippet": "[在成熟的一级市场交易结构下，智源 AI 估值突破 600 亿元，储备充足资源以放慢紧迫的技术竞赛节奏。]",
-      "raw_snippet": "In the mature primary-half market transaction structure, large-scale late-stage financing is often accompanied by strict minimum qualified IPO valuation limits, anti-dilution clauses or priority liquidation rights. [...] Pressing the brake actively near the IPO node usually stems from the pricing power in most cases. [...] Early financial institutions such as GL Ventures, HSG, and Tencent Investment that entered the market around 2023 have low cost bases. As the fund's duration cycle advances, their demands for liquidity and DPI will become more and more urgent; while the Pre-IPO funds that enter the market at a high valuation of 600 billion RMB are locking in the last safety margin.",
+      "title": "南澳住房不安全与癌症：基于AI的全州癌症支持服务洞察",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42983804",
+      "snippet": "研究利用AI分析全州癌症支持服务数据，揭示住房不安全与癌症的关联。",
+      "raw_snippet": "## Keywords\n\nartificial intelligence, cancer, cancer support services, health equity, homelessness, housing insecurity, large language model, social determinants of health\n\n## MeSH Terms\n\n- Humans\n- Artificial Intelligence\n- Neoplasms / epidemiology, therapy\n- Housing / statistics & numerical data\n- Retrospective Studies\n- South Australia / epidemiology\n- Ill-Housed Persons / statistics & numerical data [...] ## Objective\n\nThis study demonstrates the use of a locally hosted, offline artificial intelligence approach to identify, quantify, and describe housing-related needs documented in routine case notes from a statewide cancer support service.\n\n## Methods [...] ## Conclusions\n\nFindings highlight the utility of a privacy-preserving artificial intelligence approach to identify, quantify, and describe community needs at the intersection of housing and cancer care within large-scale, routinely collected service data. Although drawn from a single service, the findings align with existing evidence supporting coordinated pathways linking oncology, social, and housing services, and greater policy recognition of housing within cancer care.\n\n## Keywords",
       "is_chinese": false,
       "source_type": "funding",
       "index": 5
     },
     {
-      "title": "EY-Parthenon rolls out AI agents for M&A advisory work",
-      "link": "https://www.cfodive.com/news/ey-parthenon-rolls-out-ai-agents-mergers-acquisitions-advisory-work/876224",
-      "snippet": "EY-Parthenon is rolling out a platform that embeds artificial intelligence agent...",
-      "raw_snippet": "EY-Parthenon is rolling out a platform that embeds artificial intelligence agents into its merger-and-acquisition advisory work, including acquisition screening, due diligence and post-deal integration, the consulting firm said Wednesday. [...] Grant Thornton’s Q2 2026 CFO survey found that AI is “reshaping every stage of M&A, from deal sourcing through post-close integration.” More than half (52%) of finance leaders use AI for due diligence analysis, 48% for value-creation planning and 43% for target screening or deal sourcing, according to the research. [...] ### Dive Insight:\n\nThe announcement comes as AI is playing a growing role in both driving M&A activity and transforming the dealmaking process itself.",
+      "title": "ICAIML 2026 Taipei – Artificial Intelligence Conference | 3 Dec",
+      "link": "https://www.conferencealert.com/eventdetail/2383198",
+      "snippet": "- Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambd...",
+      "raw_snippet": "- Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambda calculus and types\n- Logic and proof\n- Machine learning\n- Models of computation\n- Object-oriented programming\n- Open-source software\n- Pattern recognition\n- Reinforcement learning\n- Representation learning\n- Similarity and metric learning\n- Sparse dictionary learning\n- Supervised learning\n- Support vector machines\n- Unsupervised learning [...] - Artificial neural networks\n- Association rule learning\n- Automata, logic and games\n- Bayesian networks\n- Clustering\n- Commercial software\n- Commercial software with open-source editions\n- Complex systems\n- Computational complexity\n- Computational learning theory\n- Computational linguistics\n- Computer animation\n- Computer science\n- Computer system\n- Concurrent algorithms and data structures\n- Data mining\n- Decision tree learning\n- Deep Learning\n- Design and analysis of algorithms [...] in these up-to-date scientific fields in scope.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Helping to End Addiction Long-term (HEAL) Funding Policies and ...",
-      "link": "https://grants.nih.gov/policy-and-compliance/policy-topics/nih-fiscal-policies/ico-funding-policies-and-considerations/heal",
-      "snippet": "Per Executive Order 14434, federal agencies are now using \"Super Intelligence\" (SI) in place of \"Artificial Intelligence\" (AI). You may see both terms",
-      "raw_snippet": "Per Executive Order 14434, federal agencies are now using \"Super Intelligence\" (SI) in place of \"Artificial Intelligence\" (AI). You may see both terms",
+      "title": "ICAIA 2026 - International Conference on Artificial Intelligence and Applications, 03 December 2026, Paris, France",
+      "link": "https://www.conferencealert.com/eventdetail/2191026",
+      "snippet": "Title: ICAIA 2026 - International Conference on Artificial Intelligence and Appl...",
+      "raw_snippet": "Title: ICAIA 2026 - International Conference on Artificial Intelligence and Applications, 03 December 2026, Paris, France\n# ICAIA 2026 - International Conference on Artificial Intelligence and Applications. ## Conference Details. ## Important Dates. ## Event Agenda. ### On-Location Conference Schedule. Join us in person for the complete conference experience with networking opportunities. | 09:00 AM – 09:30 AM | Registration & Tea Coffee |. | 9:30 AM – 10:00 AM | Inaugural Speech & Conference Theme Presentation |. | 10:00 AM - 11:45 AM | Poster and Physical Presentation |. | 11:45 AM - 12:30 PM | Virtual Presentation |. | 12:30 PM – 01:30 PM | Lunch Break |. | 01:30 PM – 02:15 PM | Award Function and Closing Ceremony |. Direct networking, physical materials, live Q&A sessions, and complimentary refreshments. ### Virtual Conference Schedule. Attend from anywhere in the world with our interactive virtual platform. | 09:00 AM – 09:10 AM | Virtual Check-In & Orientation |. | 12:00 PM – 01:00 PM | Break |. | 03:00 PM – 03:15 PM | Closing Ceremony & Digital Certificate Instructions |. ##### Virtual Benefits. Global accessibility, recorded sessions, digital resources, and interactive chat features. ## Contact to Organizer. ## Add to Calendar. ## Follow. ## Share The Conference. #### International Conference on Artificial Intelligence and Applications (ICAIA). ### Scan QR Code for Quick Access. ## Call For Paper. ### Message Sent Successfully! Your message has been sent to the conference organizer. They will contact you soon. ### Assistant.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Company - ASI",
-      "link": "https://www.asi.com/company",
-      "snippet": "ASI secures $325M Series C at $3B valuation to power America’s critical infrastr...",
-      "raw_snippet": "ASI secures $325M Series C at $3B valuation to power America’s critical infrastructure with AI.\n\nASI office, Boston, MA\n\nHQ\n\nBoston  \nMA\n\nASI builds AI systems that orchestrate physical assets across the most critical industries: air traffic control, joint combat operations, energy grids, and global logistics. Where the consequences are real and the margin is zero, ASI is the engine underneath.\n\nWe are building the intelligence that runs the physical world. [...] The frontier of intelligence will not stop at language.\n\nMost recent progress in AI has come from systems that understand, generate, and reason over words. That changed how people interact with computers. But the most important decisions do not happen in documents or chat windows. They happen in the physical world, in transportation networks, energy grids, and military operations.\n\nWe build intelligent systems that orchestrate the physical world. [...] ASI awarded $875 million multi-year software and AI contract by FAA.",
+      "title": "ICAIML 2026 Abu Dhabi – Computer Science Conference | 4 Dec",
+      "link": "https://www.conferencealert.com/eventdetail/2383230",
+      "snippet": "# International Conference on Artificial Intelligence and Machine Learning (ICAI...",
+      "raw_snippet": "# International Conference on Artificial Intelligence and Machine Learning (ICAIML 2026)\n\n4th December 2026 · Abu Dhabi, UAE\n\nDates\n\n4th December 2026\n\nFormat\n\nIn person\n\nPaper deadline\n\n7th November 2026 (closed)\n\nType\n\nConference\n\n## Verification and trust [...] - Artificial neural networks\n- Association rule learning\n- Automata, logic and games\n- Bayesian networks\n- Clustering\n- Commercial software\n- Commercial software with open-source editions\n- Complex systems\n- Computational complexity\n- Computational learning theory\n- Computational linguistics\n- Computer animation\n- Computer science\n- Computer system\n- Concurrent algorithms and data structures\n- Data mining\n- Decision tree learning\n- Deep Learning\n- Design and analysis of algorithms [...] - Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambda calculus and types\n- Logic and proof\n- Machine learning\n- Models of computation\n- Object-oriented programming\n- Open-source software\n- Pattern recognition\n- Reinforcement learning\n- Representation learning\n- Similarity and metric learning\n- Sparse dictionary learning\n- Supervised learning\n- Support vector machines\n- Unsupervised learning",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Glow Holdings Unveils AI-Driven Acquisition Strategy to Accelerate Growth Across the Americas | Corporate - EQS News",
-      "link": "https://www.eqs-news.com/news/corporate/glow-holdings-unveils-ai-driven-acquisition-strategy-to-accelerate-growth-across-the-americas/22473f75-fc7f-4dfa-a1b8-1aa798076105_en",
-      "snippet": "LAS VEGAS, NV – December 2, 2026 (NEWMEDIAWIRE) – Glow Holdings, Inc. (OTC: GLOH...",
-      "raw_snippet": "LAS VEGAS, NV – December 2, 2026 (NEWMEDIAWIRE) – Glow Holdings, Inc. (OTC: GLOH) (“Glow” or the “Company”), a technology holding company focused on the acquisition, development and commercialization of software technologies and intellectual property, today announced its strategic growth roadmap, centered on expanding its artificial intelligence (AI) footprint, accelerating acquisition-driven growth and pursuing new commercial opportunities across international markets. [...] Artificial intelligence represents a central component of Glow’s long-term growth strategy. The Company intends to expand its capabilities through targeted technology acquisitions, software development and the integration of AI-enabled functionality across its existing and future technology assets.\n\nGlow is targeting opportunities across several areas of technology development, including: [...] Glow Holdings, Inc. (OTC: GLOH) is a Nevada-incorporated technology holding company focused on the acquisition, modernization, development and commercialization of software technologies and intellectual property. Through its Acquire, Modernize and Scale strategy, the Company seeks to expand its capabilities across artificial intelligence, intelligent automation, enterprise software, operational analytics and systems integration.",
+      "title": "ICAAIMLA 2026 - International Conference on Advances in Artificial Intelligence, Machine Learning and Applications, 04 December 2026, Bangalore, India",
+      "link": "https://www.conferencealert.com/eventdetail/2237853",
+      "snippet": "Title: ICAAIMLA 2026 - International Conference on Advances in Artificial Intell...",
+      "raw_snippet": "Title: ICAAIMLA 2026 - International Conference on Advances in Artificial Intelligence, Machine Learning and Applications, 04 December 2026, Bangalore, India\n# ICAAIMLA 2026 - International Conference on Advances in Artificial Intelligence, Machine Learning and Applications. ## Conference Details. ## Important Dates. ## Event Agenda. ### On-Location Conference Schedule. Join us in person for the complete conference experience with networking opportunities. | 09:00 AM – 09:30 AM | Registration & Tea Coffee |. | 9:30 AM – 10:00 AM | Inaugural Speech & Conference Theme Presentation |. | 10:00 AM - 11:45 AM | Poster and Physical Presentation |. | 11:45 AM - 12:30 PM | Virtual Presentation |. | 12:30 PM – 01:30 PM | Lunch Break |. | 01:30 PM – 02:15 PM | Award Function and Closing Ceremony |. Direct networking, physical materials, live Q&A sessions, and complimentary refreshments. ### Virtual Conference Schedule. Attend from anywhere in the world with our interactive virtual platform. | 09:00 AM – 09:10 AM | Virtual Check-In & Orientation |. | 12:00 PM – 01:00 PM | Break |. | 03:00 PM – 03:15 PM | Closing Ceremony & Digital Certificate Instructions |. ##### Virtual Benefits. Global accessibility, recorded sessions, digital resources, and interactive chat features. ## Contact to Organizer. ## Add to Calendar. ## Follow. ## Share The Conference. #### International Conference on Advances in Artificial Intelligence, Machine Learning and Applications (ICAAIMLA). ### Scan QR Code for Quick Access. ## Call For Paper. ### Message Sent Successfully! Your message has been sent to the conference organizer. They will contact you soon. ### Assistant.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "International Business Transactions and Artificial Intelligence | School of Law",
-      "link": "https://law.ucdavis.edu/IBTandAI",
-      "snippet": "The course starts from a global-law perspective: AI is governed not by one legal...",
-      "raw_snippet": "The course starts from a global-law perspective: AI is governed not by one legal order but by many overlapping ones, from the EU AI Act and US federal and state rules to treaties, soft law and private ordering. It then follows the structure of the IBT course through transnational sales, and market entry and investment and dispute resolution. A thread throughout is how international technical standards, such as ISO/IEC 42001, written into contracts and warranties, turn scattered regulation into [...] regulation into enforceable obligations. [...] - Transnational sales and contracting with AI: contracts made by AI agents, CISG and UNCITRAL 2024, export controls and data flows, standards and AI clauses\n- Market entry, licensing, JVs and M&A: AI licensing and distribution, data-sharing, AI reps and warranties, investment screening, CSR and human rights",
+      "title": "ICAIML 2026 Czestochowa – Computer Science Conference | 3 Dec",
+      "link": "https://www.conferencealert.com/eventdetail/2382054",
+      "snippet": "# International Conference on Artificial Intelligence and Machine Learning (ICAI...",
+      "raw_snippet": "# International Conference on Artificial Intelligence and Machine Learning (ICAIML 2026)\n\n3rd December 2026 · Czestochowa, Poland\n\nDates\n\n3rd December 2026\n\nFormat\n\nIn person\n\nPaper deadline\n\n6th November 2026 (closed)\n\nType\n\nConference\n\n## Verification and trust [...] - Artificial neural networks\n- Association rule learning\n- Automata, logic and games\n- Bayesian networks\n- Clustering\n- Commercial software\n- Commercial software with open-source editions\n- Complex systems\n- Computational complexity\n- Computational learning theory\n- Computational linguistics\n- Computer animation\n- Computer science\n- Computer system\n- Concurrent algorithms and data structures\n- Data mining\n- Decision tree learning\n- Deep Learning\n- Design and analysis of algorithms [...] - Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambda calculus and types\n- Logic and proof\n- Machine learning\n- Models of computation\n- Object-oriented programming\n- Open-source software\n- Pattern recognition\n- Reinforcement learning\n- Representation learning\n- Similarity and metric learning\n- Sparse dictionary learning\n- Supervised learning\n- Support vector machines\n- Unsupervised learning",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "The Top AI Investors & VC Firms for Startups in 2026",
-      "link": "https://www.openvc.app/investor-lists/ai-investors",
-      "snippet": "AI is pulling in more capital than any other sector right now, according to Crun...",
-      "raw_snippet": "AI is pulling in more capital than any other sector right now, according to Crunchbase. In 2025, nearly half of all global venture funding went into AI (up from roughly a third the year before). More than $200 billion has already flowed into AI across infrastructure, foundation models, and application-layer companies.\n\nAdditionally, a report from Goldman Sachs explains how AI companies’ capital spending may surpass $500 billion in 2026.\n\n### Investor Behavior and Expectations [...] |  |  | Flag of China ChinaFlag of Hong Kong Hong KongFlag of India IndiaFlag of Indonesia IndonesiaFlag of Japan JapanFlag of Malaysia MalaysiaFlag of Philippines PhilippinesFlag of Singapore SingaporeFlag of South Korea South KoreaFlag of Thailand ThailandFlag of Vietnam VietnamFlag of Australia Australia | $1M to $50M | 1. Idea or Patent2. Prototype3. Early Revenue4. Scaling5. Growth6. Pre-IPO | Sometimes | We invest in AI, enterprise software, SaaS, fintech, consumer internet, healthtech, [...] AI Seed Funding\n\nSeed round investors want proof that your idea can resonate in the market. That means early adoption (users, pilots, or even strong LOIs) plus data infrastructure that scales as demand grows. Just as important is clarity on how you’ll turn technical innovation into a real business.\n\nAI Series A+ Funding",
+      "title": "Maatwerk online ouderavond Aplied Data Science & Artificial Intelligence 30-06-2026 - Hogeschool Rotterdam",
+      "link": "https://www.hogeschoolrotterdam.nl/go/sector-techniek/digital-design-data-en-it/eventitem/m-v-ouderavond-adsai-vt-30-6-2026/576865",
+      "snippet": "Title: Maatwerk online ouderavond Aplied Data Science & Artificial Intelligence ...",
+      "raw_snippet": "Title: Maatwerk online ouderavond Aplied Data Science & Artificial Intelligence 30-06-2026 - Hogeschool Rotterdam\n* Maatwerk online ouderavond Aplied Data Science & Artificial Intelligence 30-06-2026. # Online ouderavond Applied Data Science & Artificial Intelligence (voltijd). ## Programma. Heeft uw kind interesse in de opleiding Applied Data Science & AI? Dan kunnen we ons goed voorstellen dat u benieuwd bent hoe studeren op het hbo er straks voor uw kind uitziet. Het kiezen van een studie is een belangrijke stap, en als ouder wilt u natuurlijk graag goed geïnformeerd zijn. Tijdens deze avond vertellen we meer over het studeren op het hbo. Ook kunt u al uw vragen stellen. Zo krijgt u een duidelijk beeld van wat uw kind kunt verwachten. ## Datum. Dinsdag 30 juni van 18.30 - 19.30 uur. ## Aanmelden. Via onderstaand aanmeldformulier kun je je aanmelden voor deze online voorlichting. Je ontvangt daarna een bevestigingsmail met een link waarmee je deel kunt nemen aan de voorlichting. Deze kan in de spambox terecht komen. Heb je geen bevestigingsmail ontvangen, mail dan naar opendag@hr.nl. Deel deze pagina   Deel op LinkedIn   Deel op Twitter   Deel op Facebook   Email deze pagina   Print deze pagina). ## Inloggen. ### Mijn HR. Log in op mijn.hr.nl (of de app). Als student gebruik je Mijn HR voor je agenda, resultaten, berichten en meer. ### Intranet. Bekijk het intranet Hint als student voor informatie over je opleiding. ### Samenwerken met HR. Een project, stage- of afstudeeropdracht opgeven? Dat kan voor veel opleidingen via PraktijkLink.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Hughes Hubbard’s Mergers & Acquisitions Practice | Hughes Hubbard",
-      "link": "https://www.hugheshubbard.com/practices/mergers-acquisitions",
-      "snippet": "+ Africa Practice\n  + Antitrust & Competition\n  + Appellate\n  + Arbitration\n  + ...",
-      "raw_snippet": "+ Africa Practice\n  + Antitrust & Competition\n  + Appellate\n  + Arbitration\n  + Art Law\n  + Artificial Intelligence, Information Governance & eDiscovery\n  + Asia-Pacific Practice\n  + Asset Management\n  + Aviation\n  + Banking & Financial Services\n  + Class Actions\n  + Commercial and Technology Transactions\n  + Complex Business Disputes\n  + Construction Litigation & Arbitration\n  + Corporate\n  + Corporate Governance\n  + Corporate Reorganization & Bankruptcy Practice [...] JOST, a leading global manufacturer of modules and components for commercial vehicles, in its acquisition of Crenlo do Brasil Engenharia de Cabines from Angeles Equity Partners.\n Advance Publications and its portfolio company 1010data, a leading provider of enterprise analytics, in the sale of 1010data to SymphonyAI.\n Condé Nast, a mass media company, in its: [...] + sale of The Orchard Film Group to 1091 Media, an investment group affiliated with Dimensional Associates, the private equity arm of JDS Capital Management; and\n  + acquisition of the music merchandising business of Araca Group, a theatrical production company.\n Daimler Trucks and Buses Holdings, a heavy-duty truck manufacturer and subsidiary of Daimler AG, in its acquisition of a majority stake in Torc Robotics, a self-driving autonomous vehicle software and driverless car systems company.",
+      "title": "Physics x Data Science Seminar - Nicole Hartman - Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) | Department of Physics",
+      "link": "https://physics.yale.edu/events/2026-12-03-physics-x-data-science-seminar-nicole-hartman-institute-for-artificial",
+      "snippet": "This line of work allows us to judiciously spend our human and compute resources...",
+      "raw_snippet": "This line of work allows us to judiciously spend our human and compute resources to accelate our path to scientific discoveries. [...] In-Person\n\n# Physics x Data Science Seminar - Nicole Hartman - Institute for Artificial Intelligence and Fundamental Interactions (IAIFI)\n\n219 Prospect Street New Haven, CT 06511\n\nNeural scaling laws for particle jets: Unlocking the power of scientific datasets [...] Big science necessitates big data sets, with particle and astrophysics championing scale both for dataset sizes and person-power. Neural scaling laws (Kaplan, 2020) allow us to predict the model’s performance through training a suite of smaller models. At the Large Hadron collider, \\`jets’ refer to the collimated sprays of stable hadrons initiated by quarks and gluons. Jet classification poses a sufficiently challenging problem for a first large-scale test of neural scaling laws in particle",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Call for proposals to facilitate the use of emerging AI tools in primary ...",
-      "link": "https://eufundingportal.eu/call-for-proposals-to-facilitate-the-use-of-emerging-ai-tools-in-primary-care-and-the-required-health-workforce-skills",
-      "snippet": "Call for proposals to support the meaningful integration of artificial intelligence (AI) tools in primary care settings and to address the",
-      "raw_snippet": "Call for proposals to support the meaningful integration of artificial intelligence (AI) tools in primary care settings and to address the",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",
-      "link": "https://jobright.ai/jobs/info/6b0f202b7e6652edfa94f02f",
-      "snippet": "Adobe is seeking a Product Manager Intern for Adobe.com focused on accelerating early-stage user growth for Acrobat and Adobe Express.",
-      "raw_snippet": "Adobe is seeking a Product Manager Intern for Adobe.com focused on accelerating early-stage user growth for Acrobat and Adobe Express.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Artificial Intelligence Papers - @SciFi - X",
-      "link": "https://x.com/SciFi/status/2128216237138194798",
-      "snippet": "Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models Martin Schroeder",
-      "raw_snippet": "Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models Martin Schroeder",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Talent Acquisition Specialist, Solutions - Mistral Ai - CDI à Amsterdam",
-      "link": "https://www.welcometothejungle.com/fr/companies/mistral-ai/jobs/talent-acquisition-specialist-solutions_amsterdam",
-      "snippet": "Nous croyons au pouvoir de l’ouverture pour accélérer l’innovation, et ce n’est ...",
-      "raw_snippet": "Nous croyons au pouvoir de l’ouverture pour accélérer l’innovation, et ce n’est qu’un début.\n\nVenez façonner l’avenir de l’IA avec nous.\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. [...] We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. [...] Technical hiring expertise: A track record of identifying, engaging and closing exceptional engineering or technical talent, with the ability to assess profiles beyond job titles, company names and keywords.\n\nTechnical curiosity: A genuine interest in AI, machine learning and the application of emerging technologies. You have the curiosity and ability to understand complex technical roles and articulate them credibly to candidates.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "SEC No-Action Letter Applies the “Digital Tool” Framework to Research-Funding Tokens | Mayer Brown Free Writings + Perspectives - JDSupra",
-      "link": "https://www.jdsupra.com/legalnews/sec-no-action-letter-applies-the-4986433",
-      "snippet": "See more »\n\nDISCLAIMER: Because of the generality of this update, the informatio...",
-      "raw_snippet": "See more »\n\nDISCLAIMER: Because of the generality of this update, the information provided herein may not be applicable in all situations and should not be acted upon without specific legal advice based on particular situations. Attorney Advertising.\n\n© Mayer Brown Free Writings + Perspectives\n\nRefine your interests » [...] of 1934, as amended (the “Exchange Act”), under the circumstances discussed in the letter. [...] The incoming letter also argues that locking does not create an “option” or a “right to subscribe” within the meaning of Section 2(a)(1) of the Securities Act. Importantly, under Section 2(a)(1), the term “security” explicitly includes “any warrant or right to subscribe to or purchase” a security. Citing Gwozdzinsky v. Zell/Chilmark Fund, L.P., the incoming letter notes that there is no predetermined quantity or strike price, no obligation on either side, and no prescribed option period. In",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "DGM_Talent Acquisition Lead Job Details | Vodafone",
-      "link": "https://opportunities.vodafone.com/job/Pune-DGM_Talent-Acquisition-Lead/1462463133",
-      "snippet": "- Enterprise talent acquisition strategy and strategic workforce planning.\n- AI-...",
-      "raw_snippet": "- Enterprise talent acquisition strategy and strategic workforce planning.\n- AI-enabled recruitment and Agentic AI applications.\n- Predictive talent intelligence and recruitment analytics.\n- SAP SuccessFactors Recruiting and Eightfold-enabled talent processes.\n- Talent marketplace and intelligent sourcing approaches.\n- Recruitment automation and digital transformation.\n- Executive stakeholder engagement and strategic influencing.\n- Employer branding and talent-market intelligence. [...] - Drive digital recruitment transformation through Agentic AI, intelligent sourcing, talent marketplace solutions, predictive hiring analytics and process automation.\n- Establish effective governance for SAP SuccessFactors Recruiting, Eightfold AI Talent Intelligence Platform, ATS technologies and recruitment analytics.\n- Strengthen employer branding, employer value proposition, recruitment marketing and external talent engagement. [...] - Shape an enterprise-scale talent acquisition strategy and influence workforce planning across multiple business areas.\n- Lead the evolution of recruitment through AI-enabled talent intelligence, automation, advanced analytics and digital recruitment technologies.\n- Partner with senior and executive stakeholders on strategic workforce and talent decisions.\n- Lead and develop a geographically dispersed recruitment organisation.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Generative Artificial Intelligence in African Higher Education - figshare",
-      "link": "https://figshare.com/articles/dataset/Generative_Artificial_Intelligence_in_African_Higher_Education/35198020",
-      "snippet": "The main areas covered include AI adoption and usage practices, ethical expectations, disclosure of AI-assisted work, perceived differences in",
-      "raw_snippet": "The main areas covered include AI adoption and usage practices, ethical expectations, disclosure of AI-assisted work, perceived differences in",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "赛诺菲 AI 解决方案数字产品负责人",
-      "link": "https://jobs.sanofi.com/en/job/toronto/digital-product-owner-ai-solutions/2649/47433009472",
-      "snippet": "[赛诺菲招聘数字产品负责人，主导 AI 解决方案落地；其将 AI 定义为任何使用自动化或自主系统的技术。]",
-      "raw_snippet": "\"Artificial Intelligence” refers to any systems that use automated processes, including algorithms and machine learning, to analyze data and make predictions, inferences, decisions, or recommendations without direct human involvement. These systems may process personal information to identify patterns, improve services, or support decision-making. The Company may use Artificial Intelligence for purposes including, but not limited to, resume screening and hiring, scheduling interviews or [...] Digital is driving Sanofi's ambition to become the first biopharma powered by AI at scale - accelerating how we discover, develop, and deliver breakthrough medicines and vaccines. Sanofi is rebuilding how it works with customers, suppliers, and colleagues, and AI and data are at the center of that transformation. As part of M&S Digital, you will build the products and platforms that make Manufacturing & Supply faster, leaner, and smarter, so medicines reach patients sooner. [...] About Sanofi\n\nWe’re an R&D-driven, AI-powered biopharma company committed to improving people’s lives and delivering compelling growth. Our deep understanding of the immune system – and innovative pipeline – enables us to invent medicines and vaccines that treat and protect millions of people around the world. Together, we chase the miracles of science to improve people’s lives.​",
+      "title": "Marketing AI Institute",
+      "link": "https://www.marketingaiinstitute.com",
+      "snippet": "面向营销的人工智能 | 2026年11月13日 | 该书由Marketing AI Institute创始人撰写，探讨人工智能在营销中的应用。",
+      "raw_snippet": "Nov 13, 2026\n\nIn this book, Marketing AI Institute’s Founder & CEO, Paul Roetzer, and Chief Content Officer, Mike Kaput, join forces to show marketers how to embrace AI and make it their competitive advantage.\n\nIt is an essential blueprint to understanding and applying AI in marketing. [...] Take the next step in transforming your company and career with AI. Join us for a 60-minute free webinar to learn how to scale AI responsibly in your organization.\n\nMarketing AI Institute is a media, event, and online education company making AI approachable and accessible to marketing and business leaders around the world. [...] ✓ AI agents, automation, and marketing workflows\n\n✓ AI strategy, transformation, and ROI\n\n✓ Insights from Paul Roetzer, Andrew Yang, Karen Hao, Kevin Roose, and more\n\nDecember 2\n\nOur live Intro to AI class is free and will help you understand the latest trends in AI and what it’s capable of doing. Professionals of all levels are encouraged to join. Take 1 hour to launch your AI transformation!\n\nDate to be announced",
       "is_chinese": false,
       "source_type": "people",
       "index": 6
     },
     {
-      "title": "Artificial Intelligence Co-Founder / CPO (100 % remote) (m/ ...",
-      "link": "https://dailyremote.com/remote-job/artificial-intelligence-co-founder-cpo-100-remote-m-f-d-5996372",
-      "snippet": "You will own, build, and run your own startup in the field of Artificial Intelli...",
-      "raw_snippet": "You will own, build, and run your own startup in the field of Artificial Intelligence while receiving intensive coaching and support.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "大学 Launch AI 人工智能项目经理",
-      "link": "https://www.higheredjobs.com/institution/details.cfm?JobCode=179631265&Title=Launch+AI+Project+Manager+for+Artificial+Intelligence+in+Higher+Education",
-      "snippet": "[Launch AI 是该校全校范围的 AI 学习与倡议项目，现招募人工智能项目经理推动实施。]",
-      "raw_snippet": "Launch AI, the University's campus-wide initiative for learning, inquiry, experimentation, and responsible engagement with artificial intelligence,",
+      "title": "Go.AI融资8500万美元内幕：为受监管行业扩展AI",
+      "link": "https://www.eventbrite.com/e/inside-goais-85-million-raise-scaling-ai-for-regulated-industries-tickets-2002770206601?aff=ebdssbdestsearch",
+      "snippet": "Eventbrite活动 | 活动探讨Go.AI如何在医疗等受监管行业构建和规模化AI应用。",
+      "raw_snippet": "What does it take to build and scale AI that healthcare and other regulated industries can confidently adopt? Join MATTER CEO Steven Collens for a fireside chat with David Moscatelli, CEO and co-founder of Go.AI, following the company’s $85 million Series A funding round. Led by Updata Partners, with participation from existing investors GFT Ventures and LAUNCH, the round brings Go.AI’s total funding to $90 million to date. The Chicago-based company combines hardware and software to enable [...] Moscatelli will share insights from his entrepreneurial and fundraising journey, including how Go.AI has grown to serve more than 200 customers while remaining profitable. The conversation will explore the challenges of bringing AI into regulated settings and the company’s plans to expand its engineering team, advance its technology and invest in customer education. The conversation will also examine how education builds trust in AI, how the technology can support people in their work and what [...] software to enable organizations to deploy AI within their own secure environments, keeping sensitive data under their control.",
       "is_chinese": false,
       "source_type": "people",
       "index": 7
     },
     {
-      "title": "雇主希望员工会用 AI 且能独立思考：Lumina 与盖洛普调查",
-      "link": "https://foxbaltimore.com/news/nation-world/employers-want-workers-who-can-use-ai-but-think-for-themselves-lumina-gallup-survey",
-      "snippet": "[Lumina 与 Gallup 调查显示，雇主希望员工善用 AI 工具，同时保持独立思考和判断能力。]",
-      "raw_snippet": "# Employers want workers who can use AI but think for themselves: Lumina, Gallup survey\n\nGettyImages-1071861868.jpg\n\n(TNND) — Artificial intelligence is changing how employers hire, but not in the ways some folks might expect.\n\nDurable “human skills” are as important as ever, even if employers are looking for folks who have a certain comfort level with using the evolving technology. And more employers say AI has increased, rather than decreased, their entry-level hiring. [...] skills. And they understand that AI is changing fast. And so, they don't need to hire somebody that knows how to use this specific type of AI, because that's changing rapidly.” [...] Rather than tech wizards, Brown said employers generally need adaptable workers who can exercise “human judgment” over AI: write effective prompts, verify the accuracy of AI results, and keep pace with the rapidly changing technology.\n\n“They can get AI to do a lot of the basic things,” Brown said. “They need people to actually make sense of it and interpret it.”\n\nAnd that means hiring people, even as other surveys show people are worried that AI will take away jobs.",
+      "title": "创业者AI工具",
+      "link": "https://projectcandor.com/guest/ai-tools-for-entrepreneurs-jason-francis",
+      "snippet": "Jason Francis | 连续创业者、投资人Jason Francis介绍面向创业者的AI工具与经验。",
+      "raw_snippet": "Jason Francis is a serial entrepreneur, investor, and co-founder of Willo, an AI platform designed to help anyone build and grow a business without",
       "is_chinese": false,
       "source_type": "people",
       "index": 8
     },
     {
-      "title": "Parag Agrawal 如何为 AI 世界重建互联网",
-      "link": "https://www.globalindian.com/story/cover-story/from-his-twitter-exit-to-founding-parallel-parag-agrawal-is-winning-the-next-chapter-of-internet-with-ai",
-      "snippet": "[Parag Agrawal 的职业轨迹引人注目，他正致力于在 AI 时代重塑互联网基础设施与生态。]",
-      "raw_snippet": "Parag Agrawal’s career arc is striking not because it follows a straight line but because it does not. From a physics prodigy in India to a Stanford researcher, from an engineer at Twitter to its CEO, from a high profile firing to launching a well funded AI infrastructure startup, his journey has been marked by sharp turns. The lessons he draws from Twitter still guide him. “What remains similar is the mindset of solving problems end to end, understanding evolving systems, dealing with [...] He joined Twitter in 2011 as a software engineer. Over the next eleven years, he helped build the machine learning systems that powered timelines and recommendations for hundreds of millions of users. He became chief technology officer in 2017 and later led Project Bluesky, an effort to develop a decentralized social networking protocol. In November 2021, Jack Dorsey stepped down and named Agrawal as CEO. He looks at his journey with pride. [...] His tenure as CEO ended abruptly when Musk completed the acquisition in October 2022. Agrawal was fired the same day. For many leaders, that kind of public exit might define their legacy. For Agrawal, it appears to have clarified his next mission. Today, he frames his work at Parallel as part of a broader effort to keep the web open.",
+      "title": "企业风险管理：战略决策、治理与组织韧性",
+      "link": "https://www.garp.org/membership/chapters/meetings/2026-12-03-latam-chapter-meeting",
+      "snippet": "讨论风险偏好、新兴风险、人工智能及治理对企业韧性的影响。",
+      "raw_snippet": "on risk appetite, emerging risks, artificial intelligence, business continuity and crisis governance. [...] Attendees will gain insights into:\n\n Integrating risks and opportunities into strategy and business decision-making;\n Clarifying the respective roles of boards and executive leadership in risk oversight and management;\n Using risk appetite, tolerance, and capacity to inform strategic choices;\n Assessing the implications of emerging and interconnected risks, artificial intelligence and polycrisis;\n Strengthening organizational resilience, business continuity and crisis preparedness. [...] Abraham Mohamed Izquierdo Garcia  \n Managing Director Traded & Treasury Risks, Grupo Financiero Banorte, Mexico\n\n## See What's Upcoming\n\nExplore our calendar of events on financial risk, AI, sustainability and climate, and more.\n\nView Events",
       "is_chinese": false,
       "source_type": "people",
       "index": 9
     },
     {
-      "title": "ISACA AI Fundamentals | Firebrand Training",
-      "link": "https://firebrand.training/en-be/courses/isaca/artificial-intelligence-fundamentals-certification",
-      "snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learni...",
-      "raw_snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learning is and how it applies to AI\n- Describe what robotic process automation is and how it differs from AI\n- Explain statistical sampling populations, methods, statistical modeling, regression and how they apply to AI\n- List the considerations for adopting AI\n- List the different data governance roles and considerations\n- Explain the specific impacts AI including potential risks and ethical considerations [...] ## It will take you just two seconds to see our prices...\n\n### Overview\n\nOn this ISACA Artificial Intelligence Fundamentals course, you will gain a fundamental understanding of AI concepts, principles and uses.\n\nYou’ll be able to: [...] - Duration: 2 hours\n- Passing score: 65%\n- Language: English\n- Number of questions: 55\n- Format: (50 multiple choice questions worth one point each, and 5 performance-based questions worth two points each)\n\n### Prerequisites\n\nThere are no prerequisites for this course.\n\n### What's Included\n\nYour course includes:",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "ISACA AI Fundamentals | Firebrand Training",
-      "link": "https://firebrand.training/en-at/courses/isaca/artificial-intelligence-fundamentals-certification",
-      "snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learni...",
-      "raw_snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learning is and how it applies to AI\n- Describe what robotic process automation is and how it differs from AI\n- Explain statistical sampling populations, methods, statistical modeling, regression and how they apply to AI\n- List the considerations for adopting AI\n- List the different data governance roles and considerations\n- Explain the specific impacts AI including potential risks and ethical considerations [...] ## It will take you just two seconds to see our prices...\n\n### Overview\n\nOn this ISACA Artificial Intelligence Fundamentals course, you will gain a fundamental understanding of AI concepts, principles and uses.\n\nYou’ll be able to: [...] - Duration: 2 hours\n- Passing score: 65%\n- Language: English\n- Number of questions: 55\n- Format: (50 multiple choice questions worth one point each, and 5 performance-based questions worth two points each)\n\n### Prerequisites\n\nThere are no prerequisites for this course.\n\n### What's Included\n\nYour course includes:",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "ISACA AI Fundamentals | Firebrand Training",
-      "link": "https://firebrand.training/en-de/courses/isaca/artificial-intelligence-fundamentals-certification",
-      "snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learni...",
-      "raw_snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learning is and how it applies to AI\n- Describe what robotic process automation is and how it differs from AI\n- Explain statistical sampling populations, methods, statistical modeling, regression and how they apply to AI\n- List the considerations for adopting AI\n- List the different data governance roles and considerations\n- Explain the specific impacts AI including potential risks and ethical considerations [...] ## It will take you just two seconds to see our prices...\n\n### Overview\n\nOn this ISACA Artificial Intelligence Fundamentals course, you will gain a fundamental understanding of AI concepts, principles and uses.\n\nYou’ll be able to: [...] - Duration: 2 hours\n- Passing score: 65%\n- Language: English\n- Number of questions: 55\n- Format: (50 multiple choice questions worth one point each, and 5 performance-based questions worth two points each)\n\n### Prerequisites\n\nThere are no prerequisites for this course.\n\n### What's Included\n\nYour course includes:",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "ISACA AI Fundamentals | Firebrand Training",
-      "link": "https://firebrand.training/en-se/courses/isaca/artificial-intelligence-fundamentals-certification",
-      "snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learni...",
-      "raw_snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learning is and how it applies to AI\n- Describe what robotic process automation is and how it differs from AI\n- Explain statistical sampling populations, methods, statistical modeling, regression and how they apply to AI\n- List the considerations for adopting AI\n- List the different data governance roles and considerations\n- Explain the specific impacts AI including potential risks and ethical considerations [...] ## It will take you just two seconds to see our prices...\n\n### Overview\n\nOn this ISACA Artificial Intelligence Fundamentals course, you will gain a fundamental understanding of AI concepts, principles and uses.\n\nYou’ll be able to: [...] - Duration: 2 hours\n- Passing score: 65%\n- Language: English\n- Number of questions: 55\n- Format: (50 multiple choice questions worth one point each, and 5 performance-based questions worth two points each)\n\n### Prerequisites\n\nThere are no prerequisites for this course.\n\n### What's Included\n\nYour course includes:",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "ISACA AI Fundamentals | Firebrand Training",
-      "link": "https://firebrand.training/en-ch/courses/isaca/artificial-intelligence-fundamentals-certification",
-      "snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learni...",
-      "raw_snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learning is and how it applies to AI\n- Describe what robotic process automation is and how it differs from AI\n- Explain statistical sampling populations, methods, statistical modeling, regression and how they apply to AI\n- List the considerations for adopting AI\n- List the different data governance roles and considerations\n- Explain the specific impacts AI including potential risks and ethical considerations [...] ## It will take you just two seconds to see our prices...\n\n### Overview\n\nOn this ISACA Artificial Intelligence Fundamentals course, you will gain a fundamental understanding of AI concepts, principles and uses.\n\nYou’ll be able to: [...] - Duration: 2 hours\n- Passing score: 65%\n- Language: English\n- Number of questions: 55\n- Format: (50 multiple choice questions worth one point each, and 5 performance-based questions worth two points each)\n\n### Prerequisites\n\nThere are no prerequisites for this course.\n\n### What's Included\n\nYour course includes:",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "ISACA AI Fundamentals | Firebrand Training",
-      "link": "https://firebrand.training/en-fi/courses/isaca/artificial-intelligence-fundamentals-certification",
-      "snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learni...",
-      "raw_snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learning is and how it applies to AI\n- Describe what robotic process automation is and how it differs from AI\n- Explain statistical sampling populations, methods, statistical modeling, regression and how they apply to AI\n- List the considerations for adopting AI\n- List the different data governance roles and considerations\n- Explain the specific impacts AI including potential risks and ethical considerations [...] ## It will take you just two seconds to see our prices...\n\n### Overview\n\nOn this ISACA Artificial Intelligence Fundamentals course, you will gain a fundamental understanding of AI concepts, principles and uses.\n\nYou’ll be able to: [...] - Duration: 2 hours\n- Passing score: 65%\n- Language: English\n- Number of questions: 55\n- Format: (50 multiple choice questions worth one point each, and 5 performance-based questions worth two points each)\n\n### Prerequisites\n\nThere are no prerequisites for this course.\n\n### What's Included\n\nYour course includes:",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "ISACA AI Fundamentals | Firebrand Training",
-      "link": "https://firebrand.training/en-nl/courses/isaca/artificial-intelligence-fundamentals-certification",
-      "snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learni...",
-      "raw_snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learning is and how it applies to AI\n- Describe what robotic process automation is and how it differs from AI\n- Explain statistical sampling populations, methods, statistical modeling, regression and how they apply to AI\n- List the considerations for adopting AI\n- List the different data governance roles and considerations\n- Explain the specific impacts AI including potential risks and ethical considerations [...] ## It will take you just two seconds to see our prices...\n\n### Overview\n\nOn this ISACA Artificial Intelligence Fundamentals course, you will gain a fundamental understanding of AI concepts, principles and uses.\n\nYou’ll be able to: [...] - Duration: 2 hours\n- Passing score: 65%\n- Language: English\n- Number of questions: 55\n- Format: (50 multiple choice questions worth one point each, and 5 performance-based questions worth two points each)\n\n### Prerequisites\n\nThere are no prerequisites for this course.\n\n### What's Included\n\nYour course includes:",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "ISACA AI Fundamentals | Firebrand Training",
-      "link": "https://firebrand.training/en-dk/courses/isaca/artificial-intelligence-fundamentals-certification",
-      "snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learni...",
-      "raw_snippet": "- Explain the basic characteristics that define AI\n- Explain what machine learning is and how it applies to AI\n- Describe what robotic process automation is and how it differs from AI\n- Explain statistical sampling populations, methods, statistical modeling, regression and how they apply to AI\n- List the considerations for adopting AI\n- List the different data governance roles and considerations\n- Explain the specific impacts AI including potential risks and ethical considerations [...] ## It will take you just two seconds to see our prices...\n\n### Overview\n\nOn this ISACA Artificial Intelligence Fundamentals course, you will gain a fundamental understanding of AI concepts, principles and uses.\n\nYou’ll be able to: [...] - Duration: 2 hours\n- Passing score: 65%\n- Language: English\n- Number of questions: 55\n- Format: (50 multiple choice questions worth one point each, and 5 performance-based questions worth two points each)\n\n### Prerequisites\n\nThere are no prerequisites for this course.\n\n### What's Included\n\nYour course includes:",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "人工智能与区块链讨论——圣地亚哥科技圈",
-      "link": "https://sdtechscene.org/event/artificial-intelligence-and-blockchain-discussion-2/2026-12-03",
-      "snippet": "[圣地亚哥科技圈举办 AI 与区块链主题讨论，聚焦两大技术融合及未来发展前景。]",
-      "raw_snippet": "Title: Artificial Intelligence and Blockchain Discussion - San Diego Tech Scene\nEvent Series:   Artificial Intelligence and Blockchain Discussion. ## Artificial Intelligence and Blockchain Discussion. ### December 3 @ 4:00 pm - 5:00 pm. Join us for an engaging discussion on the latest advancements in Artificial Intelligence and Blockchain technology. Our event will cover topics such as Machine Learning, Ethereum, Smart Contracts, and how these innovations are shaping the future of Decentralized Systems & Applications. Whether you are a tech enthusiast, developer, or industry professional, this event will offer valuable insights into the intersection of AI and Blockchain. In this meetup, we will dive deep into the potential of leveraging AI within Blockchain networks, the impact of Cryptocurrency on decentralized systems, and the evolution of Bitcoin in the digital landscape. From understanding the basics of Blockchain to exploring real-world applications of Smart Contracts, this event is designed to cater to individuals at all levels of expertise. Don’t miss this opportunity to network with like-minded individuals and gain valuable knowledge about the dynamic world of Artificial Intelligence and Blockchain. ## Details. 4:00 pm - 5:00 pm. * Event Categories: AI, Blockchain, Discussions. ## Venue. ## Related Events. * From Science to Scale: Financing, Licensing & Strategic Growth in Life Sciences. November 2 @ 10:30 am - 12:00 pm. ### AI Open Office Hours. * From AI Experiments to Real Customer Impact: Human-Centered AI Is the New Way to Build Businesses That Last. ### Event Navigation. ### COMMUNITY PARTNERS:. ### Site Links. ### About SD Tech Scene. Weekly Coffee ChatLet’s Code.",
+      "title": "NEJM AI",
+      "link": "https://www.ai.nejm.org",
+      "snippet": "以严格随机对照试验和研究标准评估AI与机器学习的临床应用 | NEJM AI刊文通过严格RCT标准评估AI与机器学习在诊疗中的应用。",
+      "raw_snippet": "### Targeted Therapy in Guillain–Barré Syndrome: Is IgG Cleavage the Next Step?\n\n  K.Y. Batley and Z. Gonzalez Castillo\n + Review Article\n  + Nov 24, 2026\n\n  ### Diagnostic Genetic Testing — Indications, Effectiveness, and Evolving Practice\n\n  J. Ji and M. A. Deardorff\n + Original Article\n  + Nov 24, 2026\n\n  ### Lumigolix versus Ganirelix in Controlled Ovarian Hyperstimulation for Assisted Reproductive Technologies\n\n  Y. Song and Others\n\n + Conversation\n  + Nov 24, 2026\n  + FREE [...] M. Nedoszytko\n\n  AI tools allow clinicians to build prototypes of clinical software, but they must partner with engineers, security specialists, and regulators to create products that are ready for clinical use.\n\n + Perspective\n  + Nov 04, 2026\n\n  ### Physical Limits to AI Substitution across Physician Specialties — Implications for the Physician Workforce\n\n  D. Zeltzer and Others [...] ### IVUS or Angiography to Guide Complex High-Risk PCI\n + Correspondence\n  + Dec 03, 2026\n\n  ### A Liver-Targeted CIDEB siRNA in Adults with MASLD\n\n + Case Study\n  + Dec 02, 2026\n\n  ### A Man with Periorbital Edema and Conjunctival Injection\n\n  K.M. McKay and Others\n + Guideline Watch\n  + Dec 02, 2026\n\n  ### Updated Guidance on Asthma Management\n\n  D.J. Amrol\n + Journal Watch\n  + Dec 01, 2026\n\n  ### When Newborns Don’t Receive Vitamin K Prophylaxis\n\n  A. Cheung\n\n + Editorial\n  + Nov 24, 2026",
       "is_chinese": false,
       "source_type": "people",
       "index": 10
