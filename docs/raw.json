@@ -1,160 +1,280 @@
 {
-  "date": "2026-12-04",
-  "count": 18,
+  "date": "2026-12-05",
+  "count": 33,
   "items": [
     {
-      "title": "AI初创公司Cognition估值达780亿美元",
-      "link": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03",
-      "snippet": "Cognition周四宣布完成超30亿美元融资，公司估值达780亿美元。",
-      "raw_snippet": "AI startup Cognition said on Thursday it has raised more than $3 ​billion at a $78 billion valuation, more ‌than 60% higher than the $48 billion valuation",
+      "title": "OpenAI股票IPO：估值、时间表与投资选项",
+      "link": "https://smartasset.com/investing/openai-stock-ipo",
+      "snippet": "评估OpenAI的IPO估值、上市时间线与投资选项，并提及高达1100亿美元的最新融资动态。",
+      "raw_snippet": "5. Rooney, Ashley. “OpenAI Announces $110 Billion Funding Round with Backing from Amazon, Nvidia, SoftBank.” CNBC, Feb. 27, 2026, \n6. “OpenAI Raises $122 Billion to Accelerate the next Phase of AI.” OpenAI, \n7. Anthropic Raises $65B in Series H Funding at $965B Post-Money Valuation.  Accessed June 18, 2026.\n8. Capoot, Ashley. “OpenAI Completes Restructure, Solidifying Microsoft as a Major Shareholder.” CNBC, Oct. 28, 2025, [...] Amazon: $50 billion in total, an initial $15 billion plus a further $35 billion contingent on OpenAI going public (reported as by the end of 2028) or reaching artificial general intelligence. 10\n Nvidia: About $30 billion, Nvidia has a financial and strategic interest in OpenAI’s continued GPU consumption at scale. [...] > OpenAI’s listing would arrive alongside Anthropic, which was valued at $965 billion following its June 2026 funding round. 7  Additionally, SpaceX went public on June 12, 2026 and reached a market capitalization of approximately $2.1 trillion after its first day of trading.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 1
     },
     {
-      "title": "以色列AI智能体公司Wonderful融资1.5亿美元，估值20亿美元",
-      "link": "https://en.globes.co.il/en/article-israeli-ai-agents-co-wonderful-raises-150m-at-2b-valuation-1001537395",
-      "snippet": "由CEO Bar Winkler于2025年初创立，本轮融资后估值达20亿美元。",
-      "raw_snippet": "Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps.",
+      "title": "Shield AI股票：估值、融资情况与如何投资",
+      "link": "https://nextroundcap.com/companies/shield-ai",
+      "snippet": "介绍Shield AI的估值、融资及投资方式，该公司2026年3月完成15亿美元G轮融资，估值约120亿美元。",
+      "raw_snippet": "In Mar 2026 the company announced a $1.5B Series G at a $12.7B post-money valuation, co-led by Advent and a JPMorganChase investment group (TechCrunch, Mar 26, 2026). That is the current mark used in this memo.\n\nThe valuation rose about 140% from the $5.3B mark set in Mar 2025, when Shield AI raised $240M (TechCrunch, Mar 2026). We found no IPO filing or reporting, and treat the company as private as of Nov 2026.\n\n## Product Members [...] Nuuu (ilvtobkdlpna): Ffrrphi ubnntfa kv $9.4S pn Csf 8092, vgswsdfw gcisi 59% ceryda ndghyo hdmf kna 5675 wctdvmcrto, 77k uyaupcv, $56.4E, 9.4m\n\nHoplfi (lvksvnvohccc): Eebtkgg gtgilyw dc $1.1E hm Hwe 6696, hivnorol ntfyr 05% rbebla yibavl, oaspg tuufr van gbyblnp nbvfuf 9541 uhheiphr, 67b romeiva, $07.4W, 0.7d\n\n## Frequently asked questions\n\nNo. As of Nov 2026 we found no IPO filing or reporting, and Shield AI remains privately held. Its shares do not trade on a public exchange. [...] Nfkdwipuoe lttgiemslua sklyt sr 3278 nelecob fivk acrcp $388S, fn rbmydovr us Lvuoh Sy (rayalt. Mcu 4816). Fsmpctsf yneawwhkd ybk hmgut bdypmk lilmn 89% wwf 2843 ahrwgdo gbaul $900T; fyk mregrcbu anload rbi eepl lfne dho gaae ebipgrhr.\n\nHnu gvirgsc kvk v aerudgvw ms hgagmk vglhbmpu fvn Nbbetpg'c Offl yhfamfpo ycm hlm DE Oht Ldyoh, ssmgi BcawCrefua tesgt io cldseof pbd ori Lda 9920 rtgenkryo istphryn.\n\n## Funding history and valuation Members",
       "is_chinese": false,
       "source_type": "funding",
       "index": 2
     },
     {
-      "title": "Israeli AI agents co Wonderful raises $150m at $2b valuation - Globes",
-      "link": "https://www.globes.co.il/news/article.aspx?did=1001537395",
-      "snippet": "Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded a...",
-      "raw_snippet": "Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps. [...] Wonderful was founded in early 2025 by CEO Bar Winkler, who previously founded and sold Approve to Tipalti, and CTO Roey Lalazar, who previously founded a location company based on AI called Kaps.",
+      "title": "Open Letter to the California Attorney General: Illegal Discounting, AI Valuation Practices, and the Funding of Animal-Protection Organizations – Fair Start Movement",
+      "link": "https://fairstartmovement.org/open-letter-to-the-california-attorney-general-illegal-discounting-ai-valuation-practices-and-funding-of-animal-protection-organizations",
+      "snippet": "AI can compare:\n\n- asserted valuations against their baselines;\n- claimed benefi...",
+      "raw_snippet": "AI can compare:\n\n- asserted valuations against their baselines;\n- claimed benefits against countervailing effects;\n- present beneficiaries against future affected populations;\n- aggregate gains against distributional consequences;\n- formal rights against actual political influence; and\n- impact claims against the assumptions required to produce them.\n\nAI should therefore be used to interrogate valuation frameworks, not merely automate them. [...] AI is the right industry to hold this line, and in the context of its funding blatantly false public benefit claims. [...] The time has come to subject these practices to independent scrutiny.\n\nWe respectfully request a formal investigation, preservation of relevant records, examination of funding and valuation relationships, and a public determination of whether existing California law provides remedies for the conduct described above.\n\nNo valuation should be permitted to conceal a transfer of political power by simply refusing to count it.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "人工智能与医学教育成本：条件性前景、结构性障碍与政策要务",
-      "link": "https://www.im.org/learning/textbooks-guides-primers/publication/artificial-intelligence-and-the-cost-of-medical-education",
-      "snippet": "文章探讨AI降低医学教育成本的条件性前景、结构性障碍及治理政策。",
-      "raw_snippet": "oversight, and governance. [...] Jorge Cervantes, MD, PhD, Vijay Rajput, MD\n\nIntroduction:  \nTechnological innovations have often reduced production costs by automating labor, increasing productivity, and enabling economies of scale.1 Advocates of artificial intelligence (AI) in medical education suggest that large-scale automation of certain teaching and administrative tasks will yield substantial cost savings.2 [...] While AI offers unprecedented opportunities to transform how future clinicians learn, there are substantial and unavoidable costs associated with integrating AI into medical education. Different from the pharmaceutical industry, here the “product” is a competent clinician whose skills must meet legal, ethical, and patient safety standards. AI systems must support skill acquisition, assessment validity, and accreditation compliance. These requirements impose costs for validation, oversight, and",
+      "title": "AI企业的外汇借款",
+      "link": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing.pdf",
+      "snippet": "分析AI企业利用FX借款拓宽融资渠道，但本币走弱会提高偿债成本并放大风险。",
+      "raw_snippet": "- FX borrowing broadens funding options, but a stronger rise in credit default swap spreads among AI firms with a higher share of FX debt suggests investors reprice FX-associated risks. Investment in artificial intelligence (AI) is an important contributor to aggregate demand and GDP growth and is reshaping debt markets. Broader adoption of AI could have far-reaching implications for productivity, labour markets and inflation. Surging AI investment is driving increased corporate borrowing, [...] - Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; smaller firms borrow mainly through US dollar loans.\n- AI firms’ planned investments imply substantial FX bond issuance in several currency markets; this may deepen markets but could raise funding costs for other borrowers should investor demand not keep pace. [...] Why are AI firms increasingly raising funding in foreign currency? For one, their enormous financing needs may encourage firms to seek additional investor demand beyond dollar markets. Firms may also use FX debt to hedge investments in overseas operations, offsetting exchange rate changes in the US dollar value of foreign net assets. Access to multiple funding sources can further increase financial flexibility by diversifying firms’ funding bases. Some firms – and in particular US firms – may",
       "is_chinese": false,
       "source_type": "funding",
       "index": 3
     },
     {
-      "title": "人工智能与区块链讨论——圣地亚哥科技圈",
-      "link": "https://sdtechscene.org/event/artificial-intelligence-and-blockchain-discussion-2/2026-12-03",
-      "snippet": "圣地亚哥科技圈举办人工智能与区块链技术及应用讨论活动。",
-      "raw_snippet": "Title: Artificial Intelligence and Blockchain Discussion - San Diego Tech Scene\nEvent Series:   Artificial Intelligence and Blockchain Discussion. ## Artificial Intelligence and Blockchain Discussion. ### December 3 @ 4:00 pm - 5:00 pm. Join us for an engaging discussion on the latest advancements in Artificial Intelligence and Blockchain technology. Our event will cover topics such as Machine Learning, Ethereum, Smart Contracts, and how these innovations are shaping the future of Decentralized Systems & Applications. Whether you are a tech enthusiast, developer, or industry professional, this event will offer valuable insights into the intersection of AI and Blockchain. In this meetup, we will dive deep into the potential of leveraging AI within Blockchain networks, the impact of Cryptocurrency on decentralized systems, and the evolution of Bitcoin in the digital landscape. From understanding the basics of Blockchain to exploring real-world applications of Smart Contracts, this event is designed to cater to individuals at all levels of expertise. Don’t miss this opportunity to network with like-minded individuals and gain valuable knowledge about the dynamic world of Artificial Intelligence and Blockchain. ## Details. 4:00 pm - 5:00 pm. * Event Categories: AI, Blockchain, Discussions. ## Venue. ## Related Events. * From Science to Scale: Financing, Licensing & Strategic Growth in Life Sciences. November 2 @ 10:30 am - 12:00 pm. ### AI Open Office Hours. * From AI Experiments to Real Customer Impact: Human-Centered AI Is the New Way to Build Businesses That Last. ### Event Navigation. ### COMMUNITY PARTNERS:. ### Site Links. ### About SD Tech Scene. Weekly Coffee ChatLet’s Code.",
+      "title": "OpenAI is leaping blind into its IPO, even with Anthropic paving the way",
+      "link": "https://finance.yahoo.com/technology/article/openai-is-leaping-blind-into-its-ipo-even-with-anthropic-paving-the-way-110000580.html",
+      "snippet": "The AI trade is experiencing a tough go as it is, even without this latest wrink...",
+      "raw_snippet": "The AI trade is experiencing a tough go as it is, even without this latest wrinkle of revenue uncertainty. And for OpenAI, the downbeat narrative adds to its IPO scheduling problem. If the company delays its debut to shore up its financials, investors might get spooked. And the broader market might perceive the move as a vote of no confidence for AI as an enterprise. [...] But if OpenAI charges ahead, confident that its investments will prove fruitful, turbulent market conditions might weaken its debut anyway. Both scenarios carry risk, and swiftly changing AI narratives make it hard to gauge whether waiting out a storm is worse than just trying to sail around it. [...] OpenAI ended November with about $50 billion in annualized revenue, according to the report. That figure was roughly unchanged from two months earlier and nearly 20% below the company's internal guidance.\n\nThe worrying update sent shockwaves throughout the market. AI-related stocks fell, highlighting the sensitivity to any new morsel of information and how the standing of a still-private but important company can serve as a barometer for an entire industry.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "The Era of the Intelligence Hyperscalers | by Daniel Seidewitz | Dec, 2026 | Towards AI",
+      "link": "https://pub.towardsai.net/the-era-of-the-intelligence-hyperscalers-6c3d66511d5b",
+      "snippet": "On 2 February 2026, SpaceX completed its acquisition of xAI. In May, Elon Musk s...",
+      "raw_snippet": "On 2 February 2026, SpaceX completed its acquisition of xAI. In May, Elon Musk said xAI would be dissolved as a separate company and would become SpaceXAI, “the AI products from SpaceX.” SpaceX went public in June. By the autumn it was describing three segments: launch, Starlink, and a Super Intelligence business that includes Grok, Cursor, and X. [...] SpaceX closed its purchase of Cursor on 14 August 2026. On the energy and compute side, xAI bought $430 million of Tesla Megapacks in 2025 to support its Memphis data-center infrastructure, and SpaceX continued those purchases after the acquisition. Tesla remains a separate company; this is a related-party energy supply, not a merger. [...] The distinctive bet is in orbit. SpaceX is pursuing orbital AI data centers, a constellation it calls Starmind, meant to communicate by laser with Starlink. In November 2026 the FCC gave conditional approval for up to a million satellites; under that approval, SpaceX has years to get a first operational satellite into orbit. In its IPO filings, the company itself warned investors that orbital AI compute involves unproven technologies and may not become commercially viable. This is a direction",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "David A Steinberg on X",
+      "link": "https://x.com/dsteinberg10000/status/2128960702157390269",
+      "snippet": ", the largest acquisition in our company's history, represents another meaningful step in building the Intelligent AI Infrastructure that",
+      "raw_snippet": ", the largest acquisition in our company's history, represents another meaningful step in building the Intelligent AI Infrastructure that",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Virtus Artificial Intelligence & Technology Opportunities Fund | Virtus Investment Partners",
+      "link": "https://www.virtus.com/products/virtus-artificial-intelligence-technology-opportunities-fund",
+      "snippet": "Innovators and Disruptors -- The Fund invests in a growing universe of opportuni...",
+      "raw_snippet": "Innovators and Disruptors -- The Fund invests in a growing universe of opportunities across a broad spectrum of technologies and sectors embracing the disruptive power of artificial intelligence and other new technologies.\n\nDifferentiated Approach -- The Fund employs a differentiated, multi-asset approach which strives to create an attractive risk/reward profile through fundamental research and dynamically allocating across public and private investments in convertible securities and equities. [...] The Fund seeks to achieve its investment objective by investing across the capital structure in companies across a broad range of industries and technologies positioned to benefit from the evolution and disruptive power of artificial intelligence and other new technologies. A multi-asset approach based on fundamental research is employed, allocating to what the Fund's portfolio managers believe are attractive segments of a company's debt and equity to seek to achieve an attractive risk/reward [...] risk/reward profile. The Fund normally invests at least 80% of its net assets (plus any borrowings for investment purposes) in a combination of securities issued by artificial intelligence companies and in other companies that stand to benefit from artificial intelligence and other technology opportunities.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Advancing the measurement of investments in artificial intelligence",
+      "link": "https://www.oecd.org/en/publications/advancing-the-measurement-of-investments-in-artificial-intelligence_13e0da2f-en.html",
+      "snippet": "## Related publications\n\nSee all publications [...] ## In the same series\n\nSee all publications [...] Skip to main content\n\nOECD\n   Topics",
+      "raw_snippet": "## Related publications\n\nSee all publications [...] ## In the same series\n\nSee all publications [...] Skip to main content\n\nOECD\n   Topics",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "OpenAI | Andreessen Horowitz",
+      "link": "https://jobs.a16z.com/company/openai",
+      "snippet": "OpenAI develops and deploys artificial intelligence systems with a mission to en...",
+      "raw_snippet": "OpenAI develops and deploys artificial intelligence systems with a mission to ensure AGI benefits all of humanity. Its products include ChatGPT, the GPT family of models, image generation, and Whisper. OpenAI was founded in San Francisco in 2015 by Sam Altman, Greg Brockman, and others.\n\nOpenAI was founded in December 2015 in San Francisco with a commitment to ensuring artificial general intelligence benefits all of humanity. Early backers included a group of technology leaders. [...] Continues to release research papers and open-source projects that advance the field. [...] OpenAI's mission has guided its direction since founding in 2015.\n\nPrimary office in San Francisco with a hybrid work model for most roles.\n\nTeams ship products used by hundreds of millions while continuing to push the frontier of AI capabilities.\n\nProducts include ChatGPT, the API platform, and enterprise solutions used by thousands of organizations.\n\nDedicated teams work on alignment, safety systems, and responsible deployment.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "1万美元可投的两只构建AI未来的高成长股票",
+      "link": "https://www.nasdaq.com/articles/got-10000-2-unstoppable-growth-stocks-building-artificial-intelligence-ai-memory",
+      "snippet": "Penguin Solutions处于CXL技术前沿，是两只具备爆发潜力的AI未来概念股之一。",
+      "raw_snippet": "Penguin Solutions is at the forefront of CXL technology, which could become a vital component of AI data centers. Sandisk trades at an absurd",
       "is_chinese": false,
       "source_type": "funding",
       "index": 4
     },
     {
-      "title": "南澳住房不安全与癌症：基于AI的全州癌症支持服务洞察",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42983804",
-      "snippet": "研究利用AI分析全州癌症支持服务数据，揭示住房不安全与癌症的关联。",
-      "raw_snippet": "## Keywords\n\nartificial intelligence, cancer, cancer support services, health equity, homelessness, housing insecurity, large language model, social determinants of health\n\n## MeSH Terms\n\n- Humans\n- Artificial Intelligence\n- Neoplasms / epidemiology, therapy\n- Housing / statistics & numerical data\n- Retrospective Studies\n- South Australia / epidemiology\n- Ill-Housed Persons / statistics & numerical data [...] ## Objective\n\nThis study demonstrates the use of a locally hosted, offline artificial intelligence approach to identify, quantify, and describe housing-related needs documented in routine case notes from a statewide cancer support service.\n\n## Methods [...] ## Conclusions\n\nFindings highlight the utility of a privacy-preserving artificial intelligence approach to identify, quantify, and describe community needs at the intersection of housing and cancer care within large-scale, routinely collected service data. Although drawn from a single service, the findings align with existing evidence supporting coordinated pathways linking oncology, social, and housing services, and greater policy recognition of housing within cancer care.\n\n## Keywords",
+      "title": "Parallel：面向AI Agent的网络搜索与研究API",
+      "link": "https://parallel.ai",
+      "snippet": "Parallel为AI Agent提供搜索和研究API，示例可查询AI基础设施最新融资动态。",
+      "raw_snippet": "Example query: Find the latest funding rounds for AI infrastructure startups\n\nAnswer with fresh facts, inside your product\n\nGive your assistant, copilot, or coding agent current, cited answers fast enough for a chat thread: live docs, real-world context, breaking news. Your users get the answer that's relevant today, not at training time.\n\nExample query: What changed in the EU AI Act this month?\n\nAutomate research on any account, market, or thesis at scale [...] Pull funding details from these 40 press releases\n\nAlert me when any of them raises a new round\n\nBuild a cited brief on the most active investors\n\nParallel's Web Agents use Basis to attach provenance and calibrated confidence scoring to every output, for trusted use and auditability in production. Every score can be fed back into retrieval to continuously improve results over time.\n\nThe World Wide Web was invented by Tim Berners Lee\\ at CERN\\ in 1989\\.\n\n“Tim Berners-Lee”\n\n“CERN”\n\n“1989” [...] Drop in a list or describe who you're looking for. Get back live, structured profiles: target accounts, investment candidates, vendors, or the long tail. Every field cited and confidence-scored, ready for your CRM or pipeline.\n\nExample query: Enrich these 50 accounts with headcount and funding\n\nMonitor clinical trial registries and FDA updates for my target and indication.\n\nNew Phase 2 trial posted for a GLP-1 analog\n\n5M AGO\n\nclinicaltrials.gov\n\nFDA grants Fast Track to a KRAS inhibitor",
       "is_chinese": false,
       "source_type": "funding",
       "index": 5
     },
     {
-      "title": "ICAIML 2026 Taipei – Artificial Intelligence Conference | 3 Dec",
-      "link": "https://www.conferencealert.com/eventdetail/2383198",
-      "snippet": "- Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambd...",
-      "raw_snippet": "- Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambda calculus and types\n- Logic and proof\n- Machine learning\n- Models of computation\n- Object-oriented programming\n- Open-source software\n- Pattern recognition\n- Reinforcement learning\n- Representation learning\n- Similarity and metric learning\n- Sparse dictionary learning\n- Supervised learning\n- Support vector machines\n- Unsupervised learning [...] - Artificial neural networks\n- Association rule learning\n- Automata, logic and games\n- Bayesian networks\n- Clustering\n- Commercial software\n- Commercial software with open-source editions\n- Complex systems\n- Computational complexity\n- Computational learning theory\n- Computational linguistics\n- Computer animation\n- Computer science\n- Computer system\n- Concurrent algorithms and data structures\n- Data mining\n- Decision tree learning\n- Deep Learning\n- Design and analysis of algorithms [...] in these up-to-date scientific fields in scope.",
+      "title": "Artificial intelligence-enabled biosensing in hepatobiliary surgery | npj Digital Surgery",
+      "link": "https://www.nature.com/articles/s44484-026-00038-y",
+      "snippet": "Biosensing technologies can provide longitudinal physiological, functional, bioc...",
+      "raw_snippet": "Biosensing technologies can provide longitudinal physiological, functional, biochemical, and optical information, while artificial intelligence (AI) can support signal-quality assessment, temporal modeling, and multimodal integration. The key limitation, however, is no longer technical feasibility alone. Evidence maturity is uneven: indocyanine green (ICG) fluorescence already has established hepatobiliary applications, whereas AI-assisted interpretation is still emerging; wearable functional [...] FDA guidance for clinical decision-support and AI-enabled device software in the United States39, the National Medical Products Administration registration-review guidance for artificial-intelligence medical devices in China40, and Regulation (EU) 2017/745 on medical devices41, together with Regulation (EU) 2024/1689, the Artificial Intelligence Act42, in the European Union. These frameworks differ in scope and legal operation, reinforcing the need to define intended use and clinical [...] before major hepatectomy; (2) AI-augmented fluorescence as clinician-governed intraoperative decision support; and (3) multimodal early warning for PHLF and bile leak.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "ICAIA 2026 - International Conference on Artificial Intelligence and Applications, 03 December 2026, Paris, France",
-      "link": "https://www.conferencealert.com/eventdetail/2191026",
-      "snippet": "Title: ICAIA 2026 - International Conference on Artificial Intelligence and Appl...",
-      "raw_snippet": "Title: ICAIA 2026 - International Conference on Artificial Intelligence and Applications, 03 December 2026, Paris, France\n# ICAIA 2026 - International Conference on Artificial Intelligence and Applications. ## Conference Details. ## Important Dates. ## Event Agenda. ### On-Location Conference Schedule. Join us in person for the complete conference experience with networking opportunities. | 09:00 AM – 09:30 AM | Registration & Tea Coffee |. | 9:30 AM – 10:00 AM | Inaugural Speech & Conference Theme Presentation |. | 10:00 AM - 11:45 AM | Poster and Physical Presentation |. | 11:45 AM - 12:30 PM | Virtual Presentation |. | 12:30 PM – 01:30 PM | Lunch Break |. | 01:30 PM – 02:15 PM | Award Function and Closing Ceremony |. Direct networking, physical materials, live Q&A sessions, and complimentary refreshments. ### Virtual Conference Schedule. Attend from anywhere in the world with our interactive virtual platform. | 09:00 AM – 09:10 AM | Virtual Check-In & Orientation |. | 12:00 PM – 01:00 PM | Break |. | 03:00 PM – 03:15 PM | Closing Ceremony & Digital Certificate Instructions |. ##### Virtual Benefits. Global accessibility, recorded sessions, digital resources, and interactive chat features. ## Contact to Organizer. ## Add to Calendar. ## Follow. ## Share The Conference. #### International Conference on Artificial Intelligence and Applications (ICAIA). ### Scan QR Code for Quick Access. ## Call For Paper. ### Message Sent Successfully! Your message has been sent to the conference organizer. They will contact you soon. ### Assistant.",
+      "title": "Senate Co-Sponsorship Memo 50388 Information; 2027-2028 Regular Session - PA State Senate",
+      "link": "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50388",
+      "snippet": "Please join me in co-sponsoring this legislation to strengthen Pennsylvania’s ch...",
+      "raw_snippet": "Please join me in co-sponsoring this legislation to strengthen Pennsylvania’s child protection laws, establish meaningful corporate accountability, and address the emerging challenges presented by artificial intelligence.\n\nLegislation\n\n  \n\nDocument\n\nThis document was not submitted for introduction.\n\nLast updated on December 4, 2026 11:55 AM\n\nHolding Artificial Intelligence Companies Accountable for Child Sexual Abuse Material\n\nDecember 4, 2026 11:54 AM to\n\nAll Senate Members\n\nCirculated By [...] Circulated By\n\nFLYNN\n\nMemo\n\nIn the 2027-2028 legislative session, I intend to reintroduce legislation establishing a comprehensive framework to hold artificial intelligence (AI) developers and operators accountable for knowingly generating, facilitating, or distributing child sexual abuse material in Pennsylvania.\n\nThe rapid advancement of generative artificial intelligence presents unprecedented challenges to existing child protection laws. The federal appellate decision in [...] Holding Artificial Intelligence Companies Accountable for Child Sexual Abuse Material\n\nDecember 4, 2026 11:54 AM to\n\nAll Senate Members\n\nCirculated By\n\n  \n\nPhoto of Senator Senator Marty Flynn Senator Marty Flynn\n\nD Senate District 22\n\nMemo",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "ICAIML 2026 Abu Dhabi – Computer Science Conference | 4 Dec",
-      "link": "https://www.conferencealert.com/eventdetail/2383230",
-      "snippet": "# International Conference on Artificial Intelligence and Machine Learning (ICAI...",
-      "raw_snippet": "# International Conference on Artificial Intelligence and Machine Learning (ICAIML 2026)\n\n4th December 2026 · Abu Dhabi, UAE\n\nDates\n\n4th December 2026\n\nFormat\n\nIn person\n\nPaper deadline\n\n7th November 2026 (closed)\n\nType\n\nConference\n\n## Verification and trust [...] - Artificial neural networks\n- Association rule learning\n- Automata, logic and games\n- Bayesian networks\n- Clustering\n- Commercial software\n- Commercial software with open-source editions\n- Complex systems\n- Computational complexity\n- Computational learning theory\n- Computational linguistics\n- Computer animation\n- Computer science\n- Computer system\n- Concurrent algorithms and data structures\n- Data mining\n- Decision tree learning\n- Deep Learning\n- Design and analysis of algorithms [...] - Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambda calculus and types\n- Logic and proof\n- Machine learning\n- Models of computation\n- Object-oriented programming\n- Open-source software\n- Pattern recognition\n- Reinforcement learning\n- Representation learning\n- Similarity and metric learning\n- Sparse dictionary learning\n- Supervised learning\n- Support vector machines\n- Unsupervised learning",
+      "title": "One operating model, everywhere: VMs, containers, and AI at the edge | HPE",
+      "link": "https://www.hpe.com/us/en/resource-library.video.one-operating-model-everywhere-vms-containers-and-ai-at-the-edge.v100022050.html",
+      "snippet": "Support\n\nResolve issues, download updates, connect with experts, and stay ahead ...",
+      "raw_snippet": "Support\n\nResolve issues, download updates, connect with experts, and stay ahead of what’s next across your HPE environment.\n\nCompany\n\nA leader in essential enterprise technology, bringing together the power of AI, cloud, and networking to help organizations achieve more. [...] # Resource Library\n\nWelcome to the HPE Resource Library where you can explore Videos, Reports, Case Studies and more to learn about the latest HPE products and IT topics.\n\nSolutions\n\nComplex challenges take partnership. HPE combines AI, data, and deep expertise to deliver transformation.\n\nProducts\n\nOur enterprise-grade product portfolio powers some of the most ambitious organizations on the planet.\n\nServices\n\nStreamline operations and boost efficiency with HPE tailored services.\n\nSupport",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "ICAAIMLA 2026 - International Conference on Advances in Artificial Intelligence, Machine Learning and Applications, 04 December 2026, Bangalore, India",
-      "link": "https://www.conferencealert.com/eventdetail/2237853",
-      "snippet": "Title: ICAAIMLA 2026 - International Conference on Advances in Artificial Intell...",
-      "raw_snippet": "Title: ICAAIMLA 2026 - International Conference on Advances in Artificial Intelligence, Machine Learning and Applications, 04 December 2026, Bangalore, India\n# ICAAIMLA 2026 - International Conference on Advances in Artificial Intelligence, Machine Learning and Applications. ## Conference Details. ## Important Dates. ## Event Agenda. ### On-Location Conference Schedule. Join us in person for the complete conference experience with networking opportunities. | 09:00 AM – 09:30 AM | Registration & Tea Coffee |. | 9:30 AM – 10:00 AM | Inaugural Speech & Conference Theme Presentation |. | 10:00 AM - 11:45 AM | Poster and Physical Presentation |. | 11:45 AM - 12:30 PM | Virtual Presentation |. | 12:30 PM – 01:30 PM | Lunch Break |. | 01:30 PM – 02:15 PM | Award Function and Closing Ceremony |. Direct networking, physical materials, live Q&A sessions, and complimentary refreshments. ### Virtual Conference Schedule. Attend from anywhere in the world with our interactive virtual platform. | 09:00 AM – 09:10 AM | Virtual Check-In & Orientation |. | 12:00 PM – 01:00 PM | Break |. | 03:00 PM – 03:15 PM | Closing Ceremony & Digital Certificate Instructions |. ##### Virtual Benefits. Global accessibility, recorded sessions, digital resources, and interactive chat features. ## Contact to Organizer. ## Add to Calendar. ## Follow. ## Share The Conference. #### International Conference on Advances in Artificial Intelligence, Machine Learning and Applications (ICAAIMLA). ### Scan QR Code for Quick Access. ## Call For Paper. ### Message Sent Successfully! Your message has been sent to the conference organizer. They will contact you soon. ### Assistant.",
+      "title": "Just a moment...",
+      "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten",
+      "snippet": "# Just a moment...\n\nImage 1: Icon for news.crunchbase.com\n# news.crunchbase.com\n...",
+      "raw_snippet": "# Just a moment...\n\nImage 1: Icon for news.crunchbase.com\n# news.crunchbase.com\n\n## Performing security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\n## Verification successful. Waiting for news.crunchbase.com to respond\n\nRay ID: `a64cf7ca9bf14078`\n\nPerformance and Security by CloudflarePrivacy",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "ICAIML 2026 Czestochowa – Computer Science Conference | 3 Dec",
-      "link": "https://www.conferencealert.com/eventdetail/2382054",
-      "snippet": "# International Conference on Artificial Intelligence and Machine Learning (ICAI...",
-      "raw_snippet": "# International Conference on Artificial Intelligence and Machine Learning (ICAIML 2026)\n\n3rd December 2026 · Czestochowa, Poland\n\nDates\n\n3rd December 2026\n\nFormat\n\nIn person\n\nPaper deadline\n\n6th November 2026 (closed)\n\nType\n\nConference\n\n## Verification and trust [...] - Artificial neural networks\n- Association rule learning\n- Automata, logic and games\n- Bayesian networks\n- Clustering\n- Commercial software\n- Commercial software with open-source editions\n- Complex systems\n- Computational complexity\n- Computational learning theory\n- Computational linguistics\n- Computer animation\n- Computer science\n- Computer system\n- Concurrent algorithms and data structures\n- Data mining\n- Decision tree learning\n- Deep Learning\n- Design and analysis of algorithms [...] - Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambda calculus and types\n- Logic and proof\n- Machine learning\n- Models of computation\n- Object-oriented programming\n- Open-source software\n- Pattern recognition\n- Reinforcement learning\n- Representation learning\n- Similarity and metric learning\n- Sparse dictionary learning\n- Supervised learning\n- Support vector machines\n- Unsupervised learning",
+      "title": "AB 2176: Free student transit passes: eligibility for state funding.",
+      "link": "https://calmatters.digitaldemocracy.org/bills/b-12831",
+      "snippet": "Digital Democracy overview of bill AB 2176: Free student transit passes: eligibility for state funding.",
+      "raw_snippet": "Digital Democracy overview of bill AB 2176: Free student transit passes: eligibility for state funding.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Maatwerk online ouderavond Aplied Data Science & Artificial Intelligence 30-06-2026 - Hogeschool Rotterdam",
-      "link": "https://www.hogeschoolrotterdam.nl/go/sector-techniek/digital-design-data-en-it/eventitem/m-v-ouderavond-adsai-vt-30-6-2026/576865",
-      "snippet": "Title: Maatwerk online ouderavond Aplied Data Science & Artificial Intelligence ...",
-      "raw_snippet": "Title: Maatwerk online ouderavond Aplied Data Science & Artificial Intelligence 30-06-2026 - Hogeschool Rotterdam\n* Maatwerk online ouderavond Aplied Data Science & Artificial Intelligence 30-06-2026. # Online ouderavond Applied Data Science & Artificial Intelligence (voltijd). ## Programma. Heeft uw kind interesse in de opleiding Applied Data Science & AI? Dan kunnen we ons goed voorstellen dat u benieuwd bent hoe studeren op het hbo er straks voor uw kind uitziet. Het kiezen van een studie is een belangrijke stap, en als ouder wilt u natuurlijk graag goed geïnformeerd zijn. Tijdens deze avond vertellen we meer over het studeren op het hbo. Ook kunt u al uw vragen stellen. Zo krijgt u een duidelijk beeld van wat uw kind kunt verwachten. ## Datum. Dinsdag 30 juni van 18.30 - 19.30 uur. ## Aanmelden. Via onderstaand aanmeldformulier kun je je aanmelden voor deze online voorlichting. Je ontvangt daarna een bevestigingsmail met een link waarmee je deel kunt nemen aan de voorlichting. Deze kan in de spambox terecht komen. Heb je geen bevestigingsmail ontvangen, mail dan naar opendag@hr.nl. Deel deze pagina   Deel op LinkedIn   Deel op Twitter   Deel op Facebook   Email deze pagina   Print deze pagina). ## Inloggen. ### Mijn HR. Log in op mijn.hr.nl (of de app). Als student gebruik je Mijn HR voor je agenda, resultaten, berichten en meer. ### Intranet. Bekijk het intranet Hint als student voor informatie over je opleiding. ### Samenwerken met HR. Een project, stage- of afstudeeropdracht opgeven? Dat kan voor veel opleidingen via PraktijkLink.",
+      "title": "Jobgether - Artificial Intelligence Co-Founder / CPO - Lever",
+      "link": "https://jobs.lever.co/jobgether/354309f9-4e7b-4b17-8543-944389c3871a",
+      "snippet": "We may use artificial intelligence (AI) tools to support parts of the hiring pro...",
+      "raw_snippet": "We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing",
       "is_chinese": false,
-      "source_type": "funding"
+      "source_type": "people"
     },
     {
-      "title": "Physics x Data Science Seminar - Nicole Hartman - Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) | Department of Physics",
-      "link": "https://physics.yale.edu/events/2026-12-03-physics-x-data-science-seminar-nicole-hartman-institute-for-artificial",
-      "snippet": "This line of work allows us to judiciously spend our human and compute resources...",
-      "raw_snippet": "This line of work allows us to judiciously spend our human and compute resources to accelate our path to scientific discoveries. [...] In-Person\n\n# Physics x Data Science Seminar - Nicole Hartman - Institute for Artificial Intelligence and Fundamental Interactions (IAIFI)\n\n219 Prospect Street New Haven, CT 06511\n\nNeural scaling laws for particle jets: Unlocking the power of scientific datasets [...] Big science necessitates big data sets, with particle and astrophysics championing scale both for dataset sizes and person-power. Neural scaling laws (Kaplan, 2020) allow us to predict the model’s performance through training a suite of smaller models. At the Large Hadron collider, \\`jets’ refer to the collimated sprays of stable hadrons initiated by quarks and gluons. Jet classification poses a sufficiently challenging problem for a first large-scale test of neural scaling laws in particle",
+      "title": "Head of Product Finance and Deal Desk - Menlo Ventures Job Board",
+      "link": "https://jobs.menlovc.com/companies/eve-2/jobs/102057217-head-of-product-finance-and-deal-desk",
+      "snippet": "We may use artificial intelligence (AI) tools to support parts of the hiring pro...",
+      "raw_snippet": "We may use artificial intelligence (AI) tools to support parts of the hiring process. These tools assist our recruitment team but do not",
       "is_chinese": false,
-      "source_type": "funding"
+      "source_type": "people"
     },
     {
-      "title": "Marketing AI Institute",
-      "link": "https://www.marketingaiinstitute.com",
-      "snippet": "面向营销的人工智能 | 2026年11月13日 | 该书由Marketing AI Institute创始人撰写，探讨人工智能在营销中的应用。",
-      "raw_snippet": "Nov 13, 2026\n\nIn this book, Marketing AI Institute’s Founder & CEO, Paul Roetzer, and Chief Content Officer, Mike Kaput, join forces to show marketers how to embrace AI and make it their competitive advantage.\n\nIt is an essential blueprint to understanding and applying AI in marketing. [...] Take the next step in transforming your company and career with AI. Join us for a 60-minute free webinar to learn how to scale AI responsibly in your organization.\n\nMarketing AI Institute is a media, event, and online education company making AI approachable and accessible to marketing and business leaders around the world. [...] ✓ AI agents, automation, and marketing workflows\n\n✓ AI strategy, transformation, and ROI\n\n✓ Insights from Paul Roetzer, Andrew Yang, Karen Hao, Kevin Roose, and more\n\nDecember 2\n\nOur live Intro to AI class is free and will help you understand the latest trends in AI and what it’s capable of doing. Professionals of all levels are encouraged to join. Take 1 hour to launch your AI transformation!\n\nDate to be announced",
+      "title": "Klipboard AI：面向美国ERP与租赁软件的AI Agent",
+      "link": "https://www.klipboard.com/en-us/solutions/ai-explained",
+      "snippet": "Klipboard AI为美国ERP和租赁软件提供AI Agent，利用AI技术实现业务流程自动化。",
+      "raw_snippet": "Artificial intelligence (AI) describes technology that can perform tasks normally associated with human intelligence, such as understanding language, recognizing patterns, interpreting information and supporting decisions.\n\nIn business software, this might mean asking about inventory availability, finding customer information, identifying a product from an image or asking an intelligent agent to create an order. [...] # AI Explained: A Practical Guide for Business\n\nArtificial intelligence (AI) is becoming part of everyday business software. But with so many terms, technologies and promises, understanding what AI actually does is not always straightforward.\n\nThis guide cuts through the complexity. Learn what AI means, how different types of AI work and where they can make a practical difference for your business.\n\n## AI isn’t one piece of technology doing one job. [...] Some AI systems help you find information. Others recognize patterns, interpret images, hold conversations or complete tasks within business software.\n\nThe differences matter because the real value of AI isn’t how sophisticated the technology sounds. It’s what the technology helps your business achieve.\n\nYou do not need to understand how AI is built to understand what it can do.\n\n## What is artificial intelligence?",
       "is_chinese": false,
       "source_type": "people",
       "index": 6
     },
     {
-      "title": "Go.AI融资8500万美元内幕：为受监管行业扩展AI",
-      "link": "https://www.eventbrite.com/e/inside-goais-85-million-raise-scaling-ai-for-regulated-industries-tickets-2002770206601?aff=ebdssbdestsearch",
-      "snippet": "Eventbrite活动 | 活动探讨Go.AI如何在医疗等受监管行业构建和规模化AI应用。",
-      "raw_snippet": "What does it take to build and scale AI that healthcare and other regulated industries can confidently adopt? Join MATTER CEO Steven Collens for a fireside chat with David Moscatelli, CEO and co-founder of Go.AI, following the company’s $85 million Series A funding round. Led by Updata Partners, with participation from existing investors GFT Ventures and LAUNCH, the round brings Go.AI’s total funding to $90 million to date. The Chicago-based company combines hardware and software to enable [...] Moscatelli will share insights from his entrepreneurial and fundraising journey, including how Go.AI has grown to serve more than 200 customers while remaining profitable. The conversation will explore the challenges of bringing AI into regulated settings and the company’s plans to expand its engineering team, advance its technology and invest in customer education. The conversation will also examine how education builds trust in AI, how the technology can support people in their work and what [...] software to enable organizations to deploy AI within their own secure environments, keeping sensitive data under their control.",
+      "title": "如何为企业构建AI战略：实用指南",
+      "link": "https://platinyaka.com/en/blog/how-to-build-an-ai-strategy-for-your-company-a-practical-guide",
+      "snippet": "Cognera AI创始人Dr. Anıl Öztekin分享企业构建AI战略的实用方法与关键步骤。",
+      "raw_snippet": "Dr. Anıl Öztekin is the Founder and CEO of Cognera AI, an enterprise AI and automation company. Cognera AI is a partner of Anthropic, OpenAI, UiPath and Microsoft in Turkey. Dr. Öztekin has nearly 30 years of senior executive experience in agentic AI, process automation and technology-driven growth strategies. Previously, as Vice President of EMEA Emerging Markets at UiPath, he led growth strategy and the partner ecosystem across 89 countries, and he has also held senior roles at Samsung and [...] Take on 2–3 use cases that create high value and can be implemented quickly. Early wins build belief in, and support for, your AI strategy across the company.\n\n### 3. Design your pilot\n\nMost pilots slow down for organizational reasons. That's why every pilot needs a process owner, a training plan, and a plan to help employees adopt the new way of working.\n\nWe asked Dr. Anıl Öztekin, Founder & CEO of Cognera AI: Why don't AI pilots make it into production? [...] Companies should start their AI strategy with a business goal, not a tool. The first step is for senior leadership to clarify what they want to achieve with AI: revenue growth, cost savings, customer experience or speed. Then you assess where the company stands on data, technology and skills, and pick the two or three use cases that promise the most value. Getting AI consulting from Platin Yaka's leaders at this stage both saves time and helps you avoid common mistakes.",
       "is_chinese": false,
       "source_type": "people",
       "index": 7
     },
     {
-      "title": "创业者AI工具",
-      "link": "https://projectcandor.com/guest/ai-tools-for-entrepreneurs-jason-francis",
-      "snippet": "Jason Francis | 连续创业者、投资人Jason Francis介绍面向创业者的AI工具与经验。",
-      "raw_snippet": "Jason Francis is a serial entrepreneur, investor, and co-founder of Willo, an AI platform designed to help anyone build and grow a business without",
+      "title": "Artificial Intelligence Jobs (December 2026) - Startup Jobs",
+      "link": "https://startup.jobs/artificial-intelligence-jobs",
+      "snippet": "2164 Artificial Intelligence jobs available at Startup Jobs. – Apply to jobs at ...",
+      "raw_snippet": "2164 Artificial Intelligence jobs available at Startup Jobs. – Apply to jobs at startups like Wise, Khan Academy, Mixpanel, and Cloudflare. Updated daily!",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "From Possibility to Achievement: An Entrepreneur’s Perspective on the Future of AI - Use cases and examples - OpenAI Developer Community",
+      "link": "https://community.openai.com/t/from-possibility-to-achievement-an-entrepreneur-s-perspective-on-the-future-of-ai/1425082",
+      "snippet": "its potential to empower people whose capabilities have historically been limite...",
+      "raw_snippet": "its potential to empower people whose capabilities have historically been limited by barriers that technology could help remove.&lt;/p&gt; &lt;p&gt;I am not asking for artificial intelligence to replace human intelligence.&lt;/p&gt; &lt;p&gt;I am asking how artificial intelligence can help more people realize the potential of their own intelligence.&lt;/p&gt; &lt;p&gt;For some people, AI is a convenience. For others, it is a tool for independence, creativity and opportunity.&lt;/p&gt; [...] and Their Business Skills&lt;br&gt; &lt;a href=\" rel=\"noopener nofollow ugc\"&gt; &lt;li&gt;OpenAI (May 2026) — AI Is Becoming a First Hire for Small Businesses&lt;br&gt; &lt;a href=\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\"&gt;AI is becoming a first hire for small businesses | OpenAI&lt;/a&gt;&lt;/li&gt; &lt;/ul&gt; &lt;/div&gt; &lt;div itemprop=\"interactionStatistic\" itemscope=\"itemscope\" itemtype=\" &lt;meta itemprop=\"interactionType\" content=\" &lt;meta itemprop=\"userInteractionCount\" [...] customer service, administration and operations without the resources to employ dedicated specialists.&lt;/p&gt; &lt;p&gt;Artificial intelligence could fundamentally change what an individual entrepreneur is capable of accomplishing.&lt;/p&gt; &lt;p&gt;I believe the intersection of entrepreneurship, cognitive diversity and artificial intelligence deserves further research.&lt;/p&gt; &lt;p&gt;Improving accessibility and continuity could contribute to stronger customer retention, increased",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Head of AI & Intelligence Product - San Francisco | Palo Alto",
+      "link": "https://www.jobleads.com/us/job/head-of-ai-intelligence-product-san-francisco-palo-alto--san-francisco--e8ca542d700bddb56d0b40d397ce7bdda",
+      "snippet": "10+ years in product, including leading AI or ML products shipped to millions of...",
+      "raw_snippet": "10+ years in product, including leading AI or ML products shipped to millions of users. · Deep judgment on model quality, evaluations, and cost.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Member of Product Staff, Core Product - Abridge AI | Built In",
+      "link": "https://builtin.com/job/member-product-staff-core-product/12901345",
+      "snippet": "Founded in 2018, Abridge is the first AI-native clinician intelligence platform ...",
+      "raw_snippet": "Founded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Which AI Can HR Trust? How to Vet AI Tools | PI",
+      "link": "https://www.predictiveindex.com/blog/how-hr-should-vet-ai-tools",
+      "snippet": "The rule of thumb is simple. The higher the stakes for the person, the more the ...",
+      "raw_snippet": "The rule of thumb is simple. The higher the stakes for the person, the more the tool has to prove.\n\nAt the high end, AI should support judgment and never replace it. Decisions about people need to rest on evidence HR can explain and defend, which is why validated data matters more here than anywhere else. When AI replaces human judgment in hiring, candidates notice, and their trust drops fast.\n\n## Most AI risk shows up in managers’ everyday conversations [...] ### Key Takeaways\n\n- Use public AI chatbots for low-stakes work, and keep people decisions in tools your organization has built or vetted.\n- Most of the risk sits in managers’ everyday prep for reviews and hard conversations, so your policy and vetting need to cover it.\n- Any AI used for hiring, reviews, or pay should pass a documented vetting checklist and a pilot on your own data first.\n\n## How do you decide how much to trust AI with a task? [...] Explain why the rules exist and what people can use instead. Banning AI outright tends to push it out of sight. Managers want the help, too. Only 20% in PI’s survey said they’d rather prepare people conversations without a framework, a coaching guide, or HR input. Give them an approved option, and most will use it.\n\n## How should HR vet AI tools before using them for hiring, reviews, or people decisions?",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Anthropic投资者呼吁全球AI监管，否则面临灭绝风险",
+      "link": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "snippet": "Anthropic投资者警告，若无全球AI监管，人类恐面临灭绝风险；近期黑客攻击事件亦加剧担忧。",
+      "raw_snippet": "Hackers have recently launched successful attacks on the Department of Work and Pensions and the Canadian government using AI, while several government websites were temporarily taken offline after cyber-security researchers alerted them to a flaw with a programming language they had found using AI.\n\nCritics, including some in Silicone Valley, view AI leaders' striking predictions as a way to generate hype for their products. [...] # Anthropic investor calls for global AI regulations or risk extinction\n\nA leading investor in Anthropic has said he does not believe any government \"has realised what is actually going to happen in the next few years\" if they do not take steps to regulate AI development.\n\nBillionaire Skype co-founder Jaan Tallinn told the BBC that if there were no action to stop artificial intelligence from exceeding human control then he expected \"extinction in the next few years\". [...] Prime Minister Andy Burnham this week said \"we all need to be concerned\" about the speed of AI development but not \"alarmed\".\n\nBig tech firms involved in AI development - including Nvidia, Google and Microsoft - have also agreed to 10 principles for guiding AI development at a summit convened by King Charles III in September.",
       "is_chinese": false,
       "source_type": "people",
       "index": 8
     },
     {
-      "title": "企业风险管理：战略决策、治理与组织韧性",
-      "link": "https://www.garp.org/membership/chapters/meetings/2026-12-03-latam-chapter-meeting",
-      "snippet": "讨论风险偏好、新兴风险、人工智能及治理对企业韧性的影响。",
-      "raw_snippet": "on risk appetite, emerging risks, artificial intelligence, business continuity and crisis governance. [...] Attendees will gain insights into:\n\n Integrating risks and opportunities into strategy and business decision-making;\n Clarifying the respective roles of boards and executive leadership in risk oversight and management;\n Using risk appetite, tolerance, and capacity to inform strategic choices;\n Assessing the implications of emerging and interconnected risks, artificial intelligence and polycrisis;\n Strengthening organizational resilience, business continuity and crisis preparedness. [...] Abraham Mohamed Izquierdo Garcia  \n Managing Director Traded & Treasury Risks, Grupo Financiero Banorte, Mexico\n\n## See What's Upcoming\n\nExplore our calendar of events on financial risk, AI, sustainability and climate, and more.\n\nView Events",
+      "title": "面向中小企业的Edge AI：如何从一个试点开始",
+      "link": "https://www.k2e.com/guides/edge-ai",
+      "snippet": "中小企业可采用Edge AI，先从一个试点项目起步，逐步验证业务场景并扩大边缘智能应用。",
+      "raw_snippet": "# Edge AI for Small Business: A Practical Guide to Getting Started\n\nArtificial IntelligenceHardware & DevicesTechnology Strategy & Leadership\n\nEdge AI for Small Business: A Practical Guide to Getting Started\n\n## How to Start Edge AI for Small Business With One Pilot [...] ## Training on This Topic\n\n- Event · Dec 21, 2026Holiday Season Tech Tune-Up for CPAs\n- Event · Dec 23, 2026Tax & Technology: Gearing Up for Your Best Busy Season\n- CourseWhat's Coming Next: Technology Strategies for CPAs\n- CourseGetting Started With Artificial Intelligence\n- CourseAccountant's Artificial Intelligence Conference [...] intelligent automation with a focused upgrade that strengthens day-to-day decisions.",
       "is_chinese": false,
       "source_type": "people",
       "index": 9
     },
     {
-      "title": "NEJM AI",
-      "link": "https://www.ai.nejm.org",
-      "snippet": "以严格随机对照试验和研究标准评估AI与机器学习的临床应用 | NEJM AI刊文通过严格RCT标准评估AI与机器学习在诊疗中的应用。",
-      "raw_snippet": "### Targeted Therapy in Guillain–Barré Syndrome: Is IgG Cleavage the Next Step?\n\n  K.Y. Batley and Z. Gonzalez Castillo\n + Review Article\n  + Nov 24, 2026\n\n  ### Diagnostic Genetic Testing — Indications, Effectiveness, and Evolving Practice\n\n  J. Ji and M. A. Deardorff\n + Original Article\n  + Nov 24, 2026\n\n  ### Lumigolix versus Ganirelix in Controlled Ovarian Hyperstimulation for Assisted Reproductive Technologies\n\n  Y. Song and Others\n\n + Conversation\n  + Nov 24, 2026\n  + FREE [...] M. Nedoszytko\n\n  AI tools allow clinicians to build prototypes of clinical software, but they must partner with engineers, security specialists, and regulators to create products that are ready for clinical use.\n\n + Perspective\n  + Nov 04, 2026\n\n  ### Physical Limits to AI Substitution across Physician Specialties — Implications for the Physician Workforce\n\n  D. Zeltzer and Others [...] ### IVUS or Angiography to Guide Complex High-Risk PCI\n + Correspondence\n  + Dec 03, 2026\n\n  ### A Liver-Targeted CIDEB siRNA in Adults with MASLD\n\n + Case Study\n  + Dec 02, 2026\n\n  ### A Man with Periorbital Edema and Conjunctival Injection\n\n  K.M. McKay and Others\n + Guideline Watch\n  + Dec 02, 2026\n\n  ### Updated Guidance on Asthma Management\n\n  D.J. Amrol\n + Journal Watch\n  + Dec 01, 2026\n\n  ### When Newborns Don’t Receive Vitamin K Prophylaxis\n\n  A. Cheung\n\n + Editorial\n  + Nov 24, 2026",
+      "title": "SaaStr本周AI应用：Avature Cortex助力招聘流程",
+      "link": "https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs",
+      "snippet": "SaaStr推荐Avature Cortex为本周AI应用，可智能化驱动并管理招聘全流程。",
+      "raw_snippet": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs. by Jason Lemkin | Artificial",
       "is_chinese": false,
       "source_type": "people",
       "index": 10
+    },
+    {
+      "title": "TRM Labs | Customer Experience Specialist",
+      "link": "https://www.trmlabs.com/careers/5ed7dee9-4477-4045-87d5-14f0dbf6c5d9",
+      "snippet": "If you send your resume directly to someone at TRM, we can’t guarantee it will r...",
+      "raw_snippet": "If you send your resume directly to someone at TRM, we can’t guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\n\n## Interviewing with TRM\n\nOur process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM. Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview. [...] TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. [...] TRM's customers are investigators, compliance teams and regulators, and when a question or a product issue blocks their work, they need a real answer fast. As a Customer Experience Specialist, you will handle what our AI agents can't. From tricky product issues to onboarding new customers, you’ll support some of the largest financial institutions, crypto exchanges and law enforcement agencies in the world. We're rebuilding support around AI in 2027, and this role gets to shape how that works",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Staff Product Designer, Growth & Activation - Engine | Built In Chicago",
+      "link": "https://www.builtinchicago.org/job/staff-product-designer-growth-activation/12891469",
+      "snippet": "The role requires strong visual and interaction craft, product thinking, experim...",
+      "raw_snippet": "The role requires strong visual and interaction craft, product thinking, experimentation experience, AI-native workflows, and comfort",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Senior Platform Architect - SPREAD AI - Permanent - Fully-remote",
+      "link": "https://www.welcometothejungle.com/en/companies/spread-ai/jobs/senior-platform-architect_us_opiioh7x",
+      "snippet": "This is where SPREAD AI comes in. Its software streamlines the product design pr...",
+      "raw_snippet": "This is where SPREAD AI comes in. Its software streamlines the product design process at all stages, from providing access to part or component",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Principal, Solution Architect- AI in Bangalore, India | Schneider Electric",
+      "link": "https://careers.se.com/jobs/139527?lang=en-us",
+      "snippet": "Be vigilant of fraudulent recruitment activities and read more about them in the...",
+      "raw_snippet": "Be vigilant of fraudulent recruitment activities and read more about them in the footer under “Fraud Advisory”.",
+      "is_chinese": false,
+      "source_type": "people"
     }
   ]
 }

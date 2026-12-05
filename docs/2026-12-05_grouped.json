@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-05",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "OpenAI股票IPO：估值、时间表与投资选项",
+          "link": "https://smartasset.com/investing/openai-stock-ipo",
+          "snippet": "评估OpenAI的IPO估值、上市时间线与投资选项，并提及高达1100亿美元的最新融资动态。",
+          "index": 1
+        },
+        {
+          "title": "Shield AI股票：估值、融资情况与如何投资",
+          "link": "https://nextroundcap.com/companies/shield-ai",
+          "snippet": "介绍Shield AI的估值、融资及投资方式，该公司2026年3月完成15亿美元G轮融资，估值约120亿美元。",
+          "index": 2
+        },
+        {
+          "title": "AI企业的外汇借款",
+          "link": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing.pdf",
+          "snippet": "分析AI企业利用FX借款拓宽融资渠道，但本币走弱会提高偿债成本并放大风险。",
+          "index": 3
+        },
+        {
+          "title": "1万美元可投的两只构建AI未来的高成长股票",
+          "link": "https://www.nasdaq.com/articles/got-10000-2-unstoppable-growth-stocks-building-artificial-intelligence-ai-memory",
+          "snippet": "Penguin Solutions处于CXL技术前沿，是两只具备爆发潜力的AI未来概念股之一。",
+          "index": 4
+        },
+        {
+          "title": "Parallel：面向AI Agent的网络搜索与研究API",
+          "link": "https://parallel.ai",
+          "snippet": "Parallel为AI Agent提供搜索和研究API，示例可查询AI基础设施最新融资动态。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Klipboard AI：面向美国ERP与租赁软件的AI Agent",
+          "link": "https://www.klipboard.com/en-us/solutions/ai-explained",
+          "snippet": "Klipboard AI为美国ERP和租赁软件提供AI Agent，利用AI技术实现业务流程自动化。",
+          "index": 6
+        },
+        {
+          "title": "如何为企业构建AI战略：实用指南",
+          "link": "https://platinyaka.com/en/blog/how-to-build-an-ai-strategy-for-your-company-a-practical-guide",
+          "snippet": "Cognera AI创始人Dr. Anıl Öztekin分享企业构建AI战略的实用方法与关键步骤。",
+          "index": 7
+        },
+        {
+          "title": "Anthropic投资者呼吁全球AI监管，否则面临灭绝风险",
+          "link": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+          "snippet": "Anthropic投资者警告，若无全球AI监管，人类恐面临灭绝风险；近期黑客攻击事件亦加剧担忧。",
+          "index": 8
+        },
+        {
+          "title": "面向中小企业的Edge AI：如何从一个试点开始",
+          "link": "https://www.k2e.com/guides/edge-ai",
+          "snippet": "中小企业可采用Edge AI，先从一个试点项目起步，逐步验证业务场景并扩大边缘智能应用。",
+          "index": 9
+        },
+        {
+          "title": "SaaStr本周AI应用：Avature Cortex助力招聘流程",
+          "link": "https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs",
+          "snippet": "SaaStr推荐Avature Cortex为本周AI应用，可智能化驱动并管理招聘全流程。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
