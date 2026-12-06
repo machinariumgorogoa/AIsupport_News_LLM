@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-06",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "OpenAI正盲目冲刺IPO，即便Anthropic已铺平道路",
+      "link": "https://finance.yahoo.com/technology/article/openai-is-leaping-blind-into-its-ipo-even-with-anthropic-paving-the-way-110000580.html",
+      "snippet": "[AI交易环境低迷，OpenAI仍缺乏清晰路径地推进上市。]",
+      "raw_snippet": "The AI trade is experiencing a tough go as it is, even without this latest wrinkle of revenue uncertainty. And for OpenAI, the downbeat narrative adds to its IPO scheduling problem. If the company delays its debut to shore up its financials, investors might get spooked. And the broader market might perceive the move as a vote of no confidence for AI as an enterprise. [...] But if OpenAI charges ahead, confident that its investments will prove fruitful, turbulent market conditions might weaken its debut anyway. Both scenarios carry risk, and swiftly changing AI narratives make it hard to gauge whether waiting out a storm is worse than just trying to sail around it. [...] The worrying update sent shockwaves throughout the market. AI-related stocks fell, highlighting the sensitivity to any new morsel of information and how the standing of a still-private but important company can serve as a barometer for an entire industry.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "OpenAI与Anthropic的AI模型发现部分在线数据保护方式存在弱点",
+      "link": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
+      "snippet": "[研究显示两家模型可识别网络数据保护机制漏洞，引发安全关注。]",
+      "raw_snippet": "Read More\n\nImage 14: The Anthropic logo is displayed on the Nasdaq MarketSite tower as part of the Anthropic IPO in New York, Thursday, Nov.19, 2026. (AP Photo/Andres Kudacki)\n\n2 of 3|\nThe Anthropic logo is displayed on the Nasdaq MarketSite tower as part of the Anthropic IPO in New York, Thursday, Nov.19, 2026. (AP Photo/Andres Kudacki)\n\nLicense this photo\n\nRead More\n\n2 of 3 [...] Most watched videos  \n   Standards  \n   Press Releases  \n   My Account  \n   AP News Code of Conduct  \n\nSign in\n\n1 of 3|\nDigital billboards advertise Anthropic on the day of its IPO in Times Square, New York, Thursday, Nov. 19, 2026. (AP Photo/Seth Wenig)\n\nLicense this photo\n\nRead More\n\nImage 11: The Anthropic logo is displayed on the Nasdaq MarketSite tower as part of the Anthropic IPO in New York, Thursday, Nov.19, 2026. (AP Photo/Andres Kudacki) [...] Read More\n\n2 of 3\n\nThe Anthropic logo is displayed on the Nasdaq MarketSite tower as part of the Anthropic IPO in New York, Thursday, Nov.19, 2026. (AP Photo/Andres Kudacki)\n\nLicense this photo\n\n Add AP News on Google  Add AP News as your preferred source to see more of our stories on Google. Share \n\n Share \n\n   Facebook\n    Copy Link copied \n     Print \n   Email\n   X\n   LinkedIn\n   Bluesky\n   Flipboard\n   Pinterest\n   Reddit\n\nRead More",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "《新稀缺性：人工智能时代的资本配置》（Alex Liberfield，SSRN）",
+      "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749098",
+      "snippet": "[该论文探讨AI时代资本配置的新稀缺性，研究未获外部资助。]",
+      "raw_snippet": "Funder Statement\n\nThis research received no external funding. It was produced by Liberfield Capital.\n\nJEL Classification: G11, E25, R31, O33\n\nSuggested Citation: Suggested Citation [...] Keywords: artificial intelligence, scarcity, real assets, Baumol cost disease, positional goods, asset allocation\n\nLicense Information\n\nCreative Commons License\n\nThis work is licensed under a Creative Commons Attribution 4.0 International License.\n\nDeclaration of Interest\n\nThe author is Managing Partner of Liberfield Capital, which developed the Liberfield Score and publishes the Liberfield Scarcity Index described in this paper.\n\nFunder Statement [...] The cost of machine cognition has fallen by more than two orders of magnitude since 2022. This paper asks which assets gain value as cognitive output becomes abundant. Drawing on Ricardo's theory of rent, Baumol's cost disease and Hirsch's positional goods, it argues that value migrates to assets that are both non-substitutable by artificial intelligence and inelastic in supply. Which of those assets benefit depends on whether the gains from AI accrue to labor or to capital. The paper",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "AI安全研究资助｜Atom Grants：AARI支持学术机构",
+      "link": "https://atomgrants.com/collections/ai-safety-research-grants",
+      "snippet": "[AARI资助学术界开展Agentic AI安全与创新研究。]",
+      "raw_snippet": "Agentic AI Research and Innovation (AARI) supports academic researchers collaborating with Microsoft Research on AI agent foundations, applications, and safety to advance responsible innovation.\n\n### Funding for work that builds capacity to address risks from transformative AI\n\nFunding for work that builds capacity to address risks from transformative AI supports individuals and organizations building talent, networks, and knowledge to help society navigate AI risks. [...] AI safety funding focuses on making advanced AI systems reliable, controllable, and beneficial, rather than on improving capabilities or applying AI to other fields. Atom's AI Research Grants collection covers the broader field. [...] Not always. Technical programs fund alignment, interpretability, and evaluations work, but many funders also support governance, policy, law, economics, and ethics research on advanced AI.\n\nYes. Several funders run PhD and postdoctoral fellowships, and some fellowship programs specifically recruit researchers who are new to the field. Check each listing's eligibility for career stage and location.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "AI助力物质使用障碍遗传与表观遗传研究：叙述性综述",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43126840?fc=None&ff=20261205113054&v=2.20.1.post6+d419cc9",
+      "snippet": "[综述AI在遗传与表观遗传变异对成瘾风险及病程解析中的应用。]",
+      "raw_snippet": "Genetic and epigenetic variation shapes risk, course, and treatment response in substance use disorders (SUDs). Traditional analytic methods often struggle with the high dimensionality, extreme polygenicity, and nonlinear interactions that characterize genomic and epigenomic data. Artificial Intelligence (AI) offers flexible, data-driven tools to detect complex patterns, integrate multi-omics datasets, and accelerate translational discovery. We reviewed studies published through 2026 that [...] methylation and chromatin signatures and revealed shared regulatory pathways across alcohol, opioid, cocaine, and cannabis disorders. Integrative multi-omics and network-based AI frameworks have further nominated risk factors and putative therapeutic targets. Nevertheless, technical constraints (e.g., data heterogeneity, limited sample size) and ethical concerns (e.g., bias, privacy, and clinical interpretability) impede clinical translation. AI holds substantial promise for elucidating genetic [...] elucidating genetic and epigenetic mechanisms underlying SUDs and informing precision prevention and treatment strategies. Responsible, transparent deployment of AI methods, coupled with improved data standards and robust validation, can accelerate therapeutic discovery and improve outcomes for individuals with SUDs.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "Thira Partners为初创与科技公司开展AI高管猎聘",
+      "link": "https://thirapartners.com/ai-executive-search",
+      "snippet": "[Lindy委托Thira招聘Head of AI，以支撑公司AI战略人才需求。]",
+      "raw_snippet": "Lindy engaged Thira for a Head of AI search. As the company worked through what it needed, the role evolved into Head of Engineering. Luiz Scheidegger joined in January 2024. For a founder making a similar hire, the distinction matters. Who will own model quality? Who will own the reliability of the product customers use every day?\n\nThira’s account of the Lindy search · Scheidegger on building AI workflows at Lindy\n\n## A founding CEO for industrial AI software [...] # AI executive search\n\nThira Partners is a boutique executive search firm based in Austin. We work with founders and boards across the United States to recruit leaders for AI startups and enterprise software companies. The searches range from a founding CEO with experience in the customer’s industry to a Head of Engineering who can take an AI product into production.\n\n## From Head of AI to Head of Engineering at Lindy [...] Ferra builds estimating software for structural steel fabricators. Together with 25Madison, Thira helped incubate the company and recruited Michael Carey from BuildOps as co-founder and CEO. His experience with construction software was directly relevant to the people Ferra needed to reach. A search confined to executives with “AI” in their title could easily miss that background.\n\nThira’s work with Ferra · Ferra’s product for steel estimators\n\n## CTO and applied AI leadership at SymphonyAI",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "AI联合创始人/CPO（100%远程）招聘｜Lever",
+      "link": "https://jobs.lever.co/ewor/c5247500-a112-4378-8196-e52ab4d9c035?lever-source%5B%5D=Greenline",
+      "snippet": "[Lever招募有抱负的创业者担任AI联合创始人兼CPO，孵化新项目。]",
+      "raw_snippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. A salary while you build your startup as you will directly be employed by",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "FutureSight招聘AI零售规划Autopilot联合创始人兼CEO",
+      "link": "https://www.oneroadmap.io/jobs/6b13b2f41deb07e5e99619e0",
+      "snippet": "[FutureSight招募CEO领导Maestro，构建AI驱动的零售规划自动化产品。]",
+      "raw_snippet": "FutureSight is seeking a Co-Founder & CEO to lead Maestro, an AI-native inventory-planning intelligence venture. This is a co-founder partnership with",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "Richard Socher任Recursive联合创始人兼CEO；Naveen Rao领跑AI创业前沿",
+      "link": "https://www.tiktok.com/@20vc_tok/video/7715850040211770644",
+      "snippet": "[两位AI创业者Richard Socher与Naveen Rao分别在新公司与前沿领域发力。]",
+      "raw_snippet": "Naveen Rao, a serial entrepreneur, is at the forefront of a new wave in artificial intelligence with his latest venture, Unconventional AI. As",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "Eve招聘产品财务与Deal Desk负责人｜Menlo Ventures招聘板",
+      "link": "https://jobs.menlovc.com/companies/eve-2/jobs/102057217-head-of-product-finance-and-deal-desk",
+      "snippet": "[Eve招募产品财务及交易台负责人，招聘流程或采用AI工具辅助。]",
+      "raw_snippet": "We may use artificial intelligence (AI) tools to support parts of the hiring process. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. [...] Built by a world-class team: Engineers, designers, and operators from places like Scale, Meta, Airbnb, Cruise, Square, Rubrik, and Lyft are building Eve from the ground up.\n\nAI-Native from day one: We’re on the bleeding edge of AI, collaborating directly with teams at OpenAI and Anthropic to build best-in-class AI workflows tailored for legal work.\n\nExplosive growth: We are rowing 4X year over year. [...] Our vision: enable every plaintiff firm to operate at its highest potential, powered by AI purpose-built for the way they work.\n\nWhy Join Eve:\n\nProduct-market fit: Eve is used by over 1800+ law firms, and we’re growing fast.\n\nBacked by top investors: We’ve raised over $160M from world-class partners including Spark Capital, Andreessen Horowitz(A16z), Menlo Ventures, and Lightspeed.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
