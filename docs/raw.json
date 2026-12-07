@@ -1,7 +1,32 @@
 {
-  "date": "2026-12-06",
-  "count": 32,
+  "date": "2026-12-08",
+  "count": 30,
   "items": [
+    {
+      "title": "The Reopened IPO Window Won't Fix Venture Capital's Liquidity Crisis",
+      "link": "https://medium.com/@jtower09/the-reopened-ipo-window-wont-fix-venture-capital-s-liquidity-crisis-eb2f1cc17cbe",
+      "snippet": "According to the NVCA's 2026 Yearbook, AI accounted for 65.4% of U.S. venture investment value in 2025. Through the third quarter of 2026, that",
+      "raw_snippet": "According to the NVCA's 2026 Yearbook, AI accounted for 65.4% of U.S. venture investment value in 2025. Through the third quarter of 2026, that",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "M&A Reporter US - Intelligence Origination (Entry-level position)",
+      "link": "https://www.builtinnyc.com/job/m-reporter-us-intelligence-origination-entry-level-position/12936666",
+      "snippet": "Artificial intelligence, Fintech Funding Landscape: $25.5 billion in venture capital funding in 2024 (Pitchbook)",
+      "raw_snippet": "Artificial intelligence, Fintech Funding Landscape: $25.5 billion in venture capital funding in 2024 (Pitchbook)",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "特斯拉与SpaceX因估值僵局突然终止巨型合并谈判",
+      "link": "https://virginiabusiness.com/tesla-spacex-end-merger-talks-valuation-disputes",
+      "snippet": "若交易成功，将成为史上最大并购之一，但因估值分歧谈判戛然而止。",
+      "raw_snippet": "A successful deal would have been the largest in history and fulfilled Musk’s long-held ambition to combine Tesla’s energy, robotics and manufacturing operations with SpaceX’s rockets, Starlink satellite network and xAI business.\n\nTalks to combine two of the most valuable companies in Musk’s sprawling business empire gathered pace as artificial intelligence increasingly underpins their businesses. [...] But investor sentiment around AI, a key driver of the deal, has soured sharply in recent weeks as Nvidia, the AI chip giant partnering with SpaceX on future space data centers, reels from leadership turmoil over CEO Jensen Huang’s affairs, including one with a woman suspected of being a Chinese spy. Beijing has denied the allegations and Reuters has been unable to reach her for comment. [...] Dec 7 (Reuters) – Tesla and SpaceX have abruptly called off their months-long merger talks after failing to agree on terms including valuation, dealing a blow to Elon Musk’s plans to unify his business empire and accelerate his AI ambitions.\n\nShares of the electric-vehicle pioneer — valued at $1.62 trillion as of last close — fell 12% after the announcement on Monday, while SpaceX, valued at $1.79 trillion, was flat.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
     {
       "title": "EBS Investment Club – Hands-On Stock Valuation with AI - Tickets | Fienta",
       "link": "https://fienta.com/214212",
@@ -11,111 +36,86 @@
       "source_type": "funding"
     },
     {
-      "title": "OpenAI正盲目冲刺IPO，即便Anthropic已铺平道路",
-      "link": "https://finance.yahoo.com/technology/article/openai-is-leaping-blind-into-its-ipo-even-with-anthropic-paving-the-way-110000580.html",
-      "snippet": "[AI交易环境低迷，OpenAI仍缺乏清晰路径地推进上市。]",
-      "raw_snippet": "The AI trade is experiencing a tough go as it is, even without this latest wrinkle of revenue uncertainty. And for OpenAI, the downbeat narrative adds to its IPO scheduling problem. If the company delays its debut to shore up its financials, investors might get spooked. And the broader market might perceive the move as a vote of no confidence for AI as an enterprise. [...] But if OpenAI charges ahead, confident that its investments will prove fruitful, turbulent market conditions might weaken its debut anyway. Both scenarios carry risk, and swiftly changing AI narratives make it hard to gauge whether waiting out a storm is worse than just trying to sail around it. [...] The worrying update sent shockwaves throughout the market. AI-related stocks fell, highlighting the sensitivity to any new morsel of information and how the standing of a still-private but important company can serve as a barometer for an entire industry.",
-      "is_chinese": false,
-      "source_type": "funding",
-      "index": 1
-    },
-    {
-      "title": "Acquisition Specialist - Careers In Government",
-      "link": "https://www.careersingovernment.com/job/4261709/acquisition-specialist",
-      "snippet": "As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person",
-      "raw_snippet": "As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person",
+      "title": "Healthcare IT Investment Faces Intensifying Scrutiny in 2027 as AI Valuation Premiums Meet Financial Reality, Black Book Reports",
+      "link": "https://finance.yahoo.com/healthcare/articles/healthcare-investment-faces-intensifying-scrutiny-144500084.html",
+      "snippet": "of acquisition attractiveness and enterprise value. [...] - Acquisition and fina...",
+      "raw_snippet": "of acquisition attractiveness and enterprise value. [...] - Acquisition and financing headlines can obscure underlying transaction economics. Black Book's examination of documented healthcare technology transactions highlights the importance of distinguishing upfront acquisition payments, contingent consideration, equity financing, growth financing and future performance obligations. Headline transaction values may provide an incomplete picture of actual capital commitments, acquisition economics and investment risk. [...] - Enterprise platform expansion is challenging standalone software valuations. Expanding enterprise AI capabilities, embedded clinical intelligence and integrated administrative automation are intensifying competitive pressures on standalone healthcare software companies. Black Book anticipates that authorized data access, specialized workflow integration, defensible distribution, measurable customer outcomes and renewable revenue will become increasingly important determinants of acquisition",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Raisina Dialogue on X",
-      "link": "https://x.com/raisinadialogue/status/2129304806422421855",
-      "snippet": "From defence cooperation and military funding to artificial intelligence and technology transfers, congressional oversight could reshape key",
-      "raw_snippet": "From defence cooperation and military funding to artificial intelligence and technology transfers, congressional oversight could reshape key",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Private Equity, Wage-Fixing, Merger Controls | JD Supra",
-      "link": "https://www.jdsupra.com/topics/private-equity/wage-fixing/merger-controls",
-      "snippet": "Legal Tech Talk Podcast - The Private Equity Wave in Law: How MSOs and AI Are Re...",
-      "raw_snippet": "Legal Tech Talk Podcast - The Private Equity Wave in Law: How MSOs and AI Are Rewriting the Law Firm Business Model\n\nPodcast — The Growth Rocketship: Inside Boutique Venture With NewView Capital\n\nThe LathamTECH Podcast — The Rise of Energy Tech\n\nPodcast - Clinical Independence in the Age of AI and Private Capital\n\nCarried Away Series — Trickle-Down Carry — PE Pathways Podcast\n\nPowering Progress | Ep. 7 – Scaling the Deal [...] Sports as an Asset Class: Human Competition in the Age of AI\n\nMarkets Discussion Live From Kiawah: Exit Overhang, DPI, and the Road Ahead — PE Pathways Podcast\n\nLegal Tech Talk Podcast - Technology, Capital, and the Future of Law Firms\n\nPodcast — The Growth Rocketship: Brave Capital, Defense Tech, Decisive Technologies\n\nPodcast — The Growth Rocketship: Hercules Backs Tech, Life Sciences\n\nVinson & Elkins Partner Sebastian Tiller on the New Era of Aerospace & Defense [...] Seller Preparation and Other Keys to Success in Today’s Lower Midmarket\n\nCarried Away Series — Management Fees and Self-Employment Taxes – Structuring for Tax Efficiency After Sirius Solutions and Soroban — PE Pathways Podcast\n\nIs Now a Good Time to Sell Your Practice?\n\nPodcast - Recent Federal Developments in Healthcare Transparency\n\nThe Corner Series Podcast: The Thaw Has Arrived in Provider Services M&A\n\nLatham In Focus: Capturing the Sports Market Boom",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Federal Register :: Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
-      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
-      "snippet": "Enter a search term or FR citation e.g. 88 FR 382 30 FR 7878 2024-13208 USDA 09/...",
-      "raw_snippet": "Enter a search term or FR citation e.g. 88 FR 382 30 FR 7878 2024-13208 USDA 09/05/24 RULE 0503-AA39 SORN\n\nChoosing an item from full text search results will bring you to those results. Pressing enter in the search box will also bring you to search results. Choosing an item from suggestions will bring you directly to the content.\n\nBackground and more details are available in the Search & Navigation guide.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "OpenAI与Anthropic的AI模型发现部分在线数据保护方式存在弱点",
-      "link": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
-      "snippet": "[研究显示两家模型可识别网络数据保护机制漏洞，引发安全关注。]",
-      "raw_snippet": "Read More\n\nImage 14: The Anthropic logo is displayed on the Nasdaq MarketSite tower as part of the Anthropic IPO in New York, Thursday, Nov.19, 2026. (AP Photo/Andres Kudacki)\n\n2 of 3|\nThe Anthropic logo is displayed on the Nasdaq MarketSite tower as part of the Anthropic IPO in New York, Thursday, Nov.19, 2026. (AP Photo/Andres Kudacki)\n\nLicense this photo\n\nRead More\n\n2 of 3 [...] Most watched videos  \n   Standards  \n   Press Releases  \n   My Account  \n   AP News Code of Conduct  \n\nSign in\n\n1 of 3|\nDigital billboards advertise Anthropic on the day of its IPO in Times Square, New York, Thursday, Nov. 19, 2026. (AP Photo/Seth Wenig)\n\nLicense this photo\n\nRead More\n\nImage 11: The Anthropic logo is displayed on the Nasdaq MarketSite tower as part of the Anthropic IPO in New York, Thursday, Nov.19, 2026. (AP Photo/Andres Kudacki) [...] Read More\n\n2 of 3\n\nThe Anthropic logo is displayed on the Nasdaq MarketSite tower as part of the Anthropic IPO in New York, Thursday, Nov.19, 2026. (AP Photo/Andres Kudacki)\n\nLicense this photo\n\n Add AP News on Google  Add AP News as your preferred source to see more of our stories on Google. Share \n\n Share \n\n   Facebook\n    Copy Link copied \n     Print \n   Email\n   X\n   LinkedIn\n   Bluesky\n   Flipboard\n   Pinterest\n   Reddit\n\nRead More",
+      "title": "Pay.com.au搁置IPO后融资1320万美元，估值达13亿美元",
+      "link": "https://dealroom.co/news/179586-pay-com-au-hits-1-3b-valuation-in-13-2m-raise-after-shelving-ipo",
+      "snippet": "该公司专注AI Agent支付基础设施，本轮融资显示市场对智能体支付赛道兴趣升温。",
+      "raw_snippet": "Most startups building payments for AI agents were founded in 2025 or 2026. Dealroom maps 112 startups that let AI agents hold money, spend",
       "is_chinese": false,
       "source_type": "funding",
       "index": 2
     },
     {
-      "title": "《新稀缺性：人工智能时代的资本配置》（Alex Liberfield，SSRN）",
-      "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749098",
-      "snippet": "[该论文探讨AI时代资本配置的新稀缺性，研究未获外部资助。]",
-      "raw_snippet": "Funder Statement\n\nThis research received no external funding. It was produced by Liberfield Capital.\n\nJEL Classification: G11, E25, R31, O33\n\nSuggested Citation: Suggested Citation [...] Keywords: artificial intelligence, scarcity, real assets, Baumol cost disease, positional goods, asset allocation\n\nLicense Information\n\nCreative Commons License\n\nThis work is licensed under a Creative Commons Attribution 4.0 International License.\n\nDeclaration of Interest\n\nThe author is Managing Partner of Liberfield Capital, which developed the Liberfield Score and publishes the Liberfield Scarcity Index described in this paper.\n\nFunder Statement [...] The cost of machine cognition has fallen by more than two orders of magnitude since 2022. This paper asks which assets gain value as cognitive output becomes abundant. Drawing on Ricardo's theory of rent, Baumol's cost disease and Hirsch's positional goods, it argues that value migrates to assets that are both non-substitutable by artificial intelligence and inelastic in supply. Which of those assets benefit depends on whether the gains from AI accrue to labor or to capital. The paper",
+      "title": "据彭博社报道，AI视频初创公司Higgsfield B轮延展融资超15亿美元，估值逼近150亿美元",
+      "link": "https://mlq.ai/news/ai-video-startup-higgsfield-nears-15b-valuation-as-series-b-extension-tops-15b-bloomberg-reports",
+      "snippet": "新资金拟用于扩大其4亿美元8月轮融资布局，推动AI视频业务扩张。",
+      "raw_snippet": "The new capital would expand Higgsfield's $400 million August Series B to more than $1.5 billion in total funding [\\[1\\]]( At roughly $15 billion, the San Francisco startup's valuation would nearly triple in just four months from the $5.4 billion mark it reached in August 2026 [\\[1\\]](\n\n## Rapid Valuation Climb Backed by Revenue Surge [...] AI video startup Higgsfield nears $15B valuation as Series B extension tops $1.5B, Bloomberg reports\n\nArtificial intelligence video startup Higgsfield Inc. is nearing an extension to its Series B financing that would value the company at approximately $15 billion, according to Bloomberg [\\[1\\]]( [...] - Higgsfield Inc. is preparing to close an extension to its Series B that lifts total capital raised in the round above $1.5 billion, Bloomberg reported.\n- The financing would value the AI video startup at approximately $15 billion, nearly tripling its $5.4 billion valuation from August 2026.\n- The initial $400 million Series B in August was led by DST Global with participation from Goldman Sachs Alternatives, Accel, Menlo Ventures, and Intel Capital.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 3
     },
     {
-      "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum",
-      "link": "https://www.meforum.org/mef-observer/why-israel-matters-in-americas-artificial-intelligence-competition-with-china",
-      "snippet": "For its part, Israel plays an increasingly important role within this artificial...",
-      "raw_snippet": "For its part, Israel plays an increasingly important role within this artificial intelligence ecosystem. Nvidia’s $6.9 billion acquisition of Israeli semiconductor company Mellanox Technologies in 2020 provided it with advanced networking technologies that enable thousands of artificial intelligence processors to communicate efficiently. In January 2026, Huang also revealed that Israeli engineers developed four of the six chips comprising Nvidia’s next-generation Rubin computing platform. [...] Israel’s contributions extend beyond Nvidia. Amazon’s development of cloud computing processors drew on its acquisition of Israeli-founded Annapurna Labs, while Intel and Apple have maintained semiconductor engineering operations in Israel. With the Trump administration recognizing the geopolitical implications of these relationships, in December 2025, Israel joined the American-led Pax Silica initiative, which seeks to secure technology and artificial intelligence supply chains. One month [...] On November 30, 2026, America’s premier artificial intelligence company, Nvidia, announced that it would deploy more than 200,000 advanced chips across Israeli data centers through 2030 in partnership with other Israeli, American, and European companies. The announcement came one week after Nvidia reinstated its co-founder and CEO, Jensen Huang, following an intervention by President Donald Trump. In an effort to preserve American leadership in the global artificial intelligence race, Trump",
+      "title": "CPI | Tesla, SpaceX End Merger Talks After Valuation Dispute",
+      "link": "https://www.pymnts.com/cpi-posts/tesla-spacex-end-merger-talks-after-valuation-dispute",
+      "snippet": "Tesla earnings\n\nTesla and SpaceX have abandoned plans for a potential merger aft...",
+      "raw_snippet": "Tesla earnings\n\nTesla and SpaceX have abandoned plans for a potential merger after failing to resolve differences over valuation and other deal terms, dealing a setback to Elon Musk’s ambitions to consolidate his business empire and expand his artificial intelligence operations, according to Reuters.\n\nSource:",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "AI安全研究资助｜Atom Grants：AARI支持学术机构",
-      "link": "https://atomgrants.com/collections/ai-safety-research-grants",
-      "snippet": "[AARI资助学术界开展Agentic AI安全与创新研究。]",
-      "raw_snippet": "Agentic AI Research and Innovation (AARI) supports academic researchers collaborating with Microsoft Research on AI agent foundations, applications, and safety to advance responsible innovation.\n\n### Funding for work that builds capacity to address risks from transformative AI\n\nFunding for work that builds capacity to address risks from transformative AI supports individuals and organizations building talent, networks, and knowledge to help society navigate AI risks. [...] AI safety funding focuses on making advanced AI systems reliable, controllable, and beneficial, rather than on improving capabilities or applying AI to other fields. Atom's AI Research Grants collection covers the broader field. [...] Not always. Technical programs fund alignment, interpretability, and evaluations work, but many funders also support governance, policy, law, economics, and ethics research on advanced AI.\n\nYes. Several funders run PhD and postdoctoral fellowships, and some fellowship programs specifically recruit researchers who are new to the field. Check each listing's eligibility for career stage and location.",
+      "title": "加州参议员提出“里程碑式”AI法案",
+      "link": "https://www.ktvu.com/news/california-senator-introduces-two-landmark-ai-bills",
+      "snippet": "AI研究人员与社区成员在Anthropic总部外抗议，担忧新监管对研究与创新的影响。",
+      "raw_snippet": "AI researchers and community members protested at Anthropic's headquarters in San Francisco on the day of the AI tech-company's IPO. They are sounding the alarm and calling for more government regulation of the company's current practices. They say the company, valued at $1.7T is getting rich while being reckless with something called recursive self improvement, which allows AI to develop without human oversight. [...] # California senator introduces 'landmark' AI bills\n\nProtesters arrested at Anthropic headquarters in SF on day of IPO Protesters arrested at Anthropic headquarters in SF on day of IPO\n\n#### Protesters arrested at Anthropic headquarters in SF on day of IPO [...] The first bill introduced by Sen. Jerry McNerney (D-Pleasanton), who is chair of the Senate Revenue and Taxation Committee, would temporarily stop self-improving AI – also known as recursive self-improvement or RSI. McNerney’s new legislation on self-improving AI would establish a temporary moratorium on RSI until adequate safeguards are in place.\n\nRSI is the creation of powerful artificial intelligence without human intervention or control.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 4
     },
     {
-      "title": "CT SMARTE--Concierge Advantage",
-      "link": "https://portal.ct.gov/decd/content/clean-economy/ct-smarte/concierge-advantage",
-      "snippet": "Viewers will learn how manufacturers are leveraging artificial intelligence, rob...",
-      "raw_snippet": "Viewers will learn how manufacturers are leveraging artificial intelligence, robotics, digital twins, high-performance computing, energy efficiency assessments, and implementation funding pathways to drive measurable business results. Through real-world case studies, pilot project outcomes, and demonstrations of advanced manufacturing technologies, the presenters showcase how strategic partnerships among state government, industry, and academia are helping manufacturers move from opportunity to [...] from opportunity to action while strengthening Connecticut's industrial base and workforce for the future. [...] Led by Andrew Lavigne, Director of Industry Development at the Connecticut Department of Economic & Community Development, Nasir Mannan of the Connecticut Center for Advanced Technology (CCAT), and Liang Zhang of the Electrical and Computer Engineering Department at the University of Connecticut, the session highlights Connecticut's innovative concierge approach to smart manufacturing.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "AI助力物质使用障碍遗传与表观遗传研究：叙述性综述",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43126840?fc=None&ff=20261205113054&v=2.20.1.post6+d419cc9",
-      "snippet": "[综述AI在遗传与表观遗传变异对成瘾风险及病程解析中的应用。]",
-      "raw_snippet": "Genetic and epigenetic variation shapes risk, course, and treatment response in substance use disorders (SUDs). Traditional analytic methods often struggle with the high dimensionality, extreme polygenicity, and nonlinear interactions that characterize genomic and epigenomic data. Artificial Intelligence (AI) offers flexible, data-driven tools to detect complex patterns, integrate multi-omics datasets, and accelerate translational discovery. We reviewed studies published through 2026 that [...] methylation and chromatin signatures and revealed shared regulatory pathways across alcohol, opioid, cocaine, and cannabis disorders. Integrative multi-omics and network-based AI frameworks have further nominated risk factors and putative therapeutic targets. Nevertheless, technical constraints (e.g., data heterogeneity, limited sample size) and ethical concerns (e.g., bias, privacy, and clinical interpretability) impede clinical translation. AI holds substantial promise for elucidating genetic [...] elucidating genetic and epigenetic mechanisms underlying SUDs and informing precision prevention and treatment strategies. Responsible, transparent deployment of AI methods, coupled with improved data standards and robust validation, can accelerate therapeutic discovery and improve outcomes for individuals with SUDs.",
+      "title": "路透：AI数据初创公司Datology融资1亿美元，估值达10亿美元",
+      "link": "https://x.com/Reuters/status/2129966721331052838",
+      "snippet": "Datology以10亿美元估值完成1亿美元融资，用于AI数据基础设施建设与扩张。",
+      "raw_snippet": "# Reuters on X: \"AI data startup Datology raises $100 million at $1 billion valuation \n\nAI data startup Datology raises $100 million at $1 billion valuation [...] - Author: @Reuters (Reuters)\n- Posted: 2026-12-07T15:50:13+00:00\n- Views: 32242\n- Likes: 20\n- Reposts: 7\n- Replies: 13\n- Quotes: 1\n- Bookmarks: 5\n- Links: \n- Card: AI data startup Datology raises $100 million at $1 billion valuation — www.reuters.com — DatologyAI, a startup that curates data for ‌training AI models, has raised $100 million at a $1 billion valuation, as enterprise demand to build proprietary models surges, the company said on Monday.\n\n## People [...] ## People\n\n- @Reuters (Reuters) — Top and breaking news, pictures and videos from Reuters. For breaking business news, follow @ReutersBiz. Our daily podcast is here:",
       "is_chinese": false,
       "source_type": "funding",
       "index": 5
     },
     {
-      "title": "Access Denied",
-      "link": "https://www.nasdaq.com/articles/got-10000-2-unstoppable-growth-stocks-building-artificial-intelligence-ai-memory",
-      "snippet": "# Access Denied\n\n# Access Denied\n\n You don't have permission to access \" on this server.\nReference #18.6f0f3417.1796476576.2cc583b2",
-      "raw_snippet": "# Access Denied\n\n# Access Denied\n\n You don't have permission to access \" on this server.\nReference #18.6f0f3417.1796476576.2cc583b2",
+      "title": "IN BRIEF: Fletcher King to become Arrowsmith in merger with AI firm",
+      "link": "https://global.morningstar.com/en-gb/news/alliance-news/1796655562089848700/in-brief-fletcher-king-to-become-arrowsmith-in-merger-with-ai-firm",
+      "snippet": "# IN BRIEF: Fletcher King to become Arrowsmith in merger with AI firm\n\nADVERTISEMENT\n\nImage 1: Morningstar\n\n   Markets\n   Stocks\n   Funds\n   Investment Trusts\n   ETFs\n   Bonds\n   Economy\n   Topics  \n   Tools  \n\nUnited Kingdom\n\n\n\nFeedback",
+      "raw_snippet": "# IN BRIEF: Fletcher King to become Arrowsmith in merger with AI firm\n\nADVERTISEMENT\n\nImage 1: Morningstar\n\n   Markets\n   Stocks\n   Funds\n   Investment Trusts\n   ETFs\n   Bonds\n   Economy\n   Topics  \n   Tools  \n\nUnited Kingdom\n\n\n\nFeedback",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Sr. Director, Global Talent Acquisition - Broomfield, CO, US, 80021 | Crocs Careers",
-      "link": "https://careers.crocs.com/jobs/sr-director-global-talent-acquisition-broomfield-co-us-80021-19105-jobs--broomfield--",
-      "snippet": "the employer brand, and deliver an inclusive candidate experience through the ri...",
-      "raw_snippet": "the employer brand, and deliver an inclusive candidate experience through the right mix of in-house recruiting, outsourcing, and responsible AI. [...] - Track record of building and scaling talent acquisition strategies in a complex global organization, with measurable improvements to recruiting workflows and hiring outcomes across both high-volume and specialist hiring.\n- Hands-on experience implementing and evaluating AI-enabled recruiting tools with responsible-use and data privacy safeguards, along with applicant tracking systems, candidate relationship management platforms, and recruiting analytics. [...] - Lead the roadmap for recruiting technology, automation, and AI across sourcing, screening, scheduling, and analytics. Pilot and measure tools before scaling them, with human oversight, bias monitoring, candidate data safeguards, and compliance checks.\n- Set global standards for accessible hiring, structured interviews, and consistent assessment. Work with regional HR and Legal to adapt practices to local requirements and reduce bias.",
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms | PBS News",
+      "link": "https://www.pbs.org/newshour/amp/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms",
+      "snippet": "Musk had said a deal made sense given the future of both companies relies heavil...",
+      "raw_snippet": "Musk had said a deal made sense given the future of both companies relies heavily on artificial intelligence. SpaceX and Tesla have already joined forces in AI chip production and a possible — perhaps impossible — project to make flying cars.\n\nIf the deal had gone through, it would almost certainly have surpassed the current record holder, Vodafone AirTouch's deal for Germany's Mannesmann to create a mobile giant back more than a quarter of a century ago. [...] But special committees that Tesla and SpaceX set up to hash out the merger \"have been unable to reach agreement on the terms, including, among other things, with respect to valuation,\" Tesla said Monday in a filing with the U.S. Securities and Exchange Commission. [...] Tesla is abandoning plans for a merger with SpaceX because the two companies could not agree on the deal terms, including a valuation, according to a securities filing Monday.\n\nThe two companies led by Elon Musk had been working on a plan for what would have been the biggest corporate tie-up of all time.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud | Akamai Technologies Inc.",
+      "link": "https://www.ir.akamai.com/news-releases/news-release-details/production-ai-scaling-real-time-edge-analytics-and-cloud",
+      "snippet": "- AI-native start-up acquisition and multiphase scaling: Emerging AI software in...",
+      "raw_snippet": "- AI-native start-up acquisition and multiphase scaling: Emerging AI software innovators across North America, APAC, and LATAM chose Akamai’s NVIDIA GPU instances to run specialized inference, 3D rendering, automated supply chain workflows, and scientific research, while an existing North American AI pioneer moved into Phase 2 of its RTX PRO 6000 deployment. [...] CAMBRIDGE, Mass., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Akamai (Nasdaq: AKAM) today announced a new wave of enterprise customer deployments and multiphase capacity expansions across its cloud computing platform. As organizations move artificial intelligence applications from pilot testing into full-scale production, companies are expanding their reliance on Akamai Cloud to unify high-performance compute, specialized GPU capacity, and real-time edge telemetry. [...] - Strong land-and-expand velocity: Adoption was driven by a balanced mix of net-new customer acquisitions, including AI-native software start-ups, and multiphase capacity expansions from existing enterprise accounts scaling initial deployments into production.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "SpaceX, Tesla Stop Merger Talks - WSJ",
+      "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995",
+      "snippet": "Tesla and SpaceX SPCX -4.85%decrease; down pointing triangle have called off the...",
+      "raw_snippet": "Tesla and SpaceX SPCX -4.85%decrease; down pointing triangle have called off their attempted merger after the two sides were unable to reach agreement on the terms including valuation, according to a securities filing from Tesla.\n\nTesla said its special committee evaluating the merger has been dissolved and the “engagements of advisors to the Tesla Special Committee have been terminated.”\n\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8",
       "is_chinese": false,
       "source_type": "funding"
     },
@@ -128,145 +128,129 @@
       "source_type": "funding"
     },
     {
-      "title": "Applied Artificial Intelligence Manager at ClimateWorks Foundation - The Impact Job",
-      "link": "https://www.theimpactjob.com/jobs/852089051-applied-artificial-intelligence-manager",
-      "snippet": "Free Weekly Newsletter\n\nJoin 40,000+ top minds in social impact who subscribe for job picks, news, career resources, and a healthy side of memes.\n\n40,000+ subscribers & growing\n\nNo spam, ever. Unsubscribe anytime.",
-      "raw_snippet": "Free Weekly Newsletter\n\nJoin 40,000+ top minds in social impact who subscribe for job picks, news, career resources, and a healthy side of memes.\n\n40,000+ subscribers & growing\n\nNo spam, ever. Unsubscribe anytime.",
+      "title": "https://sync.ingage.tech/",
+      "link": "https://lancasteronline.com/business/stock_market/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/article_5e9a8076-a3a2-56d6-8fb2-e25b847c0492.html",
+      "snippet": "# \n\nA 1x1 image, likely be a tacker probe",
+      "raw_snippet": "# \n\nA 1x1 image, likely be a tacker probe",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Thira Partners为初创与科技公司开展AI高管猎聘",
-      "link": "https://thirapartners.com/ai-executive-search",
-      "snippet": "[Lindy委托Thira招聘Head of AI，以支撑公司AI战略人才需求。]",
-      "raw_snippet": "Lindy engaged Thira for a Head of AI search. As the company worked through what it needed, the role evolved into Head of Engineering. Luiz Scheidegger joined in January 2024. For a founder making a similar hire, the distinction matters. Who will own model quality? Who will own the reliability of the product customers use every day?\n\nThira’s account of the Lindy search · Scheidegger on building AI workflows at Lindy\n\n## A founding CEO for industrial AI software [...] # AI executive search\n\nThira Partners is a boutique executive search firm based in Austin. We work with founders and boards across the United States to recruit leaders for AI startups and enterprise software companies. The searches range from a founding CEO with experience in the customer’s industry to a Head of Engineering who can take an AI product into production.\n\n## From Head of AI to Head of Engineering at Lindy [...] Ferra builds estimating software for structural steel fabricators. Together with 25Madison, Thira helped incubate the company and recruited Michael Carey from BuildOps as co-founder and CEO. His experience with construction software was directly relevant to the people Ferra needed to reach. A search confined to executives with “AI” in their title could easily miss that background.\n\nThira’s work with Ferra · Ferra’s product for steel estimators\n\n## CTO and applied AI leadership at SymphonyAI",
+      "title": "面向注册会计师的Agentic AI：智能自动化工作流",
+      "link": "https://macpa.org/catalog/events/21490858-agentic-ai-for-cpas-automate-workflows-with-intelligence-2026-12-06",
+      "snippet": "课程由John Higgins主讲，介绍如何利用Agentic AI为注册会计师实现工作流智能化。",
+      "raw_snippet": "Instructor\n\nJohn Higgins\n\nJohn is the founder and CEO of Higgins Advisory, LLC, established with the mission of helping CPAs, CFOs and other financial professionals to successfully guide their firms and business organizations through a successful digital transformation that leverages the power of emerging technologies such as artificial intelligence, blockchain technology, data analytics, workflow automation and more. [...] Some of John's notable accomplishments include:  Co-founder of CPA Crossings, LLC, a national provider of CPA technology advisory and educational services  Founder of Computools, Inc. a provider of financial and ERP solutions for small and mid-size businesses  Strategic technology advisor to CPA firms  AICPA Business & Industry CPA Hall of Fame inductee  Top 25 Thought Leader recognition by the \\_CPA Practice Advisor magazine_ (2011 - 2023)  Nationally recognized speaker on accounting [...] John is a seasoned entrepreneur with experience as the founder of two separate accounting technology advisory firms that were acquired by larger organizations. In addition, he has experience with a local CPA firm and as a technology advisory practice leader partner in a national CPA firm. John shares his expertise as a nationally recognized thought leader, strategic advisor, and speaker on accounting technology through coaching and speaking engagements. His primary contribution is his passion",
       "is_chinese": false,
       "source_type": "people",
       "index": 6
     },
     {
-      "title": "AI联合创始人/CPO（100%远程）招聘｜Lever",
-      "link": "https://jobs.lever.co/ewor/c5247500-a112-4378-8196-e52ab4d9c035?lever-source%5B%5D=Greenline",
-      "snippet": "[Lever招募有抱负的创业者担任AI联合创始人兼CPO，孵化新项目。]",
-      "raw_snippet": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. A salary while you build your startup as you will directly be employed by",
+      "title": "December 7-11, 2026: Computer Science Education Week",
+      "link": "https://www.michigan.gov/whitmer/news/proclamations/2026/12/07/december-7-11-2026-computer-science-education-week",
+      "snippet": "WHEREAS, artificial intelligence (AI) literacy refers to the knowledge, skills, ...",
+      "raw_snippet": "WHEREAS, artificial intelligence (AI) literacy refers to the knowledge, skills, and attitudes associated with how artificial intelligence works, including fundamental concepts in computer science, how to use artificial intelligence safely, responsibly, and ethically; and, [...] WHEREAS, the Hour of AI is launched globally and year-round to advance foundational AI literacy alongside computer science for learners of all ages, accessible to students and educators anywhere; and,\n\nNOW, THEREFORE, I, Gretchen Whitmer, governor of Michigan, and Garlin Gilchrist II, lieutenant governor of Michigan, do hereby proclaim December 7-11, 2026, as Computer Science Education Week in Michigan. [...] WHEREAS, the field of computer science, including AI and cybersecurity, showcases the need to inspire, engage, and inform the public about the demand, opportunities, and career options available for supporting and protecting critical IT infrastructure that enhances the nation’s security and promotes economic prosperity; and,\n\nWHEREAS, annually Michigan is projected to have nearly 9,000 annual openings in computer and mathematical-related occupations; and,",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Streamlining Success A Step-by-Step Guide to Prioritizing AI Features in SaaS Products",
+      "link": "https://product-learnings.com/posts/streamlining-success-a-step-by-step-guide-to-prioritizing-ai",
+      "snippet": "The rapid growth of Artificial Intelligence (AI) has revolutionized the Software...",
+      "raw_snippet": "The rapid growth of Artificial Intelligence (AI) has revolutionized the Software as a Service (SaaS) industry, enabling businesses to create more intelligent, personalized, and efficient solutions for their customers. As AI becomes increasingly integral to SaaS products, product managers face a daunting task: deciding which AI features to prioritize, develop, and deploy. With the vast array of possibilities, it's easy to get lost in the sea of potential innovations. However, by streamlining the [...] The benefits of AI in decision making are numerous, and real-world examples demonstrate its impact on business outcomes. By leveraging AI to analyze data, predict outcomes, personalize experiences, manage risks, and optimize processes, product managers can make more informed, data-driven choices that drive business growth and customer satisfaction. [...] As the SaaS industry continues to mature, the role of AI product management will become increasingly crucial. Product managers who can harness the power of AI will be able to create innovative, data-driven solutions that meet customer needs and drive business growth.\n\nAs we look to the future, it's clear that AI will continue to play a pivotal role in shaping the SaaS\\n\\nTo illustrate the impact of AI on decision making in SaaS product management, let's examine a few real-world examples:",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Taste Radio Studio - Day 1 Interviews | Brewbound.com",
+      "link": "https://www.brewbound.com/videos/taste-radio-studio-day-1-interviews",
+      "snippet": "Title: Taste Radio Studio - Day 1 Interviews | Brewbound.com\n### Features. ### R...",
+      "raw_snippet": "Title: Taste Radio Studio - Day 1 Interviews | Brewbound.com\n### Features. ### Resources. ### Account. # Taste Radio Studio - Day 1 Interviews. Jun. 10, 2026 at 1:34 PM. Recorded live at BevNET Live NYC 2026, the Taste Radio Studio features conversations with founders, marketers, expert consultants, and ingredient innovators discussing emerging trends, brand building, product development, and the future of consumer packaged goods. Watch as these industry experts share insights on innovation, consumer engagement, functional ingredients, entrepreneurship, and growth strategies shaping the next generation of beverage brands. Bianca Jeanty, Client Partner - Strategic Brand Partnerships, Snap Inc. Lara Niemann, Global Marketing, Category Management - Beauty, Gelita. Andrea Wightwick, Founder & CEO, Hapsy. Dan Baum & Dan White, Co-Founder & CEO/Fmr. Chief of New Revenue Streams CCNA, Multiply. Marie-Sophie Desormeau, Founder & CEO, Myce. Dan Machtemes, Vice President of Research & Development, Allen Flavors. Nicole Bentler, Co-Founder, Pocono Maple Water. ### Related Videos. ### Playlist: BevNET Live NYC 2026. The State of Cannabevs: Strategy on Deadline. AI and Online Retail: Brand Building Meets Agentic Commerce. Retailer Profile: Launching and Maturing with Whole Foods. Exit Interview: How Dirty Shirley Cleaned Up. ### Exit Interview: How Dirty Shirley Cleaned Up. Retailer Profile: Walmart and the Next Generation. ### Retailer Profile: Walmart and the Next Generation. ### Jobs in the Beer Industry. ### Upcoming Events. BevNET Live L.A. 2026. ## Brewbound Live 2026. ### Promoted PR Posts. Founders of Keg Credit Announce Formation of Keg Capital. GOOD LIAR Non-Alcoholic Beer Continues Expansion to Whole Foods & Giant Eagle Market District. Two Michigan Craft Beer Leaders Unite in Innovative Brewing Partnership. Canovation and CANPACK Formalize Collaboration to Accelerate CanReseal Toward Commercial Launch. Keg Logistics Joins International Keg Pooling Group. Easy Does It Introduces Original Gold, a Mexican-Style Non-Alcoholic Lager. ### Recent Articles. ## Brewbound. ### Contact. ### Follow. ### Navigate. Brewbound is a part of BevNET CPG Media.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "404 - Page Not Found | MBA",
+      "link": "https://www.mba.org/conferences-and-education/event/2026/12/07/default-calendar/ai-in-residential-lending-automated-underwriting-2-0-income-analysis-82682",
+      "snippet": "Technology Education\n               Management and Leadership Education\n        ...",
+      "raw_snippet": "Technology Education\n               Management and Leadership Education\n               Artificial Intelligence Education [...] Commercial/Multifamily Education\n               Commercial/Multifamily Cross-Functional Education\n               Origination, Underwriting, Valuation and Appraisal Education\n               Closing and Loan Documentation Education\n               Servicing Education\n               Capital Markets Education\n               Environment and Property Condition\n               Artificial Intelligence Education [...] Artificial Intelligence Education\n           Core Courses\n               Commercial/Multifamily Real Estate Finance Academy\n               FHA Multifamily Training\n                   FHA Multifamily Underwriter Training Program\n                   FHA Affordable/221(d)(4) Training Program",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "AI, Faith, and You: Artificial Intelligence | The Episcopal Church of St. Mary the Virgin",
+      "link": "https://www.smvsf.org/events/ai-faith-and-you-artificial-intelligence/2026-12-06",
+      "snippet": "with AI is necessary. Come curious and bring your questions! [...] Artificial in...",
+      "raw_snippet": "with AI is necessary. Come curious and bring your questions! [...] Artificial intelligence is becoming an increasingly visible part of our everyday lives, shaping how we work, communicate, learn, and relate to one another. But what exactly is AI, and what questions should people of faith be asking about it? [...] Join Rev'd Kira in the Great Hall at 10:10 a.m. on Sunday, December 6th for an introductory conversation about artificial intelligence and its implications for our lives and our faith. We'll explore tools like ChatGPT, consider ethical questions surrounding AI—including environmental impact, human labor, privacy, and relationships—and reflect on what Christian theology has to offer as we navigate this rapidly changing landscape. No technical knowledge or previous experience with AI is",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "State of the Market: Emerging Brands at Mid-Year | Brewbound.com",
+      "link": "https://brewbound.com/videos/state-of-the-market-emerging-brands-at-mid-year",
+      "snippet": "Title: State of the Market: Emerging Brands at Mid-Year | Brewbound.com\n### Feat...",
+      "raw_snippet": "Title: State of the Market: Emerging Brands at Mid-Year | Brewbound.com\n### Features. ### Resources. ### Account. # State of the Market: Emerging Brands at Mid-Year. Jun. 10, 2026 at 5:44 PM. Examining the beverage marketplace for trends in consumer, retail, investment and brand performance issues from experts who are in the mix on a daily basis. Trent Moffat, Founder, Gotham DSD. Jennifer Ross, Co-Founder/Co-CEO, Swoon. Daniel Grubbs, Managing Director, William Hood & Company. John Lawson, Senior Local Forager, Whole Foods Market. ### Related Videos. ### Playlist: BevNET Live NYC 2026. The State of Cannabevs: Strategy on Deadline. AI and Online Retail: Brand Building Meets Agentic Commerce. Retailer Profile: Launching and Maturing with Whole Foods. Exit Interview: How Dirty Shirley Cleaned Up. ### Exit Interview: How Dirty Shirley Cleaned Up. Retailer Profile: Walmart and the Next Generation. ### Retailer Profile: Walmart and the Next Generation. ### Jobs in the Beer Industry. ### Upcoming Events. BevNET Live L.A. 2026. ## Brewbound Live 2026. ### Promoted PR Posts. Canovation and CANPACK Formalize Collaboration to Accelerate CanReseal Toward Commercial Launch. Easy Does It Introduces Original Gold, a Mexican-Style Non-Alcoholic Lager. Merican Light Beer Expands into the Southeast with North Carolina and Tennessee Rollouts. Pete Grego Beverage Business Consulting, LLC. GOOD LIAR Non-Alcoholic Beer Continues Expansion to Whole Foods & Giant Eagle Market District. Lost Forty Brewing Takes WBC Silver with a Beer That Could Only Be Made in Arkansas. ### Recent Articles. ## Brewbound. ### Contact. ### Follow. ### Navigate. Brewbound is a part of BevNET CPG Media.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Product Hunt精选：2026年12月6日",
+      "link": "https://www.producthunt.com/leaderboard/daily/2026/12/6",
+      "snippet": "涵盖投资类AI Agent、AI语音Agent及最新产品发布与Launch Archive动态。",
+      "raw_snippet": "Investing AI Agents AI Voice Agents Launches Launch archive Most-loved launches by the community Launch Guide Checklists and pro tips for launching Community Discuss Forums Ask questions, find support, and connect Events Meet others online and in-person Kitty Points Leaderboard The highest scoring community members Streaks The most active community members Read Newsletter The best of Product Hunt, every day Stories Tech news, interviews, and tips from makers Changelog New Product Hunt features [...] Editors LLMs AI Chatbots AI Infrastructure Tools Prompt Engineering Tools Productivity AI notetakers Note and writing apps Team collaboration software Search AI Workflow Automation Marketing & Sales Lead generation software Marketing automation platforms Design & Creative Video editing Design resources Graphic design tools AI Generative Media Social & Community Social Networking Professional networking platforms Community management Finance Accounting software Fundraising resources Investing AI [...] Best Products Orbit Awards Awards powered by what reviewers actually say AI Workflow Automation → AI Dictation Apps → Trending Categories Engineering & Development LLMs Productivity Marketing & Sales Design & Creative Social & Community Finance AI Agents Other Categories Trending Categories Vibe Coding Tools AI Dictation Apps AI notetakers Code Review Tools No-code Platforms Figma Plugins Static site generators Engineering & Development Vibe Coding Tools AI Coding Agents AI Code Editors LLMs AI",
       "is_chinese": false,
       "source_type": "people",
       "index": 7
     },
     {
-      "title": "FutureSight招聘AI零售规划Autopilot联合创始人兼CEO",
-      "link": "https://www.oneroadmap.io/jobs/6b13b2f41deb07e5e99619e0",
-      "snippet": "[FutureSight招募CEO领导Maestro，构建AI驱动的零售规划自动化产品。]",
-      "raw_snippet": "FutureSight is seeking a Co-Founder & CEO to lead Maestro, an AI-native inventory-planning intelligence venture. This is a co-founder partnership with",
+      "title": "Videos | Brewbound.com",
+      "link": "http://www.brewbound.com/videos/state-of-the-market-emerging-brands-at-mid-year",
+      "snippet": "Image 8: The 5th Ingredient Launches Beer30 Insights, the First AI-Powered Intel...",
+      "raw_snippet": "Image 8: The 5th Ingredient Launches Beer30 Insights, the First AI-Powered Intelligence Tool for Craft Breweries\n\n## The 5th Ingredient Launches Beer30 Insights, the First AI-Powered Intelligence Tool for Craft Breweries\n\nImage 9: Easy Does It Expands Into San Diego and Oregon With Two New Distribution Partnerships\n\n## Easy Does It Expands Into San Diego and Oregon With Two New Distribution Partnerships\n\nImage 10: 15 BBL Brewery Auction, Closes November 12 [...] 1.   Insider’s Week in Beer: 🤷‍♂️ Sorry, Not Sorry, Champagne\n2.   Heineken USA & Lagunitas to Combine Teams: Maggie Timoney to Exit, Bernardo Spielmann Appointed CEO\n3.   Press Clips: RationAle’s New Financing, Marcus Baskerville’s Next Venture & BrewDog’s Big Scotland Score\n4.   The Innovation Pipeline Has Cooled, Even If It Doesn’t Feel Like It\n5.   Gallery: Hemp Brands Pivot With THC-Free Drinks [...] Skip to main content\n\nOur Brands\n   BevNET\n   Nosh\n   Taste Radio\n   Nombase\n   CPG Jobs\n   Ask AI\n   Newsletter\n   Join Slack\n   Podcasts\n\nImage 1: BevNET CPG Media Logo\n\n\n\n### Features\n\n   Brewbound Live: Dec. 9+10\n   Award Nominations\n   Jobs\n   Beyond Beer\n   Big Beer\n   Craft\n   Distribution\n   Data\n   M&A\n   New Products\n   People Moves\n   Podcast\n   Voices\n   PR\n\nback \n\n       Beer Companies\n       Supplier & Service Provider\n\n   Supplier News\n\n### Resources\n\n   Videos\n\nback",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Journal of Artificial Intelligence and Data Science - Ascendium Global",
+      "link": "https://journals.ascendiumglobal.org/ajaids",
+      "snippet": "Journal of Artificial Intelligence and Data Science (JAIDS) is a reputable inter...",
+      "raw_snippet": "Journal of Artificial Intelligence and Data Science (JAIDS) is a reputable international academic journal dedicated to cutting-edge advancements in the fields of Artificial Intelligence (AI) and Data Science. Published periodically by Ascendium Academic Publishing, the journal provides a scholarly platform for researchers, academics, engineers, and industry practitioners to publish original findings, empirical studies, systematic reviews, and methodological innovations that significantly [...] doi DOI: [...] that significantly contribute to the development of theories, algorithms, applications, and ethical implications within the AI and Data Science ecosystem.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Will AI Advance Us or Destroy Us? — Holy Trinity Lutheran Church",
+      "link": "https://www.htchicago.org/news/2026/12/6/will-ai-advance-us-or-destroy-us",
+      "snippet": "Previous\n\nPrevious\n\nNovember 30\n\n## Compline for Advent\n\nNext\n\nNext\n\nDecember 9 ...",
+      "raw_snippet": "Previous\n\nPrevious\n\nNovember 30\n\n## Compline for Advent\n\nNext\n\nNext\n\nDecember 9 [...] Back to All Events\n\nThe media are full of stories about possible very positive and very negative futures with Artificial Intelligence. On Sunday, Dec 6. Ryan Lahurd will lead a discussion of Robert Wright’s recent book, The God Test: Artificial Intelligence and Our Coming Cosmic Reckoning, which explores these futures, considers AI’s inevitable development as part of evolution, and offers ideas about how to help ensure a positive outcome. Following the liturgy in the gathering space, or on Zoom.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "商业抵押贷款金融中的AI：超越OCR的智能文档处理",
+      "link": "https://www.mba.org/conferences-and-education/event/2026/12/07/default-calendar/ai-in-commercial-mortgage-finance-intelligent-document-processing-beyond-ocr-82789",
+      "snippet": "每场会议邀请行业专家与创新者，探讨AI在抵押贷款文档处理中的深度应用。",
+      "raw_snippet": "Each session will feature industry experts and innovators discussing how organizations can responsibly adopt AI to improve efficiency, enhance borrower and client experience, reduce risk, strengthen compliance, and create competitive advantage. Select sessions may also include live product demonstrations and technology showcases that highlight practical applications and emerging solutions currently being deployed across the industry.\n\nObjectives: [...] Presented by: [...] MBA Education is pleased to present an 8-part webinar series that explores and explains how artificial intelligence is reshaping every stage of the commercial/multifamily mortgage lifecycle. Each session will provide practical insights into emerging AI capabilities, implementation strategies, operational considerations, and real-world use cases impacting the industry now.",
       "is_chinese": false,
       "source_type": "people",
       "index": 8
     },
     {
-      "title": "Richard Socher任Recursive联合创始人兼CEO；Naveen Rao领跑AI创业前沿",
-      "link": "https://www.tiktok.com/@20vc_tok/video/7715850040211770644",
-      "snippet": "[两位AI创业者Richard Socher与Naveen Rao分别在新公司与前沿领域发力。]",
-      "raw_snippet": "Naveen Rao, a serial entrepreneur, is at the forefront of a new wave in artificial intelligence with his latest venture, Unconventional AI. As",
+      "title": "ICAIML 2026玛琅——人工智能会议",
+      "link": "https://www.conferencealert.com/eventdetail/2382134",
+      "snippet": "会议于12月6日举行，聚焦机器学习等前沿科学领域的最新研究与发展趋势。",
+      "raw_snippet": "in these up-to-date scientific fields in scope. [...] - Artificial neural networks\n- Association rule learning\n- Automata, logic and games\n- Bayesian networks\n- Clustering\n- Commercial software\n- Commercial software with open-source editions\n- Complex systems\n- Computational complexity\n- Computational learning theory\n- Computational linguistics\n- Computer animation\n- Computer science\n- Computer system\n- Concurrent algorithms and data structures\n- Data mining\n- Decision tree learning\n- Deep Learning\n- Design and analysis of algorithms [...] - Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambda calculus and types\n- Logic and proof\n- Machine learning\n- Models of computation\n- Object-oriented programming\n- Open-source software\n- Pattern recognition\n- Reinforcement learning\n- Representation learning\n- Similarity and metric learning\n- Sparse dictionary learning\n- Supervised learning\n- Support vector machines\n- Unsupervised learning",
       "is_chinese": false,
       "source_type": "people",
       "index": 9
     },
     {
-      "title": "Eve招聘产品财务与Deal Desk负责人｜Menlo Ventures招聘板",
-      "link": "https://jobs.menlovc.com/companies/eve-2/jobs/102057217-head-of-product-finance-and-deal-desk",
-      "snippet": "[Eve招募产品财务及交易台负责人，招聘流程或采用AI工具辅助。]",
-      "raw_snippet": "We may use artificial intelligence (AI) tools to support parts of the hiring process. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us. [...] Built by a world-class team: Engineers, designers, and operators from places like Scale, Meta, Airbnb, Cruise, Square, Rubrik, and Lyft are building Eve from the ground up.\n\nAI-Native from day one: We’re on the bleeding edge of AI, collaborating directly with teams at OpenAI and Anthropic to build best-in-class AI workflows tailored for legal work.\n\nExplosive growth: We are rowing 4X year over year. [...] Our vision: enable every plaintiff firm to operate at its highest potential, powered by AI purpose-built for the way they work.\n\nWhy Join Eve:\n\nProduct-market fit: Eve is used by over 1800+ law firms, and we’re growing fast.\n\nBacked by top investors: We’ve raised over $160M from world-class partners including Spark Capital, Andreessen Horowitz(A16z), Menlo Ventures, and Lightspeed.",
+      "title": "2026年AI网络威胁情报研讨会（ARTMAN/WAITI），美国洛杉矶",
+      "link": "https://infosec-conferences.com/event/20261207-workshop-on-ai-for-cyber-threat-intelligence-artman",
+      "snippet": "该研讨会聚焦AI在Cyber Threat Intelligence中的应用，汇聚安全研究者交流最新成果。",
+      "raw_snippet": "The Workshop on AI for Cyber Threat Intelligence (WAITI) 2026 brings together researchers, security practitioners, and AI specialists to examine how artificial intelligence—particularly Large Language Models and natural language processing—can reshape the way organisations collect, analyse, and act upon threat intelligence. As adversarial tactics grow more sophisticated and the volume of security telemetry continues to outpace human analysis capacity, the cybersecurity community faces mounting [...] AI and machine learning engineers building security applications benefit from exposure to domain-specific challenges that distinguish threat detection from other classification problems. Network security engineers, security architects, and technical leaders responsible for defensive infrastructure gain insight into emerging capabilities that may influence future tooling decisions. Policy makers and legal experts examining the regulatory landscape for AI in cybersecurity will find relevant [...] The programme also explores IoT security and network intrusion detection, areas where the proliferation of connected devices has dramatically expanded attack surfaces. Emerging topics include AI applications in 6G network environments, federated learning approaches that enable collaborative threat detection without centralising sensitive data, and agentic AI systems capable of autonomous security operations.\n\n### Responsible AI in Security Operations",
       "is_chinese": false,
       "source_type": "people",
       "index": 10
-    },
-    {
-      "title": "Agentic AI for CPAs: Automate Workflows with Intelligence | MACPA",
-      "link": "https://macpa.org/catalog/events/21490858-agentic-ai-for-cpas-automate-workflows-with-intelligence-2026-12-06",
-      "snippet": "Instructor\n\nJohn Higgins\n\nJohn is the founder and CEO of Higgins Advisory, LLC, ...",
-      "raw_snippet": "Instructor\n\nJohn Higgins\n\nJohn is the founder and CEO of Higgins Advisory, LLC, established with the mission of helping CPAs, CFOs and other financial professionals to successfully guide their firms and business organizations through a successful digital transformation that leverages the power of emerging technologies such as artificial intelligence, blockchain technology, data analytics, workflow automation and more. [...] Some of John's notable accomplishments include:  Co-founder of CPA Crossings, LLC, a national provider of CPA technology advisory and educational services  Founder of Computools, Inc. a provider of financial and ERP solutions for small and mid-size businesses  Strategic technology advisor to CPA firms  AICPA Business & Industry CPA Hall of Fame inductee  Top 25 Thought Leader recognition by the \\_CPA Practice Advisor magazine_ (2011 - 2023)  Nationally recognized speaker on accounting [...] John is a seasoned entrepreneur with experience as the founder of two separate accounting technology advisory firms that were acquired by larger organizations. In addition, he has experience with a local CPA firm and as a technology advisory practice leader partner in a national CPA firm. John shares his expertise as a nationally recognized thought leader, strategic advisor, and speaker on accounting technology through coaching and speaking engagements. His primary contribution is his passion",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Category CEO, Home & Travel - Gem",
-      "link": "https://jobs.gem.com/aoniclife/am9icG9zdDo6gDkudmjF7onTEPEcK1p3",
-      "snippet": "Aonic is deploying artificial intelligence (AI) to drastically reduce the cost o...",
-      "raw_snippet": "Aonic is deploying artificial intelligence (AI) to drastically reduce the cost of living. We are building Aonic Club: the club contract Costco proved over",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Product Manager/Director (AI Inference Accelerators) - Axelera AI - Permanent - Fully-remote",
-      "link": "https://www.welcometothejungle.com/en/companies/axelera-ai/jobs/product-manager-director-ai-inference-accelerators_gb_73lqx2oc",
-      "snippet": "- You will decide what the family becomes next, which markets it wins, and how e...",
-      "raw_snippet": "- You will decide what the family becomes next, which markets it wins, and how every function lines up behind that plan\n- You will act as the CEO of the product line, leading through influence built on clarity, data and trust across silicon, hardware, software, operations, sales and marketing\n- Product line strategy\n- Define where Europa plays and how it wins: target segments, use cases, competitive positioning against GPUs and other accelerators, and the value proposition for each [...] - Define launch plans with Product Marketing, and represent Europa externally at customer meetings, analyst briefings and industry events\n- Collaboration\n- Lead cross-functional teams across silicon, hardware, software, operations, sales and marketing without direct authority [...] - Own the lifecycle of every SKU: introduction, samples, qualification, production release, change management and end of life, driving product decisions at each phase gate\n- Keep schedule, cost and quality risks visible, and drive the decisions needed to protect launch and ramp dates\n- Be the single point of truth on what Europa is, what it does and when it ships\n- Customers, partners and go-to-market",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "6 Ai Product Manager jobs, employment in Dublin, County Dublin 6 December 2026 (1 new opening) | Indeed",
-      "link": "https://ie.indeed.com/q-ai-product-manager-l-dublin,-county-dublin-jobs.html",
-      "snippet": "- Have been a founding Product Manager of a successful product or company, bring...",
-      "raw_snippet": "- Have been a founding Product Manager of a successful product or company, bringing a product from ideation to go-to-market.\n  - Part of your day-to-day.\n- Have been a founding [...] - Ship ambitious, high-quality AI product.\n  - You can turn new or ambiguous AI capabilities into clear, valuable product…\n- MarshDublin, County Dublin\n  \n  - Mentor colleagues and help build out the product function.\n  - You will set the product practice for the team, guiding a blended group of colleagues and vendor…\n- Mentor colleagues and help build out the\n- MarshDublin, County Dublin\n  \n  - Mentor colleagues and help build out the product function. [...] - Win the trust of the ecosystem, inside and outside MongoDB. Frameworks is partnership work at its core. Build relationships with framework maintainers and AI platforms that trust MongoDB to ship quality and stay committed after launch. Align with the Partnerships team, product marketing, developer relations, and solutions architects so everyone backing a framework moves together",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "CEO Leadership in the Age of AI in Los Angeles – 1 Day - Humanitix",
-      "link": "https://events.humanitix.com/ceo-leadership-in-the-age-of-ai-in-los-angeles-1-day?hxref=srf%3Agrid%7Cmodel%3Ablend%7Ccat%3Abusiness-professional%7Ccpos%3A14%7Cgeo%3Aus--ca--los-angeles&hxchl=mkt-cat",
-      "snippet": "This programme explores how to embed AI into corporate strategy, unlock new grow...",
-      "raw_snippet": "This programme explores how to embed AI into corporate strategy, unlock new growth opportunities, reshape operating models and make informed investment",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Parallel | Web Search and Research APIs for AI Agents",
-      "link": "https://parallel.ai",
-      "snippet": "The company closed a $40M Series B last week and has been hiring aggressively in...",
-      "raw_snippet": "The company closed a $40M Series B last week and has been hiring aggressively in enterprise sales since, a signal they're moving upmarket. The lead contact joined as VP of Product in January, previously led product at a direct competitor, and published a piece last week flagging retrieval quality as their biggest infrastructure gap.\n\nHigh confidence [...] Example query: Find the latest funding rounds for AI infrastructure startups\n\nAnswer with fresh facts, inside your product\n\nGive your assistant, copilot, or coding agent current, cited answers fast enough for a chat thread: live docs, real-world context, breaking news. Your users get the answer that's relevant today, not at training time.\n\nExample query: What changed in the EU AI Act this month?\n\nAutomate research on any account, market, or thesis at scale [...] Parallel builds web search and research APIs purpose-built for AI agents and agentic workflows. We run our own web-scale index with billions of pages and millions more added and updated daily. Our product suite spans the full range of knowledge work agents are helping automate for businesses: Search and Extract for real-time retrieval, Task and FindAll for deep research and entity discovery, and Monitor for continuous tracking. If your agent needs to read, research, or watch the web, Parallel",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "ReflexAI CEO Sam Dorison on the gap between sales training and ...",
-      "link": "https://castbox.fm/episode/ReflexAI-CEO-Sam-Dorison-on-the-gap-between-sales-training-and-what-happens-in-the-real-world-id7246793-id964883351",
-      "snippet": "We'll explore how AI-powered simulation is moving beyond static role-play to cre...",
-      "raw_snippet": "We'll explore how AI-powered simulation is moving beyond static role-play to create deliberate practice environments where teams can build the",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "TRM Labs | Business Development Executive, NA Private Sector",
-      "link": "https://www.trmlabs.com/careers/5aaf200b-7964-48fe-bc5e-dd359d95215b",
-      "snippet": "- What you hear in the field reaches Product, Marketing, and Policy quickly, bec...",
-      "raw_snippet": "- What you hear in the field reaches Product, Marketing, and Policy quickly, because you summarize market and regulatory signal with AI and share it as short, structured notes. [...] If you send your resume directly to someone at TRM, we can’t guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\n\n## Interviewing with TRM\n\nOur process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM. Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview. [...] TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Medium",
-      "link": "https://medium.com/@alexander-goida/can-we-sell-the-spec-and-let-ai-write-the-code-1843efb388fb",
-      "snippet": "AI can use an existing component or write a missing part, such as an incremental...",
-      "raw_snippet": "AI can use an existing component or write a missing part, such as an incremental table update based on specified keys and rules. In the specification, I describe the requirements and constraints that the implementation must meet. The generated code needs to be checked against these requirements. [...] Suppose a team is developing agentic analytics on top of a lakehouse: an assistant that takes business questions, runs queries, and answers based on the data. This requires prepared data, metric definitions, access to a query engine, and an application that connects these parts.\n\nIf much of the SQL, Python, and integration code can be written by AI, the system becomes easier to build. Tested, working code still has value. The team can spend less time writing it and more checking the result. [...] # Can We Sell the Spec and Let AI Write the Code?\n\n## The commercial value of business rules, models, and tests.\n\nAlexander Goida",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "GTM Technology Product Owner - Quote to Cash - Harvey | Built In",
-      "link": "https://builtin.com/job/gtm-technology-product-owner-quote-cash/12924202",
-      "snippet": "Our AI-powered fit analysis compares your resume with a job listing so you know ...",
-      "raw_snippet": "Our AI-powered fit analysis compares your resume with a job listing so you know if your skills & experience align. Upload Resume.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Staff Technical Program Manager, Agentic Workflows ... - MLQ.ai",
-      "link": "https://mlq.ai/jobs/tenstorrent/staff-technical-program-manager-agentic-workflows-program-intelligence-14917",
-      "snippet": "We are looking for a Technical Program Manager to help build the next generation...",
-      "raw_snippet": "We are looking for a Technical Program Manager to help build the next generation of AI-driven program execution at Tenstorrent. The right",
-      "is_chinese": false,
-      "source_type": "people"
     }
   ]
 }

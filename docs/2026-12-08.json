@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-08",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "特斯拉与SpaceX因估值僵局突然终止巨型合并谈判",
+      "link": "https://virginiabusiness.com/tesla-spacex-end-merger-talks-valuation-disputes",
+      "snippet": "若交易成功，将成为史上最大并购之一，但因估值分歧谈判戛然而止。",
+      "raw_snippet": "A successful deal would have been the largest in history and fulfilled Musk’s long-held ambition to combine Tesla’s energy, robotics and manufacturing operations with SpaceX’s rockets, Starlink satellite network and xAI business.\n\nTalks to combine two of the most valuable companies in Musk’s sprawling business empire gathered pace as artificial intelligence increasingly underpins their businesses. [...] But investor sentiment around AI, a key driver of the deal, has soured sharply in recent weeks as Nvidia, the AI chip giant partnering with SpaceX on future space data centers, reels from leadership turmoil over CEO Jensen Huang’s affairs, including one with a woman suspected of being a Chinese spy. Beijing has denied the allegations and Reuters has been unable to reach her for comment. [...] Dec 7 (Reuters) – Tesla and SpaceX have abruptly called off their months-long merger talks after failing to agree on terms including valuation, dealing a blow to Elon Musk’s plans to unify his business empire and accelerate his AI ambitions.\n\nShares of the electric-vehicle pioneer — valued at $1.62 trillion as of last close — fell 12% after the announcement on Monday, while SpaceX, valued at $1.79 trillion, was flat.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "Pay.com.au搁置IPO后融资1320万美元，估值达13亿美元",
+      "link": "https://dealroom.co/news/179586-pay-com-au-hits-1-3b-valuation-in-13-2m-raise-after-shelving-ipo",
+      "snippet": "该公司专注AI Agent支付基础设施，本轮融资显示市场对智能体支付赛道兴趣升温。",
+      "raw_snippet": "Most startups building payments for AI agents were founded in 2025 or 2026. Dealroom maps 112 startups that let AI agents hold money, spend",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "据彭博社报道，AI视频初创公司Higgsfield B轮延展融资超15亿美元，估值逼近150亿美元",
+      "link": "https://mlq.ai/news/ai-video-startup-higgsfield-nears-15b-valuation-as-series-b-extension-tops-15b-bloomberg-reports",
+      "snippet": "新资金拟用于扩大其4亿美元8月轮融资布局，推动AI视频业务扩张。",
+      "raw_snippet": "The new capital would expand Higgsfield's $400 million August Series B to more than $1.5 billion in total funding [\\[1\\]]( At roughly $15 billion, the San Francisco startup's valuation would nearly triple in just four months from the $5.4 billion mark it reached in August 2026 [\\[1\\]](\n\n## Rapid Valuation Climb Backed by Revenue Surge [...] AI video startup Higgsfield nears $15B valuation as Series B extension tops $1.5B, Bloomberg reports\n\nArtificial intelligence video startup Higgsfield Inc. is nearing an extension to its Series B financing that would value the company at approximately $15 billion, according to Bloomberg [\\[1\\]]( [...] - Higgsfield Inc. is preparing to close an extension to its Series B that lifts total capital raised in the round above $1.5 billion, Bloomberg reported.\n- The financing would value the AI video startup at approximately $15 billion, nearly tripling its $5.4 billion valuation from August 2026.\n- The initial $400 million Series B in August was led by DST Global with participation from Goldman Sachs Alternatives, Accel, Menlo Ventures, and Intel Capital.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "加州参议员提出“里程碑式”AI法案",
+      "link": "https://www.ktvu.com/news/california-senator-introduces-two-landmark-ai-bills",
+      "snippet": "AI研究人员与社区成员在Anthropic总部外抗议，担忧新监管对研究与创新的影响。",
+      "raw_snippet": "AI researchers and community members protested at Anthropic's headquarters in San Francisco on the day of the AI tech-company's IPO. They are sounding the alarm and calling for more government regulation of the company's current practices. They say the company, valued at $1.7T is getting rich while being reckless with something called recursive self improvement, which allows AI to develop without human oversight. [...] # California senator introduces 'landmark' AI bills\n\nProtesters arrested at Anthropic headquarters in SF on day of IPO Protesters arrested at Anthropic headquarters in SF on day of IPO\n\n#### Protesters arrested at Anthropic headquarters in SF on day of IPO [...] The first bill introduced by Sen. Jerry McNerney (D-Pleasanton), who is chair of the Senate Revenue and Taxation Committee, would temporarily stop self-improving AI – also known as recursive self-improvement or RSI. McNerney’s new legislation on self-improving AI would establish a temporary moratorium on RSI until adequate safeguards are in place.\n\nRSI is the creation of powerful artificial intelligence without human intervention or control.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "路透：AI数据初创公司Datology融资1亿美元，估值达10亿美元",
+      "link": "https://x.com/Reuters/status/2129966721331052838",
+      "snippet": "Datology以10亿美元估值完成1亿美元融资，用于AI数据基础设施建设与扩张。",
+      "raw_snippet": "# Reuters on X: \"AI data startup Datology raises $100 million at $1 billion valuation \n\nAI data startup Datology raises $100 million at $1 billion valuation [...] - Author: @Reuters (Reuters)\n- Posted: 2026-12-07T15:50:13+00:00\n- Views: 32242\n- Likes: 20\n- Reposts: 7\n- Replies: 13\n- Quotes: 1\n- Bookmarks: 5\n- Links: \n- Card: AI data startup Datology raises $100 million at $1 billion valuation — www.reuters.com — DatologyAI, a startup that curates data for ‌training AI models, has raised $100 million at a $1 billion valuation, as enterprise demand to build proprietary models surges, the company said on Monday.\n\n## People [...] ## People\n\n- @Reuters (Reuters) — Top and breaking news, pictures and videos from Reuters. For breaking business news, follow @ReutersBiz. Our daily podcast is here:",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "面向注册会计师的Agentic AI：智能自动化工作流",
+      "link": "https://macpa.org/catalog/events/21490858-agentic-ai-for-cpas-automate-workflows-with-intelligence-2026-12-06",
+      "snippet": "课程由John Higgins主讲，介绍如何利用Agentic AI为注册会计师实现工作流智能化。",
+      "raw_snippet": "Instructor\n\nJohn Higgins\n\nJohn is the founder and CEO of Higgins Advisory, LLC, established with the mission of helping CPAs, CFOs and other financial professionals to successfully guide their firms and business organizations through a successful digital transformation that leverages the power of emerging technologies such as artificial intelligence, blockchain technology, data analytics, workflow automation and more. [...] Some of John's notable accomplishments include:  Co-founder of CPA Crossings, LLC, a national provider of CPA technology advisory and educational services  Founder of Computools, Inc. a provider of financial and ERP solutions for small and mid-size businesses  Strategic technology advisor to CPA firms  AICPA Business & Industry CPA Hall of Fame inductee  Top 25 Thought Leader recognition by the \\_CPA Practice Advisor magazine_ (2011 - 2023)  Nationally recognized speaker on accounting [...] John is a seasoned entrepreneur with experience as the founder of two separate accounting technology advisory firms that were acquired by larger organizations. In addition, he has experience with a local CPA firm and as a technology advisory practice leader partner in a national CPA firm. John shares his expertise as a nationally recognized thought leader, strategic advisor, and speaker on accounting technology through coaching and speaking engagements. His primary contribution is his passion",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Product Hunt精选：2026年12月6日",
+      "link": "https://www.producthunt.com/leaderboard/daily/2026/12/6",
+      "snippet": "涵盖投资类AI Agent、AI语音Agent及最新产品发布与Launch Archive动态。",
+      "raw_snippet": "Investing AI Agents AI Voice Agents Launches Launch archive Most-loved launches by the community Launch Guide Checklists and pro tips for launching Community Discuss Forums Ask questions, find support, and connect Events Meet others online and in-person Kitty Points Leaderboard The highest scoring community members Streaks The most active community members Read Newsletter The best of Product Hunt, every day Stories Tech news, interviews, and tips from makers Changelog New Product Hunt features [...] Editors LLMs AI Chatbots AI Infrastructure Tools Prompt Engineering Tools Productivity AI notetakers Note and writing apps Team collaboration software Search AI Workflow Automation Marketing & Sales Lead generation software Marketing automation platforms Design & Creative Video editing Design resources Graphic design tools AI Generative Media Social & Community Social Networking Professional networking platforms Community management Finance Accounting software Fundraising resources Investing AI [...] Best Products Orbit Awards Awards powered by what reviewers actually say AI Workflow Automation → AI Dictation Apps → Trending Categories Engineering & Development LLMs Productivity Marketing & Sales Design & Creative Social & Community Finance AI Agents Other Categories Trending Categories Vibe Coding Tools AI Dictation Apps AI notetakers Code Review Tools No-code Platforms Figma Plugins Static site generators Engineering & Development Vibe Coding Tools AI Coding Agents AI Code Editors LLMs AI",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "商业抵押贷款金融中的AI：超越OCR的智能文档处理",
+      "link": "https://www.mba.org/conferences-and-education/event/2026/12/07/default-calendar/ai-in-commercial-mortgage-finance-intelligent-document-processing-beyond-ocr-82789",
+      "snippet": "每场会议邀请行业专家与创新者，探讨AI在抵押贷款文档处理中的深度应用。",
+      "raw_snippet": "Each session will feature industry experts and innovators discussing how organizations can responsibly adopt AI to improve efficiency, enhance borrower and client experience, reduce risk, strengthen compliance, and create competitive advantage. Select sessions may also include live product demonstrations and technology showcases that highlight practical applications and emerging solutions currently being deployed across the industry.\n\nObjectives: [...] Presented by: [...] MBA Education is pleased to present an 8-part webinar series that explores and explains how artificial intelligence is reshaping every stage of the commercial/multifamily mortgage lifecycle. Each session will provide practical insights into emerging AI capabilities, implementation strategies, operational considerations, and real-world use cases impacting the industry now.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "ICAIML 2026玛琅——人工智能会议",
+      "link": "https://www.conferencealert.com/eventdetail/2382134",
+      "snippet": "会议于12月6日举行，聚焦机器学习等前沿科学领域的最新研究与发展趋势。",
+      "raw_snippet": "in these up-to-date scientific fields in scope. [...] - Artificial neural networks\n- Association rule learning\n- Automata, logic and games\n- Bayesian networks\n- Clustering\n- Commercial software\n- Commercial software with open-source editions\n- Complex systems\n- Computational complexity\n- Computational learning theory\n- Computational linguistics\n- Computer animation\n- Computer science\n- Computer system\n- Concurrent algorithms and data structures\n- Data mining\n- Decision tree learning\n- Deep Learning\n- Design and analysis of algorithms [...] - Genetic algorithms\n- Inductive logic programming\n- Intelligent systems\n- Lambda calculus and types\n- Logic and proof\n- Machine learning\n- Models of computation\n- Object-oriented programming\n- Open-source software\n- Pattern recognition\n- Reinforcement learning\n- Representation learning\n- Similarity and metric learning\n- Sparse dictionary learning\n- Supervised learning\n- Support vector machines\n- Unsupervised learning",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "2026年AI网络威胁情报研讨会（ARTMAN/WAITI），美国洛杉矶",
+      "link": "https://infosec-conferences.com/event/20261207-workshop-on-ai-for-cyber-threat-intelligence-artman",
+      "snippet": "该研讨会聚焦AI在Cyber Threat Intelligence中的应用，汇聚安全研究者交流最新成果。",
+      "raw_snippet": "The Workshop on AI for Cyber Threat Intelligence (WAITI) 2026 brings together researchers, security practitioners, and AI specialists to examine how artificial intelligence—particularly Large Language Models and natural language processing—can reshape the way organisations collect, analyse, and act upon threat intelligence. As adversarial tactics grow more sophisticated and the volume of security telemetry continues to outpace human analysis capacity, the cybersecurity community faces mounting [...] AI and machine learning engineers building security applications benefit from exposure to domain-specific challenges that distinguish threat detection from other classification problems. Network security engineers, security architects, and technical leaders responsible for defensive infrastructure gain insight into emerging capabilities that may influence future tooling decisions. Policy makers and legal experts examining the regulatory landscape for AI in cybersecurity will find relevant [...] The programme also explores IoT security and network intrusion detection, areas where the proliferation of connected devices has dramatically expanded attack surfaces. Emerging topics include AI applications in 6G network environments, federated learning approaches that enable collaborative threat detection without centralising sensitive data, and agentic AI systems capable of autonomous security operations.\n\n### Responsible AI in Security Operations",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-08",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "特斯拉与SpaceX因估值僵局突然终止巨型合并谈判",
+          "link": "https://virginiabusiness.com/tesla-spacex-end-merger-talks-valuation-disputes",
+          "snippet": "若交易成功，将成为史上最大并购之一，但因估值分歧谈判戛然而止。",
+          "index": 1
+        },
+        {
+          "title": "Pay.com.au搁置IPO后融资1320万美元，估值达13亿美元",
+          "link": "https://dealroom.co/news/179586-pay-com-au-hits-1-3b-valuation-in-13-2m-raise-after-shelving-ipo",
+          "snippet": "该公司专注AI Agent支付基础设施，本轮融资显示市场对智能体支付赛道兴趣升温。",
+          "index": 2
+        },
+        {
+          "title": "据彭博社报道，AI视频初创公司Higgsfield B轮延展融资超15亿美元，估值逼近150亿美元",
+          "link": "https://mlq.ai/news/ai-video-startup-higgsfield-nears-15b-valuation-as-series-b-extension-tops-15b-bloomberg-reports",
+          "snippet": "新资金拟用于扩大其4亿美元8月轮融资布局，推动AI视频业务扩张。",
+          "index": 3
+        },
+        {
+          "title": "加州参议员提出“里程碑式”AI法案",
+          "link": "https://www.ktvu.com/news/california-senator-introduces-two-landmark-ai-bills",
+          "snippet": "AI研究人员与社区成员在Anthropic总部外抗议，担忧新监管对研究与创新的影响。",
+          "index": 4
+        },
+        {
+          "title": "路透：AI数据初创公司Datology融资1亿美元，估值达10亿美元",
+          "link": "https://x.com/Reuters/status/2129966721331052838",
+          "snippet": "Datology以10亿美元估值完成1亿美元融资，用于AI数据基础设施建设与扩张。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "面向注册会计师的Agentic AI：智能自动化工作流",
+          "link": "https://macpa.org/catalog/events/21490858-agentic-ai-for-cpas-automate-workflows-with-intelligence-2026-12-06",
+          "snippet": "课程由John Higgins主讲，介绍如何利用Agentic AI为注册会计师实现工作流智能化。",
+          "index": 6
+        },
+        {
+          "title": "Product Hunt精选：2026年12月6日",
+          "link": "https://www.producthunt.com/leaderboard/daily/2026/12/6",
+          "snippet": "涵盖投资类AI Agent、AI语音Agent及最新产品发布与Launch Archive动态。",
+          "index": 7
+        },
+        {
+          "title": "商业抵押贷款金融中的AI：超越OCR的智能文档处理",
+          "link": "https://www.mba.org/conferences-and-education/event/2026/12/07/default-calendar/ai-in-commercial-mortgage-finance-intelligent-document-processing-beyond-ocr-82789",
+          "snippet": "每场会议邀请行业专家与创新者，探讨AI在抵押贷款文档处理中的深度应用。",
+          "index": 8
+        },
+        {
+          "title": "ICAIML 2026玛琅——人工智能会议",
+          "link": "https://www.conferencealert.com/eventdetail/2382134",
+          "snippet": "会议于12月6日举行，聚焦机器学习等前沿科学领域的最新研究与发展趋势。",
+          "index": 9
+        },
+        {
+          "title": "2026年AI网络威胁情报研讨会（ARTMAN/WAITI），美国洛杉矶",
+          "link": "https://infosec-conferences.com/event/20261207-workshop-on-ai-for-cyber-threat-intelligence-artman",
+          "snippet": "该研讨会聚焦AI在Cyber Threat Intelligence中的应用，汇聚安全研究者交流最新成果。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
