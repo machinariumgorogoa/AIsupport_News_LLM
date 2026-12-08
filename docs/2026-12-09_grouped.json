@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-09",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "Expand North Star 2026：日期、议程与演讲嘉宾",
+          "link": "https://aieventsdubai.com/series/expand-north-star",
+          "snippet": "[探讨agentic AI如何重塑VC（风险投资）尽职调查与承保流程，并公布大会日程与主题演讲安排。]",
+          "index": 1
+        },
+        {
+          "title": "2026年8月10日当周SEC基金及Form D备案 | PipelineRoad",
+          "link": "https://pipelineroad.com/news/20260812-cifc-clo-enhanced-income-fund-lp-files-d-a-on-august-12-2026",
+          "snippet": "[汇总该周美国SEC基金注册与Form D私募融资备案数据，提供监管与市场动态参考。]",
+          "index": 2
+        },
+        {
+          "title": "亚马逊Fire Phone内部的大数据 | BigDATAwire",
+          "link": "https://www.hpcwire.com/bigdatawire/this-just-in/platfora-raises-30m-growth-stage-financing",
+          "snippet": "[解析Amazon新款Fire Phone背后的Data Science、AI与Advanced Analytics技术应用。]",
+          "index": 3
+        },
+        {
+          "title": "Velixo未来愿景揭晓",
+          "link": "https://www.velixo.com/whats-new-velixo-acumatica-dec-2026",
+          "snippet": "[介绍Velixo产品路线图与未来功能亮点，涵盖即将发布的核心能力与发展方向。]",
+          "index": 4
+        },
+        {
+          "title": "汤森路透收购Qive，扩展税务合规业务",
+          "link": "https://au.marketscreener.com/news/thomson-reuters-expands-tax-compliance-offering-with-qive-acquisition-ce7851d3da8ff12d",
+          "snippet": "[Thomson Reuters通过收购Qive强化tax compliance解决方案，拓展产品组合与市场覆盖。]",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "AI联合创始人 / CPO职位",
+          "link": "https://www.wearedevelopers.com/jobs/ext/5272541-artificial-intelligence-co-founder-cpo",
+          "snippet": "[某AI团队招聘Co-Founder / CPO，负责产品战略、AI应用落地与团队建设。]",
+          "index": 6
+        },
+        {
+          "title": "Taelor创始人Anya Cheng谈AI时尚智能与男装租赁",
+          "link": "https://pulse2.com/taelor-profile-anya-cheng-interview",
+          "snippet": "[专访Taelor创始人兼CEO Anya Cheng，介绍AI驱动的时尚推荐引擎与menswear rental业务。]",
+          "index": 7
+        },
+        {
+          "title": "AI联合创始人 / CPO岗位",
+          "link": "https://www.dutchstartup.ai/en/jobs/jobgether-artificial-intelligence-co-founder-cpo",
+          "snippet": "[该岗位聚焦AI初创公司的产品领导职责，涵盖从愿景定义到产品执行的全流程。]",
+          "index": 8
+        },
+        {
+          "title": "2026年12月人工智能岗位 - Startup Jobs",
+          "link": "https://startup.jobs/artificial-intelligence-jobs",
+          "snippet": "[Startup Jobs平台发布237个AI相关职位，涵盖初创企业的技术、产品与运营等方向。]",
+          "index": 9
+        },
+        {
+          "title": "创始人完整指南：如何训练自有AI模型",
+          "link": "https://www.productmarketfit.tech/p/how-to-train-your-own-ai-model",
+          "snippet": "[面向founder的实操指南，介绍如何针对自身业务需求训练专属AI模型。]",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

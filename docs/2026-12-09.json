@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-09",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "Expand North Star 2026：日期、议程与演讲嘉宾",
+      "link": "https://aieventsdubai.com/series/expand-north-star",
+      "snippet": "[探讨agentic AI如何重塑VC（风险投资）尽职调查与承保流程，并公布大会日程与主题演讲安排。]",
+      "raw_snippet": "# What agentic AI does to VC underwriting\nto 13:45\n\nA keynote on why most UAE companies stall when going international, drawing on thirty years in banking and boardrooms to explain how funding, governance and early decisions abroad separate the firms that travel from the rest.\n\nto 13:55\n\nA practical session for engineering leaders on keeping products trustworthy as AI enters the stack, covering reliable data, quality gates, clear ownership, rigorous testing and graceful failure without losing human oversight.\n\nto 14:20 [...] to 15:25\n\nA case study of how Snowflake applied AI to its own go-to-market operations to stop revenue leakage, with lessons on moving AI pilots past the trial stage to measurable commercial results.\n\nto 14:50\n\nConsiders what founders of science-led companies should prepare for when going public before their research has commercial proof, comparing a SPAC with a conventional IPO and weighing control, governance and quarterly pressure against long research timelines. [...] Startups from Expand North Star present their ideas, progress so far and next plans in a fireside format. Companies include MID Wellbeing, CycloTech, Petrichor, Beijing Yaguo Technology, Nokhba AI, Roomindo and Racemydesk.\n\n1 hour 30 minutes\n\nto 15:10\n\nA year-end review of whether AI in 2026 made real gains in reasoning or mainly grew in model size, computing power and valuations, with a look at new risks and the technologies likely to matter in 2027.\n\nto 15:45",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "2026年8月10日当周SEC基金及Form D备案 | PipelineRoad",
+      "link": "https://pipelineroad.com/news/20260812-cifc-clo-enhanced-income-fund-lp-files-d-a-on-august-12-2026",
+      "snippet": "[汇总该周美国SEC基金注册与Form D私募融资备案数据，提供监管与市场动态参考。]",
+      "raw_snippet": "# SEC fund and Form D filings, week of August 10, 2026\n| Date | Filer | Type | CIK | Filing |\n|---|---|---|---|---|\n| 2026-08-10 | Aptitude Alternative Equity LP | 3(c)(7) | 1872203 | View on SEC EDGAR |\n| 2026-08-10 | Aptitude Alternative Equity Ltd | 3(c)(7) | 1872451 | View on SEC EDGAR |\n| 2026-08-10 | ARCYN Defense Corp. I | SEC filing | 2148484 | View on SEC EDGAR |\n| 2026-08-10 | AV AI Fund LP | 3(c)(1) | 2137991 | View on SEC EDGAR | [...] \n| 2026-08-10 | Lightspeed AI Renaissance Fund | SEC filing | 2133533 | View on SEC EDGAR |\n| 2026-08-10 | Mineral Forecast Holdings Ltd | Form D | 2013773 | View on SEC EDGAR |\n| 2026-08-10 | NDH Opportunity Funds LLC Series 6 | 3(c)(7) | 2148038 | View on SEC EDGAR |\n| 2026-08-10 | NonPublic Semiconductor Fund II | 3(c)(1) | 2145854 | View on SEC EDGAR | [...] \n| 2026-08-11 | Vehlo Holdings, LP | Form D | 1942716 | View on SEC EDGAR |\n| 2026-08-12 | 8VC AI Fund VIII | 3(c)(7) | 2149970 | View on SEC EDGAR |\n| 2026-08-12 | AIHF I | 3(c)(1) | 2082471 | View on SEC EDGAR |\n| 2026-08-12 | Cederberg Greater China Equity Fund LP | 3(c)(7) | 1750192 | View on SEC EDGAR |\n| 2026-08-12 | CIFC CLO Enhanced Income Fund LP | Form D | 1902179 | View on SEC EDGAR |",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "亚马逊Fire Phone内部的大数据 | BigDATAwire",
+      "link": "https://www.hpcwire.com/bigdatawire/this-just-in/platfora-raises-30m-growth-stage-financing",
+      "snippet": "[解析Amazon新款Fire Phone背后的Data Science、AI与Advanced Analytics技术应用。]",
+      "raw_snippet": "# The Big Data Inside Amazon’s New Fire Phone\nThe new Fire phone that Amazon launched this week looks like your ordinary black smartphone,... [...] SAN MATEO, Calif., Dec. 8 — Platfora announced $30 million in growth-stage financing from new investors HSBC and Harmony Partners, with participation from earlier-stage backers including Allegis Capital, Andreessen Horowitz, Battery Ventures, Citi Ventures, Cisco, Sutter Hill Ventures and Tenaya Capital. This new round brings Platfora’s total amount raised to $95 million. Additionally, the company has signed dozens of new customers including consumer brands Sears, TiVo and Kelley Blue Book. [...] “Self-service platforms such as Platfora unleash the expertise of data scientists,” said Chris Kudelka, Data Engineer, Riot Games. “Insights from League of Legends’ 67 million monthly active users led to actions taken that improved the overall player experience.”\n\nPlatfora is Gaining Steam as it Heads into 2016\n\nSince the company announced its prior financing round of $38 million in March 2014, Platfora has been firing on all cylinders. Highlights include:",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "Velixo未来愿景揭晓",
+      "link": "https://www.velixo.com/whats-new-velixo-acumatica-dec-2026",
+      "snippet": "[介绍Velixo产品路线图与未来功能亮点，涵盖即将发布的核心能力与发展方向。]",
+      "raw_snippet": "# The Future of Velixo, Unveiled\n## What you’ll hear\n- Our read on the industry. Why AI assistants and agents are becoming how finance teams work, and what that changes about how they use their ERP.\n- System of record, system of action. The ERP keeps the record of what happened. Gabriel will cover where the next step gets decided and done, and how it stays governed. [...] \n- What finance should demand from AI. Answers tied to source data. Actions limited to each user’s own permissions. Nothing posts until a person approves it, and every step is audited.\n- The unveiling. Where Velixo goes next. We’re saving the details for the day.\n- Live Q&A. Bring your questions. Gabriel is answering them live.\nWhether you run Velixo today, are evaluating it, or recommend it to clients, you’ll leave knowing what’s changing in finance software and what it means for your team.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "汤森路透收购Qive，扩展税务合规业务",
+      "link": "https://au.marketscreener.com/news/thomson-reuters-expands-tax-compliance-offering-with-qive-acquisition-ce7851d3da8ff12d",
+      "snippet": "[Thomson Reuters通过收购Qive强化tax compliance解决方案，拓展产品组合与市场覆盖。]",
+      "raw_snippet": "&lt;iframe src=\" &lt;head&gt;&lt;meta charset=\"UTF-8\"&gt;&lt;/meta&gt; &lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"&gt;&lt;/meta&gt; &lt;meta name=\"robots\" content=\"noindex\"&gt;&lt;/meta&gt; &lt;title&gt;Missing JS&lt;/title&gt; &lt;/head&gt; &lt;body class=\"min-h-full c-flex gcol\"&gt; &lt;main class=\"pcontent pcontent--no-menu c-f1 c-flex gcol gcenter\"&gt; &lt;div class=\"container w-100 py-30 txt-align-center\"&gt; &lt;div class=\"grid gcenter\"&gt; &lt;div class=\"c-12 [...] cs-8 cm-6 cl-4 cxl-3\"&gt; &lt;div class=\"card border p-20 p-s-30\"&gt; &lt;div class=\"c-flex gcenter mb-20\"&gt; &lt;div class=\"header-container\\_\\_child c-flex zb-logo \"&gt;&lt;a href=\"/\" title=\"Marketscreener: stock market and financial news\" class=\"c-flex align-center\"&gt; &lt;img src=\"//cdn.zonebourse.com/static/web-assets/images/logo/logoz.svg\" alt=\"Marketscreener, stock market website\"&gt;&lt;/img&gt; &lt;/a&gt; &lt;/div&gt; &lt;/div&gt; &lt;div [...] id=\"edge-verification\"&gt; &lt;p class=\"m-0 txt-s3 txt-secondary\"&gt;Enable JavaScript in your browser, then reload the page you wanted to view.&lt;/p&gt; &lt;p class=\"mt-15 mb-0 txt-s3\"&gt;Do you have a technical issue?&lt;br&gt;&lt;/br&gt; &lt;a class=\"txt-bold txt-underline txt-nowrap\" href=\"tel:+33478304142\"&gt;+33478304142&lt;/a&gt; &lt;/p&gt; &lt;/div&gt; &lt;/div&gt; &lt;/div&gt; &lt;/div&gt; &lt;/div&gt; &lt;/main&gt; &lt;/body&gt;&lt;/html&gt;&lt;/iframe&gt; &lt;html&gt;",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "AI联合创始人 / CPO职位",
+      "link": "https://www.wearedevelopers.com/jobs/ext/5272541-artificial-intelligence-co-founder-cpo",
+      "snippet": "[某AI团队招聘Co-Founder / CPO，负责产品战略、AI应用落地与团队建设。]",
+      "raw_snippet": "# Artificial Intelligence Co-Founder / CPO\n## Job description\nWith access to a broad professional network, recruitment support, and fundraising expertise, you will have the resources to turn your vision into a scalable company. Accountabilities:\n\nAs the founder and product leader of your own AI startup, you will be responsible for building the venture and driving its development. Your main responsibilities will include: [...] \n- Launching, developing, and managing a startup focused on artificial intelligence.\n- Taking full responsibility for your venture’s strategy, product direction, operations, and long-term growth.\n- Defining and refining your product vision and business model to achieve product-market fit. [...] \n## Requirements\nThe ideal candidate is a driven entrepreneur with the ambition and determination to build an AI business from the ground up. You should be comfortable taking full ownership of a startup, shaping its product direction, and navigating the challenges of scaling an early-stage venture. The key requirements include:",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Taelor创始人Anya Cheng谈AI时尚智能与男装租赁",
+      "link": "https://pulse2.com/taelor-profile-anya-cheng-interview",
+      "snippet": "[专访Taelor创始人兼CEO Anya Cheng，介绍AI驱动的时尚推荐引擎与menswear rental业务。]",
+      "raw_snippet": "I am Anya Cheng, Founder and CEO of Taelor, an AI-powered menswear styling and rental company building the future of fashion intelligence.\n\nBefore founding Taelor, I spent more than 15 years leading product, AI, and e-commerce innovation at companies including Meta, where I helped build Facebook and Instagram Shopping, as well as holding leadership roles at eBay, Target, and McDonald’s.\n\nThroughout my career, I’ve focused on using technology to solve large-scale consumer problems. [...] Rather than viewing these industry changes as obstacles, we’ve used them as an opportunity to build technology that makes fashion more personalized, data-driven, and sustainable.\n\nHow Taelor’s Technology Has Evolved\n\nWhen asked how Taelor’s technology has evolved since launching, Cheng said:\n\nWhen we launched, our primary goal was helping men discover great outfits.\n\nToday, Taelor has evolved into a much more sophisticated AI platform. [...] Current partners include the New York Yankees, Coffee Meets Bagel, Carter’s, and Rent the Runway, and we’re excited to continue building strategic collaborations.\n\nFinally, we’re growing our team and are hiring AI engineers and other technical talent to help build the next generation of fashion intelligence.\n\nOur ambition is not only to help consumers look their best, but also to become the AI data layer that powers smarter decisions across the entire fashion industry.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "AI联合创始人 / CPO岗位",
+      "link": "https://www.dutchstartup.ai/en/jobs/jobgether-artificial-intelligence-co-founder-cpo",
+      "snippet": "[该岗位聚焦AI初创公司的产品领导职责，涵盖从愿景定义到产品执行的全流程。]",
+      "raw_snippet": "# Artificial Intelligence Co-Founder / CPO\n## About this role\nOur partner is looking for an Artificial Intelligence Co-Founder / CPO based in the Netherlands. This is an opportunity for an ambitious entrepreneur to launch and scale an artificial intelligence startup with the ambition of building a high-growth, potentially billion-euro business. As Co-Founder and Chief Product Officer, you will take full ownership of your venture and lead its development from the…\n\nSalary\n\nup to €500,000 in funding\n\nSkills & experience\n\nLead Artificial Intelligence\n\n02 [...] \n\nMore at this company\n\n## More jobs\n\nAI Product Manager Full-time View →(FDE)/ AI Solutions Engineer Veldhoven · Full-time View →Group engineering manager of ML & AI Platform Veldhoven · Full-time View →Generative AI Specialist (content creation platform)Veldhoven · Full-time View →FP&A AI Research Contributor Veldhoven · Freelance View →Senior Engineer, AI and Agents Veldhoven · Full-time View →\n\n03\n\nKeep exploring [...] \n## Similar jobs\nAbout·How we use AI·Contact·Privacy·Terms\n\nEditions\n*   Amsterdamse.ai\n*   Eindhovense.ai\n*   Groningse.ai\n*   Haagse.ai\n*   Rotterdamse.ai\n*   Utrechtse.ai\nStartups Latest Ecosystem Cities Menu",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "2026年12月人工智能岗位 - Startup Jobs",
+      "link": "https://startup.jobs/artificial-intelligence-jobs",
+      "snippet": "[Startup Jobs平台发布237个AI相关职位，涵盖初创企业的技术、产品与运营等方向。]",
+      "raw_snippet": "237 Artificial Intelligence jobs available at Startup Jobs. – Apply to jobs at startups like TripAdvisor, Mixpanel, Cloudflare, and Khan Academy.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "创始人完整指南：如何训练自有AI模型",
+      "link": "https://www.productmarketfit.tech/p/how-to-train-your-own-ai-model",
+      "snippet": "[面向founder的实操指南，介绍如何针对自身业务需求训练专属AI模型。]",
+      "raw_snippet": "You can now train your own AI model for the tasks your startup runs every day.\n\nPick one narrow job your product repeats thousands of times, like sorting support tickets, pulling data from documents or writing in your brand's voice. Train an open model on your own examples, and it can do that job as well as the frontier model you pay for today, or better, for a fraction of the cost.\n\nTwo things make it possible now: [...] Inside you will find:\n6. How to Train Your First Model, Step by Step  \n   Open an account, choose the settings, approve the cost and launch the run on Fireworks or Together.\n7. How to Test Your Model and Put It in Production  \n   Compare it with the model you use today, switch it on in your product and retrain it as users give feedback. [...] 🎯 The Deck Library  \n↳ +40 AI Pitch Decks (Ultimate Collection) — the decks behind the fastest-growing AI startups, slide by slide.\n\n💰 Investor Database & Tools  \n↳ The Family Office List (+ the Claude Outreach System) — family offices actively writing cheques, plus the Claude system to reach them.\n\nNot subscribed yet? Try it free for 7 days and unlock this guide, plus our full premium library:\n\nWe’re already 80,000+ founders and operators inside!\n\nLet’s begin!",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
