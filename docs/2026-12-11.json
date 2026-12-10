@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-11",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "FORTUNE on X: \"AI startup Harvey has become one of the fastest ...",
+      "link": "https://x.com/FortuneMagazine/status/2131100485457494317",
+      "snippet": "AI startup Harvey has become one of the fastest-growing companies in artificial intelligence, reaching a $15.5 billion valuation",
+      "raw_snippet": "AI startup Harvey has become one of the fastest-growing companies in artificial intelligence, reaching a $15.5 billion valuation",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "Rive Raises $12.5 Million Seed Funding To Expand Industrial AI ...",
+      "link": "https://pulse2.com/rive-raises-12-5-million-seed-funding-to-expand-industrial-ai-platform",
+      "snippet": "Rive, a Mountain View, California-based industrial artificial intelligence company, has launched with $12.5 million in seed funding from",
+      "raw_snippet": "Rive, a Mountain View, California-based industrial artificial intelligence company, has launched with $12.5 million in seed funding from",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "Grants to USA, Canada, and International Nonprofits for AI-Based ...",
+      "link": "https://utah.grantwatch.com/grant/234746/grants-to-usa-canada-and-international-nonprofits-for-ai-based-solutions.html",
+      "snippet": "Grants and in-kind support to USA, Canada, and International nonprofit organizations to develop artificial intelligence.",
+      "raw_snippet": "Grants and in-kind support to USA, Canada, and International nonprofit organizations to develop artificial intelligence.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "Embodied intelligence enables agentic automation in microscopy | Nature Methods",
+      "link": "https://www.nature.com/articles/s41592-026-03312-6",
+      "snippet": "# Abstract\nBy translating the reasoning capabilities of general-purpose artifici...",
+      "raw_snippet": "# Abstract\nBy translating the reasoning capabilities of general-purpose artificial intelligence models to both microscope hardware control and data acquisition workflows, the embodied intelligence microscope system aims to close the loop between scientific intent, physical perception and action. It generates generalized action sequences for multi-step missions, explores new spatiotemporal experimental contexts to identify target regions and optimizes imaging parameters. [...] \n# References\n04. Balasubramanian, H., Hobson, C. M., Chew, T.-L. & Aaron, J. S. Imagining the future of optical microscopy: everything, everywhere, all at once.\nCommun. Biol. 6, 1096 (2023).\n05. Alvelid, J. Event-triggered STED imaging.\nNat. Methods 19, 1268–1275 (2022).\n06. Mahecic, D. et al. Event-driven acquisition for content-enriched microscopy.\nNat. Methods 19, 1262–1267 (2022).\n07. Lu, C. et al. Towards end-to-end automation of AI research.\nNature 651, 914–919 (2026). [...] \n30. Swanson, K., Wu, W., Bulaong, N. L., Pak, J. E. & Zou, J. The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies.\nNature 646, 716–723 (2025).\n31. Darvish, K. et al. ORGANA: a robotic assistant for automated chemistry experimentation and characterization.\nMatter 8, 101897 (2025).\n32. Boiko, D. A., MacKnight, R., Kline, B. & Gomes, G. Autonomous chemical research with large language models.\nNature 624, 570–578 (2023).\n33. Yang, L. et al. Machine learning for micro- and nanorobots.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "Why General Intelligence Is Not a Scaling Problem - PhilArchive",
+      "link": "https://philarchive.org/rec/SHATCC-13",
+      "snippet": "Abstract. I consider what is being claimed when a machine is said to be generally intelligent. I contrast the inventory view,",
+      "raw_snippet": "Abstract. I consider what is being claimed when a machine is said to be generally intelligent. I contrast the inventory view,",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "When Artificial Intelligence Helps Build the Product, Who Owns the ...",
+      "link": "https://www.amundsendavislaw.com/pressrelease-when-artificial-intelligence-helps-build-the-product-who-owns-the-risk",
+      "snippet": "Examining the rise of artificial intelligence (AI) in manufacturing work, Clear ...",
+      "raw_snippet": "Examining the rise of artificial intelligence (AI) in manufacturing work, Clear policies, documented human oversight, and thoughtful implementation. AI serves",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed ...",
+      "link": "https://ca.finance.yahoo.com/video/palantir-ceo-alex-karp-latest-ai-offering-fuels-the-open-vs-closed-model-debate-212738285.html",
+      "snippet": "... debate over open versus closed AI models and their role in shaping the futur...",
+      "raw_snippet": "... debate over open versus closed AI models and their role in shaping the future of artificial intelligence.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "Openai: why the hell am i the middleman between your artificial ...",
+      "link": "https://community.openai.com/t/openai-why-the-hell-am-i-the-middleman-between-your-artificial-intelligence-systems/1429116",
+      "snippet": "Why am I paying a company whose artificial intelligence helps me compensate for ...",
+      "raw_snippet": "Why am I paying a company whose artificial intelligence helps me compensate for the deficiencies of the company's own product architecture?",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "Artificial Intelligence Adoption by Ramp Businesses: Overall - FRED",
+      "link": "https://fred.stlouisfed.org/series/RAMPAIALL",
+      "snippet": "Ramp AI Index measures the adoption rate of artificial intelligence products and...",
+      "raw_snippet": "Ramp AI Index measures the adoption rate of artificial intelligence products and services among American businesses. Our sample includes more than 70,000",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "AI strategy: 3 steps to build proprietary intelligence rivals can't rent",
+      "link": "https://www.cio.com/article/4259355/ai-strategy-3-steps-to-build-proprietary-intelligence-rivals-cant-rent.html",
+      "snippet": "As AI models and agents converge, they stop being a source of advantage. Any com...",
+      "raw_snippet": "As AI models and agents converge, they stop being a source of advantage. Any competitor can rent the same capabilities. What it can't rent is",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
