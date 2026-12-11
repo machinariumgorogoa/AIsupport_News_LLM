@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-12",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "NFON将AI Agent Studio纳入其AI产品组合",
+          "link": "https://corporate.nfon.com/de/news/ir-news/corporate-news/nfon-adds-ai-agent-studio-to-its-ai-portfolio-2026-11-12-1200",
+          "snippet": "NFON扩展AI产品组合，新增AI Agent Studio，助力企业构建和管理AI智能体，提升客户体验。",
+          "index": 1
+        },
+        {
+          "title": "红杉的“印度最后一课”：Peak XV的投资组合清理揭示2026年风投回报",
+          "link": "https://finbytes.in/article/peak-xv-portfolio-cleanup-valuation-reset",
+          "snippet": "Peak XV清理投资组合，反映印度市场估值回调，投资者关注2026年风投回报与退出前景。",
+          "index": 2
+        },
+        {
+          "title": "Nebius称客户预付款已覆盖其AI基础设施建设",
+          "link": "https://toscale.io/news-aggregator/nebius-says-customer-prepaymen1701a1d1bc-d385-7a5c-86b0-aae83a79ceb7",
+          "snippet": "Nebius表示客户预付款足以覆盖AI基础设施扩张，显示AI云计算需求强劲、资金压力可控。",
+          "index": 3
+        },
+        {
+          "title": "英国议会Hansard：AI安全",
+          "link": "https://hansard.parliament.uk/commons/2025-12-10/debates/9F01B4B9-12CB-42E2-84E2-A65F7D30BFAF/AISafety",
+          "snippet": "英国议会就AI安全问题进行书面答复，讨论监管、风险评估与治理框架。",
+          "index": 4
+        },
+        {
+          "title": "WooCommerce AI退款：部分退款、补货与退货管理",
+          "link": "https://bulk-editor.com/woocommerce-refunds-and-returns-with-ai",
+          "snippet": "BEAR Bulk Editor推出AI驱动WooCommerce退款功能，支持部分退款、库存回补与退货自动化处理。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "用户对新型AI“scroll slop generator”群起嘲讽",
+          "link": "https://www.independent.co.uk/news/world/americas/artificial-intelligence-video-startup-perfect-b3100588.html",
+          "snippet": "一款新AI“scroll slop generator”因生成低质信息流内容遭网友嘲讽，引发对AI内容质量的讨论。",
+          "index": 6
+        },
+        {
+          "title": "AI普及：如何平衡AI支持者与怀疑者",
+          "link": "https://www.weforum.org/stories/artificial-intelligence/ai-adoption-strategy-enthusiasts-sceptics-scale",
+          "snippet": "世界经济论坛指出，平衡AI热衷者与怀疑者、善用反对意见，有助于更稳健地推进企业AI落地。",
+          "index": 7
+        },
+        {
+          "title": "OpenAI：研究与部署",
+          "link": "https://openai.com",
+          "snippet": "OpenAI官网的研究与部署页面，介绍模型研究、产品发布及安全部署策略。",
+          "index": 8
+        },
+        {
+          "title": "AI速度遇上企业控制：规模化AI的真正要求",
+          "link": "https://www.constellationr.com/research/blog/ai-speed-meets-enterprise-control-what-it-really-takes-scale-ai",
+          "snippet": "Constellation Research分析企业在追求AI敏捷性的同时加强治理、安全与流程控制，以实现可扩展AI。",
+          "index": 9
+        },
+        {
+          "title": "为管理者迎接AI做准备：四大应用场景与四项能力",
+          "link": "https://societyforpsychotherapy.org/preparing-supervisors-for-artificial-intelligence-four-applications-four-competencies",
+          "snippet": "文章提出管理者需掌握四项AI相关能力，并在四类应用场景中引导团队，推动组织智能化转型。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
