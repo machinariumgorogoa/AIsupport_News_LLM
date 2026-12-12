@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-13",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "Product Hunt 2026年12月12日精选：LLM、AI聊天机器人与基础设施工具",
+          "link": "https://www.producthunt.com/leaderboard/daily/2026/12/12",
+          "snippet": "编辑精选涵盖LLM、AI聊天机器人、AI基础设施及Prompt工程工具等热门产品。",
+          "index": 1
+        },
+        {
+          "title": "TEC-MAR博览会与投资峰会暨增长论坛——三亚站",
+          "link": "https://events.humanitix.com/tec-mar-expo-and-investments-summit-growth-forum-sanya-edition?hxref=srf%3Aside%7Cmodel%3Ablend%7Ccpos%3A2%7Cgeo%3Avietnam&hxchl=mkt-loc",
+          "snippet": "三亚站峰会汇聚投资与增长论坛，聚焦科技、AI产业合作及区域发展机遇。",
+          "index": 2
+        },
+        {
+          "title": "Ristoglogene autogetemcel（risto-cel，原BEAM-101）— BEACON催化剂事件",
+          "link": "https://www.noah.bio/calendar/catalyst/16927",
+          "snippet": "risto-cel（原BEAM-101）BEACON项目迎来新动态，关注基因编辑疗法进展。",
+          "index": 3
+        },
+        {
+          "title": "Resurgenix智能工厂AI：摄像头驱动的制造运营自动化",
+          "link": "https://www.resurgenixtechnologies.com/blog/smart-factory-ai-guide",
+          "snippet": "Resurgenix利用AI驱动的CCTV与计算机视觉，实现制造业运营自动化升级。",
+          "index": 4
+        },
+        {
+          "title": "用n8n零代码创建WhatsApp聊天机器人——2026非洲指南",
+          "link": "https://www.paulmaximedossou.com/blog/chatbot-whatsapp-n8n-sans-code-afrique-cotonou-2025",
+          "snippet": "面向非洲用户的无代码教程，通过n8n自动化平台快速搭建WhatsApp聊天机器人。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "OpenAI招聘：AI原生企业与初创公司客户总监（8年以上经验）",
+          "link": "https://openai.com/careers/account-director-ai-natives-and-startups-or-expansion-san-francisco",
+          "snippet": "OpenAI扩张团队招聘客户总监，负责AI原生企业与初创公司拓展及增长。",
+          "index": 6
+        },
+        {
+          "title": "Cadence CEO：未察觉AI支出担忧带来的业务影响",
+          "link": "https://finance.yahoo.com/technology/ai/articles/cadence-design-systems-ceo-sees-171209261.html",
+          "snippet": "Cadence表示，投资者对AI支出放缓的担忧尚未影响公司业绩，需求仍稳健。",
+          "index": 7
+        },
+        {
+          "title": "事实核查：特朗普被捕照片系AI伪造",
+          "link": "https://factcheck.afp.com/doc.afp.com.33BY6R4",
+          "snippet": "经核查，网络流传的特朗普被捕照片由人工智能生成，并非真实影像。",
+          "index": 8
+        },
+        {
+          "title": "GE Aerospace招聘：AI劳动力智能执行负责人",
+          "link": "https://www.careersingovernment.com/job/4490150/executive-leader",
+          "snippet": "GE Aerospace正构建前瞻性AI人才战略，招聘执行负责人推动劳动力智能化转型。",
+          "index": 9
+        },
+        {
+          "title": "AssemblyAI纽约客户总监（全职）",
+          "link": "https://www.welcometothejungle.com/en/companies/assemblyai/jobs/account-director_new-york_isy6xnmj",
+          "snippet": "AssemblyAI招聘纽约客户总监，其AI模型专注语音转录等场景的商业化落地。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
