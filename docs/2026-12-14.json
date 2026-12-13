@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-14",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "The Deployment Room：6家活跃基金面向种子轮到B轮创始人的融资活动（12月13日）",
+      "link": "https://www.eventmatch.co/en/events/the-deployment-room-6-active-funds-funding-founders-seed-to-series-b-december-13-20261213",
+      "snippet": "12月13日举办，六家活跃基金面向种子轮到B轮创业者进行融资与资源对接。",
+      "raw_snippet": "# The Deployment Room: 6 Active Funds, Funding Founders (Seed to Series B) - December 13th\n## About the Event\nJay Spindel: Jay Spindel (Managing Director) of INTE Securities and (Special Advisor) to SOJA Ventures. With decades of experience in capital formation and investing, he has helped numerous emerging-growth companies secure funding and pursue their strategic objectives.\n\nJay brings a broad, cross-sector perspective, with experience supporting companies in agentic AI, advertising technology, healthcare services, and renewable energy. [...] DJ Patel (Head of Direct Investing, UV: DJ leads direct investments at UV, which manages $75M–$100M. He backs Seed to Series A companies in healthtech, fintech and AI infrastructure, with typical checks of $500K–$600K. [...] Gonzalo Quincot (Founder, Sinober): Sinober is a financial intelligence platform that combines public and private market intelligence with institutional-grade methodology, corporate finance and proprietary AI tools to sharpen investment and capital decisions for individuals and businesses. Invests in automation, robotics, data centers and applied AI.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "GitHub：ANTON-SIFTA《中国具身智能（Embodied AI）vs SIFTA》简报",
+      "link": "https://github.com/antonpictures/ANTON-SIFTA/blob/main/Documents/ISSUE_BRIEF_CHINA_EMBODIED_AI_VS_SIFTA_2026-12-13.md",
+      "snippet": "该简报认为中国具身AI与SIFTA属平行市场叙事，尚未真正威胁SIFTA机制。",
+      "raw_snippet": "Verdict: Parallel market narrative, not mossing SIFTA mechanism. [...] \n- CSET (Dec 2025): China's Embodied AI: A Path to AGI — policy timeline, Lu Cewu / Wang He definition, Huang Tiejun three paths\n- Grassé 1959 / stigmergy — SIFTA mechanism predates rebranded \"swarm embodied intelligence\"\n- Hall 2018 — honest Bell analogue boundary (marketing brief) [...] \nChina: Scale embodied robots + LLM brains + national data infrastructure → AGI.  \nSIFTA: One receipt-bound stigmergic organism on owner silicon — swimmers, organs, one field — AGI bar = self-identity + open-ended self-improvement with proofs.\n\nFor the Swarm. 🐜⚡",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "读者来信：自监督学习（SSL）结合平扫与增强CT术前识别坏疽性胆囊炎的多中心研究",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13105543",
+      "snippet": "研究将自监督学习（SSL）与平扫及增强CT结合，用于术前识别坏疽性胆囊炎。",
+      "raw_snippet": "The authors applied self-supervised learning (SSL) combined with multi-modal image fusion to preoperative gangrenous cholecystitis (GC) identification and conducted multi-center retrospective validation, achieving encouraging performance metrics. Here, we would like to share some additional insights that might be valuable for reference. This study is compliant with the Transparency In The reporting of Artificial INtelligence (TITAN) guideline. [...] \n# References\n1. Guo Q, Li Y, Huang Y, et al... Self-supervised learning model integrates plain and contrast-enhanced CT for preoperatively identifying gangrenous cholecystitis: a multicenter retrospective cohort study. Int J Surg 2025; 111: 7622–32. PMID:40844296 doi:10.1097/JS9.0000000000003063 PMCID:PMC12626600\n2. Riaz AA, Ginimol M, Rasha R, et al... Transparency in the reporting of artificial intelligence: the TITAN guideline. Prem J Sci 2025; 10: 100082. [...] \n3. Xu T, Hosseini S, Anderson C, et al... A generalizable 3D framework and model for self-supervised learning in medical imaging. NPJ Digit Med 2025; 8: 639. PMID:41203891 doi:10.1038/s41746-025-02035-w PMCID:PMC12594808\n4. Omiya K, Hiramatsu K, Kato T, et al... Preoperative MRI for predicting pathological changes associated with surgical difficulty during laparoscopic cholecystectomy for acute cholecystitis. BJS Open 2020; 4: 1137–45. PMID:32894010 doi:10.1002/bjs5.50344 PMCID:PMC7709376",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "生成式AI时代的元认知（Metacognition）",
+      "link": "https://rocketproof.ai/blog/metacognition-in-the-age-of-generative-ai",
+      "snippet": "Rocketproof | 探讨生成式AI背景下的元认知、自我调节学习与真实评估等教育议题。",
+      "raw_snippet": "metacognitionself-regulated-learningauthentic-assessmenthigher-educationassessment-designpedagogyai-simulationsoral-defensefaculty-workflowsacademic-integrity\n\nIn 1979, psychologist John H. Flavell introduced metacognition, defining it as knowledge concerning one's own cognitive processes. [...] \n# Flavell's Taxonomy of Metacognition: Knowledge, Tasks, and Strategies\nGenerative AI disrupts all three categories. Students assume software handles task variables, rely on automated defaults, and develop distorted person knowledge because they never test their own limits. [...] \n# The Illusion of Explanatory Depth in AI-Assisted Submissions\nGenerative AI amplifies this illusion. When a model analyzes antitrust law or cellular respiration, it returns a lucid narrative that students read and mistake for mastery. Psychologists call this the familiarity heuristic: the brain equates ease of reading with conceptual command.\n\nWhen that student must defend the work without notes, the illusion shatters. Under questioning, the student cannot explain causal connections between assertions or adapt reasoning to altered conditions.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "月下载量9700万真正说明了什么——AI Skill Market博客",
+      "link": "https://aiskill.market/blog/what-97-million-mcp-downloads-a-month-tells-you",
+      "snippet": "文章通过每月9700万次下载数据，解读AI技能市场的真实热度与趋势信号。",
+      "raw_snippet": "# What 97 Million Downloads a Month Actually Tells You\n## A quick comparison that makes the point concrete\n\"9,652 registry servers, of which 950-plus are business-application tooling built by identifiable organizations for production workflows\" invites a much narrower, much more defensible picture: a few thousand real, ongoing bets on the protocol, a meaningful fraction of them made by organizations with something operational riding on the outcome. [...] \n## Related Skills to Try\n### Pal MCP Server\nThe power of Claude Code / GeminiCLI / CodexCLI + \\[Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.\n\nagent 0\n\n### DeepTutor\n\nAn agent-native tutoring workspace — chat, solve, quiz, research, and math visualization in one place. MCP-compatible, 24k+ stars.\n\nplugin 0\n\n### Browserbase MCP Server\n\nAllow LLMs to control a browser with Browserbase and Stagehand\n\nagent 0 [...] \n\n### aitutors.me — KS3 & GCSE AI Tutors\n\nA faculty of named Socratic AI tutors for UK Key Stage 3 (and GCSE maths) — energy-aware sessions that teach with hints, not answers. Runs as MCP servers in Claude.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "Ferris State University近期招聘职位",
+      "link": "https://careers.pageuppeople.com/1010/cw/en-us/job/498045/interior-design-asst-student-position",
+      "snippet": "展示费里斯州立大学最新职位搜索结果，包含职位名称与工作地点信息。",
+      "raw_snippet": "# Ferris State University\n## Search results\n| Position | Location | Closes |\n| --- | --- | --- |\nthis is an estimated date and may be revised as needed.. Required: Satisfactory completion of two years of college or equivalent. The listed requirements represent the knowledge, skills, and/or abilities required. We may consider any equivalent combination of education, training, and experience that provides the required knowledge, skills, and abilities. Equivalency for education: Two years of full-time, related work experience equals one [...] year of education. Two Years of prior work experience similar to the duties posted. Two years of part-time work are equivalent to one year of full-time work. | | | [...] \ncompletion of two years of college or equivalent. The listed requirements represent the knowledge, skills, and/or abilities required. Any equivalent combination of education, training, and experience that provides the required knowledge, skills, and abilities may be considered. Equivalency for education: Two years of full-time, related work experience equals one year of education. Two years of part-time work are equivalent to one year of",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Ferris State University职位搜索结果",
+      "link": "https://jobs.ferris.edu/en-us/Search?search-keyword=what+is+a+crowed+person&subscribe=true",
+      "snippet": "费里斯州立大学搜索结果页面，列出多个岗位的职位名称与地点等详细信息。",
+      "raw_snippet": "# Ferris State University\n## Search results\n| Position | Location | Closes |\n| --- | --- | --- |\nhire without employer assistance or sponsorship now or in the future. Required: Bachelors Degree from an accredited college or university with emphasis in Computer Information Systems or related field. | | |",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "University of Florida（佛罗里达大学）招聘搜索结果",
+      "link": "https://explore.jobs.ufl.edu/en-us/Search?search-keyword=WA+0852+2611+9277+Pemesanan+Interior+Backdrop+TV+Lebar+2+Meter+Apartemen+One+Narita+Tangerang&page=4&page-items=20&subscribe=true",
+      "snippet": "佛罗里达大学招聘页面，提供职位搜索入口与相关岗位结果。",
+      "raw_snippet": "University of Florida\n\n# Careers at UF\n\nSearch\n\nSearch [...] \n## Search results\n| Position | Department | Location | Closes |\n| --- | --- | --- | --- |\nwith UF Health Hospital and pride ourselves on professional and cooperative interdisciplinary care. | | | | [...] \nand experience. The successful candidate must have a strong interest in developing an academic career. | | | |",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "水晶宫 vs 曼联",
+      "link": "https://www.coinbase.com/en-es/predictions/event/KXEPLGAME-26DEC13CRYMUN",
+      "snippet": "Coinbase预测市场与热门加密货币 | Coinbase预测市场展示水晶宫对阵曼联赛事预测及热门加密货币行情。",
+      "raw_snippet": "# Popular cryptocurrencies\nDogecoin\n\nKaspa\n\nSolana\n\nEthereum Classic\n\nSHIBA INU\n\nBasic Attention Token\n\nAvalanche\n\nPolkadot\n\n### Popular cryptocurrency conversions\n\nDeepBook to Test\n\nQuant to XRP\n\nTether to Polygon\n\nTether to USDC\n\nAerodrome Finance to Wormhole\n\nCENT to SOFA Org\n\nMaple to Pyth Network\n\nQuant to Pyth Network\n\nEthereum to Solana\n\nZora to KuCoin Token\n\nUSDS to Real World AI\n\nCronos to Tether\n\n### Learn how to buy popular cryptocurrencies\n\nHow to buy USDC\n\nHow to buy Solana\n\nHow to buy Ethereum Classic [...] How to buy 00 Token\n\n![](",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "Ferris State University职位搜索列表",
+      "link": "https://jobs.ferris.edu/en-us/search?search-keyword=development",
+      "snippet": "费里斯州立大学职位列表页面，展示招聘岗位及地点等招聘信息。",
+      "raw_snippet": "# Ferris State University\nFerris State University\n\nWe will email you new jobs that match this search.\n\nGreat, we can send you jobs like this, if this is your first time signing up, please check your inbox to confirm your subscription.\n\nThe email address was invalid, please check for errors.\n\nYou must agree to the privacy statement [...] \n## Search results\n| Position | Location | Closes |\n| --- | --- | --- |\nbased on a review of the candidate's qualifications, including education, training, and experience, as well as internal pay equity considerations. Placement within the range will generally be based on the following factors: Entry-Range: Candidates who meet the minimum qualifications and core requirements of the position. Mid-Range: Candidates with three or more years of directly related professional experience who demonstrate proficiency in [...] \nequivalent combination of appropriate education and work experience. The listed requirements represent the knowledge, skills, and/or abilities required. Any equivalent combination of education, training, and experience that provides the required knowledge, skills, and abilities may be considered. Equivalency for education: Two years of full-time, related work experience equals one year of education. | | |",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}

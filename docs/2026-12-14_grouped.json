@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-14",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "The Deployment Room：6家活跃基金面向种子轮到B轮创始人的融资活动（12月13日）",
+          "link": "https://www.eventmatch.co/en/events/the-deployment-room-6-active-funds-funding-founders-seed-to-series-b-december-13-20261213",
+          "snippet": "12月13日举办，六家活跃基金面向种子轮到B轮创业者进行融资与资源对接。",
+          "index": 1
+        },
+        {
+          "title": "GitHub：ANTON-SIFTA《中国具身智能（Embodied AI）vs SIFTA》简报",
+          "link": "https://github.com/antonpictures/ANTON-SIFTA/blob/main/Documents/ISSUE_BRIEF_CHINA_EMBODIED_AI_VS_SIFTA_2026-12-13.md",
+          "snippet": "该简报认为中国具身AI与SIFTA属平行市场叙事，尚未真正威胁SIFTA机制。",
+          "index": 2
+        },
+        {
+          "title": "读者来信：自监督学习（SSL）结合平扫与增强CT术前识别坏疽性胆囊炎的多中心研究",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13105543",
+          "snippet": "研究将自监督学习（SSL）与平扫及增强CT结合，用于术前识别坏疽性胆囊炎。",
+          "index": 3
+        },
+        {
+          "title": "生成式AI时代的元认知（Metacognition）",
+          "link": "https://rocketproof.ai/blog/metacognition-in-the-age-of-generative-ai",
+          "snippet": "Rocketproof | 探讨生成式AI背景下的元认知、自我调节学习与真实评估等教育议题。",
+          "index": 4
+        },
+        {
+          "title": "月下载量9700万真正说明了什么——AI Skill Market博客",
+          "link": "https://aiskill.market/blog/what-97-million-mcp-downloads-a-month-tells-you",
+          "snippet": "文章通过每月9700万次下载数据，解读AI技能市场的真实热度与趋势信号。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Ferris State University近期招聘职位",
+          "link": "https://careers.pageuppeople.com/1010/cw/en-us/job/498045/interior-design-asst-student-position",
+          "snippet": "展示费里斯州立大学最新职位搜索结果，包含职位名称与工作地点信息。",
+          "index": 6
+        },
+        {
+          "title": "Ferris State University职位搜索结果",
+          "link": "https://jobs.ferris.edu/en-us/Search?search-keyword=what+is+a+crowed+person&subscribe=true",
+          "snippet": "费里斯州立大学搜索结果页面，列出多个岗位的职位名称与地点等详细信息。",
+          "index": 7
+        },
+        {
+          "title": "University of Florida（佛罗里达大学）招聘搜索结果",
+          "link": "https://explore.jobs.ufl.edu/en-us/Search?search-keyword=WA+0852+2611+9277+Pemesanan+Interior+Backdrop+TV+Lebar+2+Meter+Apartemen+One+Narita+Tangerang&page=4&page-items=20&subscribe=true",
+          "snippet": "佛罗里达大学招聘页面，提供职位搜索入口与相关岗位结果。",
+          "index": 8
+        },
+        {
+          "title": "水晶宫 vs 曼联",
+          "link": "https://www.coinbase.com/en-es/predictions/event/KXEPLGAME-26DEC13CRYMUN",
+          "snippet": "Coinbase预测市场与热门加密货币 | Coinbase预测市场展示水晶宫对阵曼联赛事预测及热门加密货币行情。",
+          "index": 9
+        },
+        {
+          "title": "Ferris State University职位搜索列表",
+          "link": "https://jobs.ferris.edu/en-us/search?search-keyword=development",
+          "snippet": "费里斯州立大学职位列表页面，展示招聘岗位及地点等招聘信息。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
