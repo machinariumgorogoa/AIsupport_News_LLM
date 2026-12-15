@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "Perplexity：AI搜索初创公司新动向",
+      "link": "https://x.com/business/status/2132577634387112231",
+      "snippet": "人工智能搜索初创公司Perplexity近期宣布新进展，持续推动对话式搜索产品迭代与商业化。",
+      "raw_snippet": "Perplexity, an artificial intelligence search startup, has raised a new round of funding at a $35 billion valuation, according to Chief Executive Officer",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "技术变革与资产估值：人工智能是否不同？",
+      "link": "https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different",
+      "snippet": "本文围绕AI对技术进步、生产率、资产价格及折现率影响的四个经济问题展开分析。",
+      "raw_snippet": "This paper examines four related questions about the economic and financial valuation of artificial intelligence.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "机器人采集农业影像与AI性能",
+      "link": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1992634/full",
+      "snippet": "机器人采集影像正日益成为农业AI系统数据基础，影响模型性能与精准农业应用。",
+      "raw_snippet": "Robot-acquired imagery increasingly underpins agricultural AI, but heterogeneity in acquisition, data development, modelling, and evaluation limits",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "生成式AI时代的Dreyfus技能习得模型：超越合成流畅性评估专业能力",
+      "link": "https://rocketproof.ai/blog/the-dreyfus-model-of-skill-acquisition-in-the-age-of-generative-ai",
+      "snippet": "生成式AI使专业能力评估更复杂，需超越对话流畅性，借助Dreyfus模型判断真实技能水平。",
+      "raw_snippet": "Generative artificial intelligence complicates this progression. Large language models synthesize clinical care plans, software code, and policy memos that resemble the work of advanced practitioners. The resulting deliverables display the vocabulary and structure of an expert. [...] \n# The Synthetic Competence Illusion: How Generative AI Bypasses Foundational Struggle\nLarge language models excel at probabilistic text generation, mirroring the syntax of proficient practitioners.\n\nThis creates the synthetic competence illusion. When an undergraduate prompts an AI assistant to evaluate an investment portfolio or public health crisis, software returns an analysis filled with professional caveats and vocabulary. [...] \n# Preserving Human Expertise in Professional Education\nHigher education guides students along the demanding path from novice rule-following to genuine professional competence. When universities evaluate learning solely through written artifacts, generative artificial intelligence turns assessment into an exchange of synthetic documents that obscures true developmental progress.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "从Prompt到论文：人工智能如何变革科学研究",
+      "link": "https://etqan.squ.edu.om/event/from-prompt-to-publications-how-artificial-intelligence-is-transforming-scientific-research-2026-12-14-2026-12-15-722/register",
+      "snippet": "AI正渗透科学研究全流程，从实验设计、数据分析到论文撰写均显著提升研究效率。",
+      "raw_snippet": "# From Prompt to publications: How Artificial Intelligence is transforming Scientific Research [...] \nEvery year we invite our community, partners and end-users to come and meet us! It's the ideal event to get together and present new features, roadmap of future versions, achievements of the software, workshops, training sessions, etc.... This event is also an opportunity to showcase our partners' case studies, methodology or developments. Be there and see directly from the source the features of the new version!",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "与全球开发者社区一起学习AI",
+      "link": "https://aicamp.ai/event/eventdetails/W2026121510",
+      "snippet": "AICamp技术讲座“从开放存储到开放语义”由Will主讲，面向全球开发者分享AI前沿实践。",
+      "raw_snippet": "Tech Talk: From Open Storage to Open Meaning  \nSpeaker: Will Martin, Data & AI Evangelist at SAP/Dremio   \nAbstract: From Open Storage to Open Meaning: How Apache Ossie (Incubating) Completes the Open Data Lakehouse.\n\nTech Talk: Letting Agents Cook Without Burning Your Budget  \nSpeaker: Hugh Evans, Sr Developer at Aiven.   \nAbstract: The way that we build has changed and that means that it’s easier to build personal projects to production standards. [...] Sponsors:  \nWe are actively seeking sponsors to support AI developers community.  Whether it is by offering venue spaces, providing food, or cash sponsorship. Sponsors will not only speak at the meetups, receive prominent recognition, but also gain exposure to our extensive membership base of 20,000+ AI developers in London and 500K+ worldwide. [...] Local and Global AI Community on Discord  \nJoin us on discord for local and global AI tech community:  \n\\- Events chat: chat and connect with speakers and global and local attendees;  \n\\- Learning AI: events, learning materials, study groups;  \n\\- Startups: innovation, projects collaborations, founders/co-founders;  \n\\- Jobs and Careers: job openings, post resumes, hiring managers;",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Product Hunt精选：2026年12月15日",
+      "link": "https://www.producthunt.com/leaderboard/daily/2026/12/15",
+      "snippet": "基于用户评论的Orbit年度最佳产品大奖揭晓，汇总当日热门创新产品与趋势榜单。",
+      "raw_snippet": "Best Products Orbit Awards Awards powered by what reviewers actually say AI Workflow Automation → AI Dictation Apps → Trending Categories Engineering & Development LLMs Productivity Marketing & Sales Design & Creative Social & Community Finance AI Agents Other Categories Trending Categories Vibe Coding Tools AI Dictation Apps AI notetakers Code Review Tools No-code Platforms Figma Plugins Static site generators Engineering & Development Vibe Coding Tools AI Coding Agents AI Code Editors LLMs AI [...] Chatbots AI Infrastructure Tools Prompt Engineering Tools Productivity AI notetakers Note and writing apps Team collaboration software Search AI Workflow Automation Marketing & Sales Lead generation software Marketing automation platforms Design & Creative Video editing Design resources Graphic design tools AI Generative Media Social & Community Social Networking Professional networking platforms Community management Finance Accounting software Fundraising resources Investing AI [...] Agents AI Voice Agents Launches Launch archive Most-loved launches by the community Launch Guide Checklists and pro tips for launching Community Discuss Forums Ask questions, find support, and connect Events Meet others online and in-person Kitty Points Leaderboard The highest scoring community members Streaks The most active community members Read Newsletter The best of Product Hunt, every day Stories Tech news, interviews, and tips from makers Changelog New Product Hunt features",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "Lovable Builders Demo Day，华沙，2026-12-15",
+      "link": "https://somo.social/e/lovable-builders-demo-day-2026-12-15",
+      "snippet": "Lovable Builders将在华沙举办免费Demo Day，展示项目并分享创业经验与发展方向。",
+      "raw_snippet": "# Lovable Builders Demo Day\nGet directions\n\nFree\n\n## About the event\n\nWhat a year of building, experimenting, and turning ideas into real products with Lovable!  \nJoin us for Lovable Builders Demo Day, where we'll look back at a year of building with AI, celebrate our community's achievements, and showcase exciting products created with Lovable. [...] This is our opportunity to bring together founders, builders, entrepreneurs, and AI enthusiasts to share what we've created, exchange experiences, and get inspired for what's next.  \n🎤 What to Expect  \n🚀 Lovable Product Demos — Meet builders and discover products created with Lovable through Imaguru Product Sprint and other projects.  \n💡 A Year of Building — Reflect on our community's journey, lessons learned, and achievements. [...] 1st: 3 months of Pro ($75 value)  \n2nd: 2 months of Pro ($50 value)  \n3rd: 1 month of Pro ($25 value)  \n18:00 - 18:30 - Doors are open  \n18:30 - 18:45 - Results of the Year  \n18:45 - 19:30 - Startup Pitches  \n19:30 - 21:00 - Music and Networking  \n👥 Who Should Join?  \nEveryone who has been building with Lovable — and everyone curious about what's possible with AI-powered product development!  \nLet's celebrate a year of building together and get ready for an even bigger 2027! 🚀",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "Gambit Security：AI全面提升安全威胁",
+      "link": "https://gambit.security/webinar/disruption-doesnt-wait-for-the-attacker",
+      "snippet": "AI正使网络攻击成本更低、规模更大，Gambit Security提醒企业需升级防御与检测策略。",
+      "raw_snippet": "AI is now raising the stakes on every front. Attacks are cheaper, faster and more likely to succeed, at a scale and pace incident responders haven't seen before. AI also finds vulnerabilities faster, which pushes teams to patch faster than they can safely test. And inside the business, AI agents gain more access every month. That gives them more room to cause disruption, and they keep changing the environment teams are trying to protect.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "数据驱动监督深度学习中Adam与SGD无法收敛至全局最小值（ReLU神经网络）",
+      "link": "https://www.sciencedirect.com/science/article/abs/pii/S0022247X26003367",
+      "snippet": "研究证明，Adam与SGD在训练ReLU激活深度神经网络时无法保证收敛至全局最小值。",
+      "raw_snippet": "# Recommended articles\n## Based on reading popularity\n",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}

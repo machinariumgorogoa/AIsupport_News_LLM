@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-15",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "Perplexity：AI搜索初创公司新动向",
+          "link": "https://x.com/business/status/2132577634387112231",
+          "snippet": "人工智能搜索初创公司Perplexity近期宣布新进展，持续推动对话式搜索产品迭代与商业化。",
+          "index": 1
+        },
+        {
+          "title": "技术变革与资产估值：人工智能是否不同？",
+          "link": "https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different",
+          "snippet": "本文围绕AI对技术进步、生产率、资产价格及折现率影响的四个经济问题展开分析。",
+          "index": 2
+        },
+        {
+          "title": "机器人采集农业影像与AI性能",
+          "link": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1992634/full",
+          "snippet": "机器人采集影像正日益成为农业AI系统数据基础，影响模型性能与精准农业应用。",
+          "index": 3
+        },
+        {
+          "title": "生成式AI时代的Dreyfus技能习得模型：超越合成流畅性评估专业能力",
+          "link": "https://rocketproof.ai/blog/the-dreyfus-model-of-skill-acquisition-in-the-age-of-generative-ai",
+          "snippet": "生成式AI使专业能力评估更复杂，需超越对话流畅性，借助Dreyfus模型判断真实技能水平。",
+          "index": 4
+        },
+        {
+          "title": "从Prompt到论文：人工智能如何变革科学研究",
+          "link": "https://etqan.squ.edu.om/event/from-prompt-to-publications-how-artificial-intelligence-is-transforming-scientific-research-2026-12-14-2026-12-15-722/register",
+          "snippet": "AI正渗透科学研究全流程，从实验设计、数据分析到论文撰写均显著提升研究效率。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "与全球开发者社区一起学习AI",
+          "link": "https://aicamp.ai/event/eventdetails/W2026121510",
+          "snippet": "AICamp技术讲座“从开放存储到开放语义”由Will主讲，面向全球开发者分享AI前沿实践。",
+          "index": 6
+        },
+        {
+          "title": "Product Hunt精选：2026年12月15日",
+          "link": "https://www.producthunt.com/leaderboard/daily/2026/12/15",
+          "snippet": "基于用户评论的Orbit年度最佳产品大奖揭晓，汇总当日热门创新产品与趋势榜单。",
+          "index": 7
+        },
+        {
+          "title": "Lovable Builders Demo Day，华沙，2026-12-15",
+          "link": "https://somo.social/e/lovable-builders-demo-day-2026-12-15",
+          "snippet": "Lovable Builders将在华沙举办免费Demo Day，展示项目并分享创业经验与发展方向。",
+          "index": 8
+        },
+        {
+          "title": "Gambit Security：AI全面提升安全威胁",
+          "link": "https://gambit.security/webinar/disruption-doesnt-wait-for-the-attacker",
+          "snippet": "AI正使网络攻击成本更低、规模更大，Gambit Security提醒企业需升级防御与检测策略。",
+          "index": 9
+        },
+        {
+          "title": "数据驱动监督深度学习中Adam与SGD无法收敛至全局最小值（ReLU神经网络）",
+          "link": "https://www.sciencedirect.com/science/article/abs/pii/S0022247X26003367",
+          "snippet": "研究证明，Adam与SGD在训练ReLU激活深度神经网络时无法保证收敛至全局最小值。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
