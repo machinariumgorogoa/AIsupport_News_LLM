@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-17",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "2027全球创业、初创企业与风险投资大会门票 | Eventbrite",
+          "link": "https://www.eventbrite.com/e/global-entrepreneurship-startups-venture-capital-conference-2027-tickets-2003060872992",
+          "snippet": "活动将于2027年12月16至17日8:00-21:00举行，聚焦全球创业、初创企业与Venture Capital议题。",
+          "index": 1
+        },
+        {
+          "title": "人工智能与人类的繁荣",
+          "link": "https://alumcommunity.mit.edu/topics/21812/events/311302",
+          "snippet": "探讨AI是否会侵蚀人性本质，聚焦AI对人类存在、福祉与 flourishing 的深远影响。",
+          "index": 2
+        },
+        {
+          "title": "佛罗里达大学招聘搜索结果 | Careers at UF",
+          "link": "https://explore.jobs.ufl.edu/en-us/Search?search-keyword=WA+0859+3970+0884+Borongan+Interior+Rumah+Minimalis+1+Lantai+WIlayah+Mijen+Semarang&page=3&page-items=20&subscribe=true",
+          "snippet": "展示UF校园职位搜索结果，含Position与Department信息，便于求职者查找合适岗位。",
+          "index": 3
+        },
+        {
+          "title": "评估道德采购与人权框架有效性 | PRI & WESTPAC",
+          "link": "https://collaborate.unpri.org/group/41291/home",
+          "snippet": "PRI针对WESTPAC BANKING CORPORATION，评估其道德采购与人权框架的实际有效性。",
+          "index": 4
+        },
+        {
+          "title": "人工智能与人类的繁荣 | MIT Alumni Association",
+          "link": "https://alumcommunity.mit.edu/networks/events/311302",
+          "snippet": "MIT校友协会活动，讨论AI对人类繁荣与生命意义的影响，面向校友开放注册。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "AI Compass：2026年12月16日 | Pirate Skills",
+          "link": "https://pirateskills.com/aicompass/2026-12-16",
+          "snippet": "Pirate Skills举办的AI Compass活动，提供AI方向指引与实践技能分享。",
+          "index": 6
+        },
+        {
+          "title": "2027医疗营销趋势：该规划与忽略什么 | Branding Pioneers",
+          "link": "https://brandingpioneers.com/blog/healthcare-marketing-trends-2027",
+          "snippet": "展望2027年Healthcare Marketing，解析AI-First医疗增长策略，指出值得跟进与可忽略的潮流。",
+          "index": 7
+        },
+        {
+          "title": "Product Hunt精选：2026年12月16日最佳产品",
+          "link": "https://www.producthunt.com/leaderboard/daily/2026/12/16",
+          "snippet": "Product Hunt当日Best of榜单，推荐最新创新应用、工具与创业项目。",
+          "index": 8
+        },
+        {
+          "title": "ChatGPT for Excel插件基础与AI函数精通",
+          "link": "https://www.webinarhealth.com/control/w_product/~product_id=24407",
+          "snippet": "课程讲解Excel中ChatGPT Add-in与八种创新AI函数，提升数据处理与自动化能力。",
+          "index": 9
+        },
+        {
+          "title": "Forrester研究与产品更新：2026年12月",
+          "link": "https://www.forrester.com/webinar/forrester-research-and-product-update-december-2026/WEB203964",
+          "snippet": "Forrester发布2026年12月研究进展与Product Update，涵盖市场洞察与最新分析工具动态。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
