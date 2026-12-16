@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-16",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "人工智能与存在的繁荣",
+          "link": "https://alumcommunity.mit.edu/networks/events/311302",
+          "snippet": "MIT校友会探讨AI对人类繁荣的影响，反思技术发展与生命意义的关系。",
+          "index": 1
+        },
+        {
+          "title": "生成式AI时代的德雷福斯技能习得模型：超越合成流畅度评估专业能力",
+          "link": "https://rocketproof.ai/blog/the-dreyfus-model-of-skill-acquisition-in-the-age-of-generative-ai",
+          "snippet": "Rocketproof分析生成式AI如何挑战德雷福斯技能进阶路径，强调评估专业能力应超越合成流畅度。",
+          "index": 2
+        },
+        {
+          "title": "Lawbster：欧盟法规工作空间",
+          "link": "https://lawbster.eu/workspace/data-act",
+          "snippet": "Lawbster搭建欧盟法规库与工作空间，帮助用户追踪、整理并理解欧盟监管要求。",
+          "index": 3
+        },
+        {
+          "title": "2027年医疗营销趋势：值得规划与可忽视之处",
+          "link": "https://brandingpioneers.com/blog/healthcare-marketing-trends-2027",
+          "snippet": "Branding Pioneers展望2027医疗营销趋势，指出应重点投入与可暂时忽略的方向。",
+          "index": 4
+        },
+        {
+          "title": "AI回归测试：智能测试选择",
+          "link": "https://girardai.com/blog/ai-regression-testing-automation",
+          "snippet": "Girard AI提出AI驱动的回归测试方案，实现智能测试选择与优先级排序，提高质量保障效率。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "AI指南针：2026年12月16日（周三）",
+          "link": "https://pirateskills.com/aicompass/2026-12-16",
+          "snippet": "Pirate Skills每日AI Compass简报，汇总当日人工智能领域的关键动态与实用洞察。",
+          "index": 6
+        },
+        {
+          "title": "2026年12月里斯本AI聚会·12月16日",
+          "link": "https://the-power-of.ai/events/2026-12-16-lissabon-mindstone-lisbon-december-ai-meetup",
+          "snippet": "THE POWER OF AI主办里斯本12月AI聚会，交流人工智能最新进展与应用实践。",
+          "index": 7
+        },
+        {
+          "title": "Mindstone伦敦12月AI聚会——Inspire St James",
+          "link": "https://eventslist.co.uk/london/events/mindstone-london-december-ai-meetup-2026-12-15-london",
+          "snippet": "12月15日Mindstone在伦敦举办AI聚会，探讨人工智能创新与行业交流。",
+          "index": 8
+        },
+        {
+          "title": "Product Hunt精选：2026年12月15日",
+          "link": "https://www.producthunt.com/leaderboard/daily/2026/12/15",
+          "snippet": "Product Hunt盘点当日最佳产品，涵盖Orbit Awards等获奖AI与科技新品推荐。",
+          "index": 9
+        },
+        {
+          "title": "圣地亚哥女性AI、科技与数字创新社交活动（12月14日）",
+          "link": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-san-diego-tickets-2004432184622?aff=ebdssbdestsearch",
+          "snippet": "Eventbrite举办圣地亚哥女性AI与数字创新社交夜，促进科技女性交流与行业连接。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

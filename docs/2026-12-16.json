@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "人工智能与存在的繁荣",
+      "link": "https://alumcommunity.mit.edu/networks/events/311302",
+      "snippet": "MIT校友会探讨AI对人类繁荣的影响，反思技术发展与生命意义的关系。",
+      "raw_snippet": "&lt;iframe src=\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"&gt;&lt;/iframe&gt; Skip to content × × Home Alumni Groups All Events About Stand Up for MIT ↗ Log in Home Alumni Groups All Events About Stand Up for MIT ↗ More Log in",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "生成式AI时代的德雷福斯技能习得模型：超越合成流畅度评估专业能力",
+      "link": "https://rocketproof.ai/blog/the-dreyfus-model-of-skill-acquisition-in-the-age-of-generative-ai",
+      "snippet": "Rocketproof分析生成式AI如何挑战德雷福斯技能进阶路径，强调评估专业能力应超越合成流畅度。",
+      "raw_snippet": "Generative artificial intelligence complicates this progression. Large language models synthesize clinical care plans, software code, and policy memos that resemble the work of advanced practitioners. The resulting deliverables display the vocabulary and structure of an expert. [...] \n# The Synthetic Competence Illusion: How Generative AI Bypasses Foundational Struggle\nLarge language models excel at probabilistic text generation, mirroring the syntax of proficient practitioners.\n\nThis creates the synthetic competence illusion. When an undergraduate prompts an AI assistant to evaluate an investment portfolio or public health crisis, software returns an analysis filled with professional caveats and vocabulary. [...] \n# Why Static Deliverables Cannot Verify Developmental Progression\nGenerative artificial intelligence eliminated that connection. Because software generates discipline-specific prose on demand, sophisticated syntax in a submitted document provides no statistical proof of student understanding.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "Lawbster：欧盟法规工作空间",
+      "link": "https://lawbster.eu/workspace/data-act",
+      "snippet": "Lawbster搭建欧盟法规库与工作空间，帮助用户追踪、整理并理解欧盟监管要求。",
+      "raw_snippet": "&lt;h1&gt;Lawbster — EU Regulation Library&lt;/h1&gt; &lt;p&gt;Lawbster is a multilingual library of EU regulations for legal professionals, free to browse without an account — available in English, German, and French, with full regulation texts presented article by article. &lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;a href=\"/workspace/gdpr\"&gt;GDPR&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/workspace/dma\"&gt;Digital Markets Act (DMA)&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a [...] &lt;li&gt;&lt;a href=\"/workspace/dga\"&gt;Data Governance Act (DGA)&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/workspace/pld\"&gt;Product Liability Directive (PLD)&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/workspace/ai-act\"&gt;AI Act&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/workspace/dora\"&gt;DORA&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/workspace/dora-rts\"&gt;DORA RTS on ICT Risk Management&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/workspace/cer-directive\"&gt;Critical Entities",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "2027年医疗营销趋势：值得规划与可忽视之处",
+      "link": "https://brandingpioneers.com/blog/healthcare-marketing-trends-2027",
+      "snippet": "Branding Pioneers展望2027医疗营销趋势，指出应重点投入与可暂时忽略的方向。",
+      "raw_snippet": "# Healthcare Marketing Trends 2027: What to Plan For and What to Ignore\n## 011. The answer now sits between the search and the click\nObservable: Google shows AI-generated answers on a large share of health queries and has an AI Mode alongside classic results. ChatGPT and other assistants have search built in and cite sources. Patients ask questions in full sentences and get a synthesised reply. [...] \n## 066. AI in the front office is ordinary now\nObservable: chat and voice assistants that handle enquiries, answer routine questions and book appointments are widely deployed and no longer novel. [...] \n## 08How to tell a real shift from a repackaged one\nAnd ask what it would cost to ignore for twelve months. Most of what appears on these lists costs nothing to ignore for a year, which is a reasonable default when your measurement is not yet in order. The four things at the end of this post are the ones that do cost something.\n\n## 09What to ignore\n\nAnything sold as a guarantee of ranking or of placement in an AI answer. Nobody controls either, and the people selling it know that.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "AI回归测试：智能测试选择",
+      "link": "https://girardai.com/blog/ai-regression-testing-automation",
+      "snippet": "Girard AI提出AI驱动的回归测试方案，实现智能测试选择与优先级排序，提高质量保障效率。",
+      "raw_snippet": "# AI Regression Testing: Smarter Test Selection and Prioritization\n## The Regression Testing Bottleneck\nThe traditional response has been to tier tests: run a small \"smoke\" suite on every commit, a medium suite on every merge, and the full suite nightly. This approach works until it does not. The nightly full run catches a defect that was introduced by one of 80 merges from the previous day. Which merge introduced it? Good luck finding out quickly. [...] \n## How AI Selects and Prioritizes Tests\n### Flaky Test Management\nAI approaches to flaky test management include:\n* Root cause classification: Distinguishing between test flakiness caused by timing issues, resource contention, test isolation failures, and environmental differences\n* Rerun optimization: Intelligent retry strategies that rerun only suspected flaky failures rather than applying blanket retry policies",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "AI指南针：2026年12月16日（周三）",
+      "link": "https://pirateskills.com/aicompass/2026-12-16",
+      "snippet": "Pirate Skills每日AI Compass简报，汇总当日人工智能领域的关键动态与实用洞察。",
+      "raw_snippet": "Title: AI Compass: Wednesday, December 16, 2026 | Pirate Skills",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "2026年12月里斯本AI聚会·12月16日",
+      "link": "https://the-power-of.ai/events/2026-12-16-lissabon-mindstone-lisbon-december-ai-meetup",
+      "snippet": "THE POWER OF AI主办里斯本12月AI聚会，交流人工智能最新进展与应用实践。",
+      "raw_snippet": "Title: December AI Meetup Lisbon 2026 · 16 Dec | THE POWER OF AI",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "Mindstone伦敦12月AI聚会——Inspire St James",
+      "link": "https://eventslist.co.uk/london/events/mindstone-london-december-ai-meetup-2026-12-15-london",
+      "snippet": "12月15日Mindstone在伦敦举办AI聚会，探讨人工智能创新与行业交流。",
+      "raw_snippet": "Title: Mindstone London December AI Meetup — Inspire St James | 15 Dec 2026 | EventsList.co.uk\nMindstone London December AI Meetup. Tue 15 Dec · 18:00. Southern & London Microsoft Users December Meet Up - In Person & Virtual. ## About This Event. Please Note: This event is advertised on multiple platforms. Please RSVP and get a ticket on Mindstone (https://community.mindstone.com/events/mindstone-london-december-ai-meetup-2026) to view the agenda and guarantee a spot. Welcome to the most electrifying and ground-breaking AI Meetup in London! • Get up close and personal with the AI projects that are redefining the boundaries of technology and human potential. Mindstone events consist of three talks covering different aspects: • What I Learned Building With LLMs: A technical demo breaking down the process for building a product using AI with real-life learnings and insights. • What Does The Future Look Like With AI?: A theoretical talk on the impact of AI on work, life and society. It's time to embark on a thrilling journey into the future and discover the endless possibilities that lie within the realm of artificial intelligence. 💡✨ (https://community.mindstone.com/events/mindstone-london-december-ai-meetup-2026) Please Note: This event is advertised on multiple platforms. Please RSVP and get a ticket on Mindstone (https://community.mindstone.com/events/mindstone-london-december-ai-meetup-2026) to view the agenda and guar. Mindstone London December AI Meetup takes place on Tuesday, 15 December 2026 at 18:00. Mindstone London December AI Meetup is held at Inspire St James in London (Inspire Saint James, Clerkenwell Close, London EC1R 0EA, London, EC1R 0EA). The forecast for Mindstone London December AI Meetup is Clear · 4°C. Tickets for Mindstone London December AI Meetup can be booked via meetup.com using the \"Check Tickets & Live Prices\" button on this page, which opens the official booking site in a new tab. Mindstone London December AI Meetup. Searching near Inspire Saint James, Clerkenwell Close, London EC1R 0EA, London, EC1R 0EA; check-in Tuesday, 15 December 2026. ### Where is Mindstone London December AI Meetup taking place?+. ### What will the weather be like at Mindstone London December AI Meetup?+. ### Is there anywhere to stay near Mindstone London December AI Meetup?+. ### How do I get tickets for Mindstone London December AI Meetup?+. - AI & Business Networking London | Founders, Entrepreneurs & ProfessionalsTuesday, 15 December 2026.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "Product Hunt精选：2026年12月15日",
+      "link": "https://www.producthunt.com/leaderboard/daily/2026/12/15",
+      "snippet": "Product Hunt盘点当日最佳产品，涵盖Orbit Awards等获奖AI与科技新品推荐。",
+      "raw_snippet": "Best Products Orbit Awards Awards powered by what reviewers actually say AI Workflow Automation → AI Dictation Apps → Trending Categories Engineering & Development LLMs Productivity Marketing & Sales Design & Creative Social & Community Finance AI Agents Other Categories Trending Categories Vibe Coding Tools AI Dictation Apps AI notetakers Code Review Tools No-code Platforms Figma Plugins Static site generators Engineering & Development Vibe Coding Tools AI Coding Agents AI Code Editors LLMs AI [...] Chatbots AI Infrastructure Tools Prompt Engineering Tools Productivity AI notetakers Note and writing apps Team collaboration software Search AI Workflow Automation Marketing & Sales Lead generation software Marketing automation platforms Design & Creative Video editing Design resources Graphic design tools AI Generative Media Social & Community Social Networking Professional networking platforms Community management Finance Accounting software Fundraising resources Investing AI [...] Agents AI Voice Agents Launches Launch archive Most-loved launches by the community Launch Guide Checklists and pro tips for launching Community Discuss Forums Ask questions, find support, and connect Events Meet others online and in-person Kitty Points Leaderboard The highest scoring community members Streaks The most active community members Read Newsletter The best of Product Hunt, every day Stories Tech news, interviews, and tips from makers Changelog New Product Hunt features",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "圣地亚哥女性AI、科技与数字创新社交活动（12月14日）",
+      "link": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-san-diego-tickets-2004432184622?aff=ebdssbdestsearch",
+      "snippet": "Eventbrite举办圣地亚哥女性AI与数字创新社交夜，促进科技女性交流与行业连接。",
+      "raw_snippet": "Title: Women in AI, Tech & Digital Innovation Networking San Diego Tickets, Monday, December 14  •  7 PM - 10 PM | Eventbrite\nWomen in AI, Tech & Digital Innovation Networking San Diego. Connect with inspiring women in artificial intelligence, technology, startups and digital innovation! Join us for an exciting evening of networking, fresh ideas and meaningful professional connections with ambitious women who are shaping the future of technology and business. Whether you're an AI entrepreneur, tech founder, software developer, digital innovator, investor, business leader or simply passionate about emerging technologies, this event is designed to bring together forward-thinking women from across the technology ecosystem. From ****Artificial Intelligence, Machine Learning and AI Agents to SaaS, FinTech, cybersecurity, automation and digital transformation****, discover new ideas, exchange experiences and connect with professionals driving innovation across industries. ****Great ideas grow through powerful connections.**** Meet women who could inspire your next venture, become your future business partner, introduce you to new opportunities or help accelerate your professional journey. This event welcomes women from across the technology, innovation and entrepreneurial ecosystem, including:. ****You don't need to be a technical expert to attend!**** Whether you're an established technology leader, an early-stage founder or simply curious about AI and digital innovation, you're welcome to join us. This is your opportunity to introduce it to the room!****. As part of the event, attendees will have the opportunity to participate in our ****1-minute elevator pitch session****, designed to encourage visibility, collaboration and valuable introductions. ****Your idea in a short, 1-minute elevator pitch.****. ****Pitching is optional.**** You're equally welcome to attend, meet inspiring professionals, exchange ideas and enjoy the networking experience. An engaging, friendly and professional networking evening bringing together women who are passionate about technology, entrepreneurship and innovation. Whether you're looking to grow your startup, explore new technologies, meet potential collaborators, discover career opportunities or simply connect with like-minded women, this event offers a welcoming space to build your network. ****You will be able to join a dedicated WhatsApp group for the event and start networking before the actual event.****. By connecting women across AI, technology, entrepreneurship and digital innovation, we hope to encourage collaboration, support professional growth and inspire the next generation of female innovators and business leaders. ****Join us for Women in AI, Tech & Digital Innovation Networking and connect with the women building, leading and transforming the future of technology!****.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
