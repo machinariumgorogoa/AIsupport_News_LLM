@@ -9,33 +9,33 @@
       "name": "融资速报",
       "items": [
         {
-          "title": "2027全球创业、初创企业与风险投资大会门票 | Eventbrite",
-          "link": "https://www.eventbrite.com/e/global-entrepreneurship-startups-venture-capital-conference-2027-tickets-2003060872992",
-          "snippet": "活动将于2027年12月16至17日8:00-21:00举行，聚焦全球创业、初创企业与Venture Capital议题。",
+          "title": "Ramp完成30亿美元融资，6个月内估值近乎翻倍",
+          "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+          "snippet": "费用管理公司Ramp正募集30亿美元融资，估值在半年内接近翻番。",
           "index": 1
         },
         {
-          "title": "人工智能与人类的繁荣",
-          "link": "https://alumcommunity.mit.edu/topics/21812/events/311302",
-          "snippet": "探讨AI是否会侵蚀人性本质，聚焦AI对人类存在、福祉与 flourishing 的深远影响。",
+          "title": "美国多州呼吁暂停缺乏安全保障的AI开发",
+          "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards",
+          "snippet": "美国部分州要求在没有充分安全护栏之前，暂停开发AI技术。",
           "index": 2
         },
         {
-          "title": "佛罗里达大学招聘搜索结果 | Careers at UF",
-          "link": "https://explore.jobs.ufl.edu/en-us/Search?search-keyword=WA+0859+3970+0884+Borongan+Interior+Rumah+Minimalis+1+Lantai+WIlayah+Mijen+Semarang&page=3&page-items=20&subscribe=true",
-          "snippet": "展示UF校园职位搜索结果，含Position与Department信息，便于求职者查找合适岗位。",
+          "title": "Adobe允许Photoshop与Lightroom用户关闭生成式AI",
+          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+          "snippet": "因AI功能反响不一，Adobe将允许用户禁用Photoshop和Lightroom中的生成式AI。",
           "index": 3
         },
         {
-          "title": "评估道德采购与人权框架有效性 | PRI & WESTPAC",
-          "link": "https://collaborate.unpri.org/group/41291/home",
-          "snippet": "PRI针对WESTPAC BANKING CORPORATION，评估其道德采购与人权框架的实际有效性。",
+          "title": "OpenAI与Anthropic因限制AI模型加密研究遭批评",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-labs-encryption-limits-rile-researchers-trying-to-secure-web",
+          "snippet": "AI实验室对加密研究的限制引发安全研究人员不满与担忧。",
           "index": 4
         },
         {
-          "title": "人工智能与人类的繁荣 | MIT Alumni Association",
-          "link": "https://alumcommunity.mit.edu/networks/events/311302",
-          "snippet": "MIT校友协会活动，讨论AI对人类繁荣与生命意义的影响，面向校友开放注册。",
+          "title": "据The Information报道，Lutnick推迟近期OpenAI模型发布",
+          "link": "https://cryptobriefing.com/lutnick-delayed-openai-models-release",
+          "snippet": "The Information称，Lutnick延迟了OpenAI多款新模型的上线计划。",
           "index": 5
         }
       ]
@@ -44,33 +44,33 @@
       "name": "行业动态-大模型",
       "items": [
         {
-          "title": "AI Compass：2026年12月16日 | Pirate Skills",
-          "link": "https://pirateskills.com/aicompass/2026-12-16",
-          "snippet": "Pirate Skills举办的AI Compass活动，提供AI方向指引与实践技能分享。",
+          "title": "AI：Brian Halligan回归HubSpot带来的五点启示",
+          "link": "https://www.saastr.com/category/topics/ai",
+          "snippet": "SaaStrAI总结了Brian Halligan重返HubSpot所带来的五条有趣经验。",
           "index": 6
         },
         {
-          "title": "2027医疗营销趋势：该规划与忽略什么 | Branding Pioneers",
-          "link": "https://brandingpioneers.com/blog/healthcare-marketing-trends-2027",
-          "snippet": "展望2027年Healthcare Marketing，解析AI-First医疗增长策略，指出值得跟进与可忽略的潮流。",
+          "title": "Roundhill CEO称Jensen Huang是AI建设总“啦啦队长”",
+          "link": "https://www.fox.com/watch/clip/6408511989112/jensen-huang-is-the-cheerleader-for-the-entire-ai-buildout-ceo",
+          "snippet": "Roundhill Investments CEO探讨黄仁勋在推动AI基础设施建设中的关键角色。",
           "index": 7
         },
         {
-          "title": "Product Hunt精选：2026年12月16日最佳产品",
-          "link": "https://www.producthunt.com/leaderboard/daily/2026/12/16",
-          "snippet": "Product Hunt当日Best of榜单，推荐最新创新应用、工具与创业项目。",
+          "title": "Palo Alto CEO称AI正迫使公司重新思考战略定位",
+          "link": "https://www.calcalistech.com/ctechnews/article/f5bjkay07",
+          "snippet": "Palo Alto Networks首席执行官表示，AI正在重塑公司的发展方向与业务模式。",
           "index": 8
         },
         {
-          "title": "ChatGPT for Excel插件基础与AI函数精通",
-          "link": "https://www.webinarhealth.com/control/w_product/~product_id=24407",
-          "snippet": "课程讲解Excel中ChatGPT Add-in与八种创新AI函数，提升数据处理与自动化能力。",
+          "title": "Orange Collective推出AI原生风险投资新playbook",
+          "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital",
+          "snippet": "Orange Collective提出面向AI原生创业公司的新投资策略与打法。",
           "index": 9
         },
         {
-          "title": "Forrester研究与产品更新：2026年12月",
-          "link": "https://www.forrester.com/webinar/forrester-research-and-product-update-december-2026/WEB203964",
-          "snippet": "Forrester发布2026年12月研究进展与Product Update，涵盖市场洞察与最新分析工具动态。",
+          "title": "Principal CEO：网络攻击迹象显示“AI参与其中”",
+          "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+          "snippet": "Principal首席执行官称，近期网络攻击中发现了AI参与的迹象。",
           "index": 10
         }
       ]
