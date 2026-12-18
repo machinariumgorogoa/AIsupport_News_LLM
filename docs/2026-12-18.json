@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-18",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "Anthropic 170亿美元芯片交易成形",
+      "link": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+      "snippet": "Anthropic洽谈借款170亿美元，用于采购AI芯片，推动算力扩张。",
+      "raw_snippet": "Anthropic is in talks to borrow $17 billion from a group of Wall Street lenders to buy more Nvidia chips, a sign that the AI financing market has slowed but not stopped.\n\nThe deal, first reported by Bloomberg and confirmed by Semafor, is being led by Blackstone, Apollo, and Goldman Sachs, and is the first to come from a consortium of banks and asset managers assembled earlier this year by Nvidia (before its CEO ouster and subsequent return). [...] The $500 billion financing framework is an effort to shift the huge cost of the AI buildout from the stretched balance sheets of big tech companies to Wall Street, though it coincided almost perfectly with the top of the AI market. [...] Nvidia would essentially backstop 25% of the deal by promising to support the future value of the chips, a person familiar with the matter said. That arrangement gets lenders more comfortable putting their money behind junk-rated borrowers like Anthropic. These “credit enhancement” setups have greased the wheels of the AI debt machine: In a similar deal over the summer, Broadcom agreed to lend Anthropic up to $42 billion to buy Google chips, partly by lending its credit rating.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "参议员拟加大对NIST AI中心资助并强化其职能",
+      "link": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/senators-eye-more-funding-stronger-role-for-nist-ai-center",
+      "snippet": "美国参议员计划增加NIST AI中心资金，并提升其在AI标准制定中的作用。",
+      "raw_snippet": "#### USDA reorganizes acquisition shop to meet FAR overhaul, offset staff cuts\n\nContracting\n\nRead more\n\nCAISSI has tripled its testing capacity over the past year, but lawmakers are eying more funding and a stronger role for the NIST center in managing AI risks.\n\nLawmakers are previewing plans in the next Congress to increase the resources and potentially the mandate of a National Institute of Standards and Technology unit responsible for testing advanced artificial intelligence models. [...] House lawmakers earlier this year also introduced a bipartisan proposal earlier this year to codify CAISSI into law and to increase its funding to as much as $100 million per year. In a letter submitted for Thursday’s hearing, OpenAI said company officials “strongly support the work of CAISSI, additional funding for CAISSI, and legislation to permanently authorize CAISSI.” [...] “We do the evaluations and we send our evaluations to all the key agencies that are named in presidential EOs and so they can take the decisions,” he said. “We’re not a decision-making body. We just do the best measurement science possible and send it forward.”\n\nSen. Chris Coons (D-Del.) argued the AI industry has been allowed to self-regulate for too long.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "AI新闻排行榜：OpenAI Astra 6.3能否无所不能",
+      "link": "https://aiweekly.co",
+      "snippet": "第548期AI新闻聚焦OpenAI Astra 6.3的能力边界与行业热点动态。",
+      "raw_snippet": "# AI News\n## #548 Can OpenAI's Astra 6.3 do everything? People are trying\n2026-12-15\n\n### Previous Issues\n\n#547 Point-and-click hacking is here: what free AI tools can and can't do#546 Anthropic's AI tried to hide its reasoning in a made-up language#545 Eric Schmidt on AI that improves AI: \"I can't keep up with it\"AI labs hold unpublished crypto \"bombshells,\" a top theorist saysAll 662 issues →\n\n### Live Alerts\n\n34Tsinghua uses GPT-6.3 for first subexponential elliptic-curve attackALERT\n\nfinancefeeds.com · 3h ago [...] 27China's cloud giants push to shrink Samsung, SK Hynix memory deals\n\ntheinformation.com · 1h ago\n\n28EU fines TikTok €1.91B for addictive design under DSAALERT\n\ndigital-strategy.ec.europa.eu · 3h ago\n\n26Senate Banking wants Nvidia chair Jones and three directors to testify\n\ninvesting.com · 1h ago\n\n26Music labels appeal India's fair-dealing win for OpenAI\n\nstratnewsglobal.com · 3h ago\n\nAll live stories → [...] \n## AI News Today\nEx-OpenAI and Anthropic staff swear safety got sidelined pre-launch\n\ntechcrunch.com · 7h ago\n\nOpus 5.5 flags Huawei Atlas local-model query and downgrades to Opus 5\n\nnews.ycombinator.com · 1h ago\n\nAt least 16 Americans wrongfully arrested on AI facial recognition errors\n\nwsj.com · 1h ago\n\nNYT: Nvidia's yearslong campaign targeted think tanks to dilute chip rules\n\nnytimes.com · 3h ago\n\nOpenAI's $20B round stalls as investors chase Anthropic instead\n\nfortune.com · 5h ago",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "荷兰监管机构警告AI辅助网络攻击激增",
+      "link": "https://www.thenews.com.pk/latest/1428026-dutch-watchdog-warns-of-surge-in-ai-assisted-cyberattacks",
+      "snippet": "荷兰监管机构警示，AI工具正被广泛用于发动网络攻击，安全威胁持续上升。",
+      "raw_snippet": "# Dutch watchdog warns of surge in AI-assisted cyberattacks\n- Nvidia faces fresh Senate pressure over China chip exports: What to know Nvidia faces fresh Senate pressure over China chip exports: What to know\n- Google to add important Magic Capture warning to Pixel 11 phones Google to add important Magic Capture warning to Pixel 11 phones\n- Canadian researchers uncover Israeli-made spyware targeting WeChat users  Canadian researchers uncover Israeli-made spyware targeting WeChat users [...] \nMake us preferred on Google\n- Is T-Mobile still down? Users report service restoration following hours of outage  Is T-Mobile still down? Users report service restoration following hours of outage\n- France makes fresh push to keep under-15s off social media France makes fresh push to keep under-15s off social media\n- SpaceX clears major hurdle for Elon Musk's share gift to American kids SpaceX clears major hurdle for Elon Musk's share gift to American kids [...] \n- Google pays $1B FTC settlement, offers schools AI-free search  Google pays $1B FTC settlement, offers schools AI-free search\n- Italy bans social media for under-13s in global youth crackdown Italy bans social media for under-13s in global youth crackdown\n- Anthropic seeks $17 billion in funding to purchase Nvidia chips Anthropic seeks $17 billion in funding to purchase Nvidia chips",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "美商务部长Lutnick就Nvidia对华芯片出口作证",
+      "link": "https://www.bbc.com/news/live/cw808zkp1p8yt",
+      "snippet": "美国商务部长Lutnick在国会就Nvidia对华AI芯片出口限制作证，凸显科技博弈。",
+      "raw_snippet": "# Suspected Chinese spy who had affair with Nvidia boss could be indicted soon, US commerce secretary says\n## Summary\n*   The US commerce secretary says Alice Huang, the suspected Chinese spy who had an affair with Nvidia's boss, could be indicted \"very soon\"\n*   Howard Lutnick mentions the former Megaspeed boss while facing questions from US senators about AI chip maker Nvidia's business activities - watch live above\n*   However, it's not clear where Alice Huang is currently located [...] \n*   This comes after senators questioned Nvidia boss Jensen Huang concerning the possible diversion of US tech to China\n*   _Why does this hearing matter? Some of the most valuable US chips used in AI tech were smuggled to China and Lutnick's department is responsible for enforcing the rules -_read more from our correspondent\nAdvertisement\n\nPrevious Next, 2 to 3 of 7 [...] Previous Next, 2 to 3 of 7\n*   0:22 GOP senator: 'We're not going to stop on this investigation' 00:00:22, play video GOP senator: 'We're not going to stop on this investigation'Image 7: Mike Rounds speaks to reporters at Capitol Hill. \n*   0:33 Lutnick questioned about intellectual property leaks in 2025. 00:00:33, play video Lutnick questioned about intellectual property leaks in 2025Image 8: Howard Lutnick speaks into a mic. ",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "3能否无所不能",
+      "link": "https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti",
+      "snippet": "第548期AI新闻聚焦OpenAI Astra 6.3的能力边界与行业热点动态。",
+      "raw_snippet": "Pasinetti, cofounder and CEO of Kira, an AI startup that runs teaching and learning for school districts, universities and national education ministries, has raised a $35 million Series B to sell schools his answer, Fortune can exclusively report: use AI to set exactly how hard the work is, student by student.\n\n“Learning has always required friction, or what educators call productive struggle,” Pasinetti told Fortune. [...] Andrew Ng, Kira’s founding board chair and the Google Brain cofounder who now runs the AI learning startup LearnVector, put it more bluntly onstage at Fortune’s Brainstorm AI conference last week: “AI chatbots are terrible for learning.” [...] \n# The plumbing of a school\nKira began as a research project Pasinetti started as an entrepreneur in residence at AI Fund during a summer break from Stanford’s joint MBA and computer science master’s program. He and Jagriti Agrawal cofounded the company in 2022, and it first sold schools a way to teach K-12 computer science.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "绿色地平线：AI卫星智能助力气候韧性农业与CAP透明管理",
+      "link": "https://futurium.ec.europa.eu/en/eu-mission-adaptation-community/resources/green-horizon-ai-powered-satellite-intelligence-climate-resilient-agriculture-and-transparent-cap",
+      "snippet": "PROTOS AI Agency利用卫星与AI技术，支持气候适应型农业及欧盟CAP透明管理。",
+      "raw_snippet": "At PROTOS AI Agency, a Greek artificial intelligence research and development company based in Thessaloniki, we developed Green Horizon, a multimodal AI system combining satellite intelligence, machine learning and agricultural data analysis. [...] \n# From research to public administration\nIn September 2025, the completed concept was submitted by Ioanna Markou, CEO of PROTOS AI Agency, to the Greek Ministry of Rural Development and Food. The source code and original concept were also deposited with a notary in Thessaloniki to document their development. [...] \n# Towards European research cooperation\nAuthor: Grigorios Tsinaforniotis  \nFounder & CEO, PROTOS AI Agency  \nRegistered European Commission Expert · EU AI Pact Signatory\n\nFurther information:\n\nGreen Horizon – AI-powered satellite intelligence for climate-resilient agriculture, vegetation monitoring and sustainable water resource management. Developed by PROTOS AI Agency, Thessaloniki, Greece.\n\nGreen Horizon – AI-powered satellite intelligence",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "Handle联合创始人Adam Stevens谈AI如何解决行业难题",
+      "link": "https://medium.com/authority-magazine/adam-stevens-of-handle-on-how-artificial-intelligence-can-solve-business-problems-bd11090ab775",
+      "snippet": "Adam Stevens介绍Handle AI代理如何帮助本地企业提升效率、解决实际业务问题。",
+      "raw_snippet": "Adam Stevens is the Co-Founder. Handle, the AI agent for local businesses that learns how a business operates, connects to existing tools, and",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "Parallel推出面向AI Agent的网络搜索与研究API",
+      "link": "https://parallel.ai",
+      "snippet": "Parallel为AI Agent提供可规模化网络搜索与研究API，助力构建更精准答案。",
+      "raw_snippet": "# Web search built for AI scale\n## Better answers start with better web search\nYour agent\nThe company closed a $40M Series B last week and has been hiring aggressively in enterprise sales since, a signal they're moving upmarket. The lead contact joined as VP of Product in January, previously led product at a direct competitor, and published a piece last week flagging retrieval quality as their biggest infrastructure gap.\n\nHigh confidence [...] \n## Pioneers of the agentic web are building with Parallel\n> “You cannot make mistakes in financial services. With Parallel, our banking customers run agents that complete complex KYB checks in minutes, not hours.”\n> \n> Maik Taro Wehmeyer, Co-Founder & CEO, Taktile [...] Image 100: Notion\n\n> ”Parallel provided us with a big upgrade in speed and index coverage. Combined with a 5x improvement in cost efficiency, it was an easy decision to build our agents with them.”\n> \n> Vikas Velagapudi  \n> Founder, Convoke\n\nImage 101: Convoke\n\n> ”You cannot make mistakes in financial services. With Parallel, our banking customers run agents that complete complex KYB checks in minutes, not hours.”\n> \n> Maik Taro Wehmeyer  \n> Co-Founder & CEO, Taktile\n\nImage 102: Taktile",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "Snowflake CEO谈AI行业洗牌与GAAP盈利之路",
+      "link": "https://www.barrons.com/podcasts/at-barrons/snowflake-ceo-on-the-ai-shakeout-path-to-gaap-profit-and-data-center-backlash/21802fc2-b051-4d6c-b053-d749160d1e4b?page=1",
+      "snippet": "Snowflake首席执行官接受Barron's专访，探讨AI市场洗牌及实现GAAP盈利的路径。",
+      "raw_snippet": "Join Barron's Andy Serwer as he sits down with top CEOs and business leaders to discuss the biggest stories in business, including the economy,",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
