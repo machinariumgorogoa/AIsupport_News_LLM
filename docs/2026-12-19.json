@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-19",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "这次又不同了，正如上次一样：历史对AI繁荣的启示",
+      "link": "https://www.troweprice.com/en/us/investment-institute/insights/what-history-tells-us-about-the-ai-boom",
+      "snippet": "回顾历次技术泡沫，探讨本轮AI boom与历史周期的相似之处及潜在风险。",
+      "raw_snippet": "# This time it’s different, just like the last time: What history tells us about the AI boom\n## The scale of the bet\nWe live in an era when companies can command trillion‑dollar market capitalizations. Anthropic, which listed in November at a valuation above USD 1 trillion,1 is the latest example. OpenAI may be next. Even after adjusting for inflation, the combined value at listing of all U.S. venture‑backed companies that went public during the dot‑com era of 1995–2000 was less than Anthropic’s value at its initial public offering (IPO).2 [...] \n## An earnings bubble?\nBCA Research’s Peter Berezin (May 2026) adds a useful twist: The AI boom is better understood as an earnings bubble than a valuation bubble. Bubbles usually announce themselves in valuations, as they did in extremis in the dot‑com era, but a run‑up in earnings can hide one just as well. The surge in tech profits has pushed S&P 500 margins to record highs (Figure 4). [...] \n## What this means for investors\n### In the age of AI, better questions are the new investment edge\nWhat the world’s best forecasters can teach investors about judgment and uncertainty.\n\nBy Justin Thomson\n\n1 Reuters, Anthropic valued at $1.5 trillion as IPO raises record $81 billion.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "新兴企业与增长季度报告：AI交易动态",
+      "link": "https://www.lw.com/admin/upload/SiteAttachments/ECG-Quarterly-Report-Q3-2026-Tactical-Opportunities.pdf",
+      "snippet": "聚焦新兴企业季度表现，梳理AI deal活动、融资趋势与增长动向。",
+      "raw_snippet": "# Emerging Companies & Growth Quarterly Report\n## AI Deal Activity\n#### AI captured record shares of global VC value and deal count in 2026.\n\nAI deal value nearly doubled from 2025, capturing most of global VC funding. AI deal count is on pace with 2025 as its share rose to a record. Global AI VC Deal Value Global AI VC Deal Count Deal Value ($B) Share of Deal Value Deal Count Share of Deal Count $600B 80% 16,000 40%\n\n$500B 60% 12,000 30% $400B\n\n$300B 40% 8,000 20%\n\n$200B 20% 4,000 10% $100B\n\n$0B 0% 0% YTD YTD [...] \n\n## Defense Tech Deal Activity\n\n#### Defense tech set records in both funding and exits through Q3 2026.\n\nDefense tech funding surpassed full-year 2025 on fewer, larger rounds. Q2’s mega-listing drove record exits as listings gained share of exit count. Global Defense Tech VC Deal Activity Global Defense Tech VC Exit Value by Type Deal Value ($B) Deal Count Public Listing Acquisition / Buyout $70B 1,250 $1,790B\n\n$60B 1,000 $40B $50B\n\n750 $40B $30B\n\n$30B 500 $20B\n\n$20B [...] \n## Cybersecurity Deal Activity\nWith an integrated BAND Artificial Intelligence, Technology global platform spanning key venture and growth capital hubs, we guide(Nationwide, California, and Massachusetts) clients through every stage of their lifecycle — from formation and early-Chambers USA 1 stage financings to IPOs and beyond.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "Sibill完成2560万欧元B轮融资",
+      "link": "https://www.sesamers.com/job/private-equity-intelligence-lenders-analyst-at-gain",
+      "snippet": "Sesamers报道，AI财务平台Sibill获€25.6M Series B融资，持续扩展业务。",
+      "raw_snippet": "Funding. All Funding → Latest Sibill raises €25.6M Series B to bring AI to Italy's accountants Yonder raises £38.6M to take its rewards card",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "One Stop Systems以3200万美元收购Novi Space进军太空",
+      "link": "https://www.procopio.com/resource/oss-acquires-novi-space",
+      "snippet": "AI创新企业One Stop Systems收购Novi Space，拓展太空计算与边缘AI业务。",
+      "raw_snippet": "# AI Innovator One Stop Systems Expands Into Space With $32-Million Acquisition of Novi Space\nAI Innovator One Stop Systems Expands Into Space With $32-Million Acquisition of Novi Space\n\nLongtime Procopio client and enterprise computing innovator One Stop Systems (Nasdaq: OSS) has acquired Novi Space, Inc., a developer of advanced computing technologies for space missions, for approximately $32 million in cash and stock, subject to purchase price adjustments and a three-year earnout. [...] The acquisition extends the Escondido, California-based company’s high-performance computing capabilities into the rapidly growing space-based computing market, including AI-enabled satellite systems and on-orbit data processing. [...] Procopio Managing Partner Dennis Doucette led the legal team representing OSS in the acquisition, with support from Helen Goldstein, Jennifer Trowbridge, Kelsey Tidgewell, Gabriela Turner, Eric Swenson, John Miles and Jennifer Kay. The transaction involved complex securities, tax and regulatory matters. Dennis has represented OSS since its initial public offering in 2017, including in its 2018 acquisition and subsequent $22.4-million sale of German subsidiary Bressner Technology GmbH.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "AI firms' FX borrowing - IDEAS/RePEc",
+      "link": "https://ideas.repec.org/p/bis/bisblt/142.html",
+      "snippet": "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies",
+      "raw_snippet": "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "EWOR GmbH招聘AI联合创始人",
+      "link": "https://remoteli.io/jobs/artificial-intelligence-co-founder-head-of-sales-100-remote-mfd-ewor-gmbh",
+      "snippet": "EWOR GmbH通过Remoteli远程招聘AI Co-Founder，推动AI创业项目落地。",
+      "raw_snippet": "EWOR GmbH is hiring an Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d). Open to candidates in Philippines.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "EWOR GmbH招聘AI联合创始人/增长负责人",
+      "link": "https://remotive.com/remote/jobs/artificial-intelligence/artificial-intelligence-co-founder-head-of-growth-6948293",
+      "snippet": "全远程岗位，招募AI Co-Founder兼Head of Growth，驱动AI产品与业务扩张。",
+      "raw_snippet": "EWOR GmbH is hiring a remote Artificial Intelligence Co-Founder / Head of Growth. Check it out and browse more remote jobs on remotive.com!",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "融合情感智能与人工智能以取得领先",
+      "link": "https://www.entrepreneur.com/entrepreneurs/how-to-combine-emotional-and-artificial-intelligence-to-outpace-the-competition",
+      "snippet": "探讨如何将EQ与AI结合，提升决策、领导力与职场竞争优势。",
+      "raw_snippet": "# How to Combine Emotional and Artificial Intelligence to Outpace the Competition\n## Key Takeaways\nWith artificial intelligence at the center of so many professional conversations, it’s tempting to think that the future belongs to businesses that can best leverage AI to create superior products, then use AI to sell those products. After all, AI is really good at both — and getting even better with every advance in its capabilities. [...] \n## Don’t start your business strategy with AI\nIt’s all too easy, and can seem fruitful, to start your business endeavors with AI. Whether you’re doing basic research on an issue, looking to create a memo or a presentation or figuring out how to deliver your pitch, AI typically has useful insights and can produce solid, even polished products. [...] \n## Bring AI in throughout your processes\nAs long as you give AI sufficient direction and can sift through the content it produces, it’ll enhance every business product. You can either use AI to create parallel content and then compare and augment your final product, or ask AI for input on what you’ve created, or both.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "EWOR GmbH招聘AI联合创始人/销售负责人（全远程）",
+      "link": "https://eworgmbh.recruitee.com/o/artificial-intelligence-co-founder-head-of-sales-100-remote-mfd-12",
+      "snippet": "招募全远程AI Co-Founder兼Head of Sales，负责AI产品商业化与客户增长。",
+      "raw_snippet": "... Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d). Hybrid. Kampala, Central, Uganda. Join us and build a €1B+ company with us!",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "ServiceNow招聘AI Workflow Factory出站产品管理高级总监",
+      "link": "https://careers.servicenow.com/jobs/jbr0005090/sr-director-outbound-product-management-ai-workflow-factory",
+      "snippet": "工作地点Santa Clara，主导ServiceNow AI Workflow Factory的Outbound Product Management战略。",
+      "raw_snippet": "# About us\nIt all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone—freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the Super Intelligence Control Tower for business reinvention. [...] \n# The role\nThe team\n\nThe AI Workflow Factory Outbound team helps customers, partners, and our field get real value from the ServiceNow AI Platform, the foundation behind every ServiceNow solution. We turn product capabilities into adoption at scale through launch readiness, enablement, early access programs, and the customer insight that shapes what we build next. [...] \n- Team leadership: Lead, hire, and develop a global team of Outbound Product Managers across levels. Build a culture of accountability, curiosity, and customer obsession, and grow the next generation of outbound leaders.\n- Go to market and launch: Partner with Inbound Product, Product Marketing, and Sales leadership to define positioning, packaging input, launch plans, and field readiness for every AI Workflow Factory release.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}

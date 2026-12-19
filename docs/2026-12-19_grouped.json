@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-19",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "这次又不同了，正如上次一样：历史对AI繁荣的启示",
+          "link": "https://www.troweprice.com/en/us/investment-institute/insights/what-history-tells-us-about-the-ai-boom",
+          "snippet": "回顾历次技术泡沫，探讨本轮AI boom与历史周期的相似之处及潜在风险。",
+          "index": 1
+        },
+        {
+          "title": "新兴企业与增长季度报告：AI交易动态",
+          "link": "https://www.lw.com/admin/upload/SiteAttachments/ECG-Quarterly-Report-Q3-2026-Tactical-Opportunities.pdf",
+          "snippet": "聚焦新兴企业季度表现，梳理AI deal活动、融资趋势与增长动向。",
+          "index": 2
+        },
+        {
+          "title": "Sibill完成2560万欧元B轮融资",
+          "link": "https://www.sesamers.com/job/private-equity-intelligence-lenders-analyst-at-gain",
+          "snippet": "Sesamers报道，AI财务平台Sibill获€25.6M Series B融资，持续扩展业务。",
+          "index": 3
+        },
+        {
+          "title": "One Stop Systems以3200万美元收购Novi Space进军太空",
+          "link": "https://www.procopio.com/resource/oss-acquires-novi-space",
+          "snippet": "AI创新企业One Stop Systems收购Novi Space，拓展太空计算与边缘AI业务。",
+          "index": 4
+        },
+        {
+          "title": "AI firms' FX borrowing - IDEAS/RePEc",
+          "link": "https://ideas.repec.org/p/bis/bisblt/142.html",
+          "snippet": "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "EWOR GmbH招聘AI联合创始人",
+          "link": "https://remoteli.io/jobs/artificial-intelligence-co-founder-head-of-sales-100-remote-mfd-ewor-gmbh",
+          "snippet": "EWOR GmbH通过Remoteli远程招聘AI Co-Founder，推动AI创业项目落地。",
+          "index": 6
+        },
+        {
+          "title": "EWOR GmbH招聘AI联合创始人/增长负责人",
+          "link": "https://remotive.com/remote/jobs/artificial-intelligence/artificial-intelligence-co-founder-head-of-growth-6948293",
+          "snippet": "全远程岗位，招募AI Co-Founder兼Head of Growth，驱动AI产品与业务扩张。",
+          "index": 7
+        },
+        {
+          "title": "融合情感智能与人工智能以取得领先",
+          "link": "https://www.entrepreneur.com/entrepreneurs/how-to-combine-emotional-and-artificial-intelligence-to-outpace-the-competition",
+          "snippet": "探讨如何将EQ与AI结合，提升决策、领导力与职场竞争优势。",
+          "index": 8
+        },
+        {
+          "title": "EWOR GmbH招聘AI联合创始人/销售负责人（全远程）",
+          "link": "https://eworgmbh.recruitee.com/o/artificial-intelligence-co-founder-head-of-sales-100-remote-mfd-12",
+          "snippet": "招募全远程AI Co-Founder兼Head of Sales，负责AI产品商业化与客户增长。",
+          "index": 9
+        },
+        {
+          "title": "ServiceNow招聘AI Workflow Factory出站产品管理高级总监",
+          "link": "https://careers.servicenow.com/jobs/jbr0005090/sr-director-outbound-product-management-ai-workflow-factory",
+          "snippet": "工作地点Santa Clara，主导ServiceNow AI Workflow Factory的Outbound Product Management战略。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

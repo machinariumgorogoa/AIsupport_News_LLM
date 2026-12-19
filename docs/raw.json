@@ -1,278 +1,270 @@
 {
-  "date": "2026-12-18",
-  "count": 33,
+  "date": "2026-12-19",
+  "count": 32,
   "items": [
     {
-      "title": "WSJ Live Coverage Archive",
-      "link": "https://www.wsj.com/livecoverage",
-      "snippet": "Advertisement\n\nTech-heavy Nasdaq partially reverses losses from the past two day...",
-      "raw_snippet": "Advertisement\n\nTech-heavy Nasdaq partially reverses losses from the past two days\n\nWholesale price pressures ease, but investors worry inflation's still too hot for the Fed's liking\n\nDow falls nearly 500 points; Oracle stock moves higher afterhours\n\nOil slumps on weak demand\n\nDow drops more than 1,500 points after November inflation report, AI financing woes add to worries\n\nStocks pare losses as investors turn focus to central bank's plans for 2027 [...] The legendary investor had largely stepped away from his official roles at Berkshire Hathaway.\n\nNvidia stock rises as Jensen Huang briefs lawmakers behind closed doors\n\nNasdaq climbs after last week's rally, Anthropic shares jump\n\nNasdaq tumbles; Nvidia and Micron slump\n\nAnthropic drops sharply, sinking below its IPO price\n\nNasdaq rebounds 6.5% after Friday’s bloodbath\n\nNasdaq tumbles 5.3%; Claude maker gives up most of its day-one gains after failing to soothe AI jitters [...] Claude maker’s shares rise 17% after largest IPO on record\n\nChip giant's stock slips 2.9% as worries about the AI trade continue to haunt the market.\n\nShares of the chip giant are down 10% since Jensen Huang stepped down as CEO\n\nU.S. moves to crack down on overseas players accessing advanced AI chips remotely; bitcoin under pressure\n\nAI trade faces major tests next week with chip giant's earnings and Anthropic's IPO\n\nInvestors weigh how much Nvidia (and the AI trade) is worth without Huang",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Anthropic 170亿美元芯片交易成形",
-      "link": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
-      "snippet": "Anthropic洽谈借款170亿美元，用于采购AI芯片，推动算力扩张。",
-      "raw_snippet": "Anthropic is in talks to borrow $17 billion from a group of Wall Street lenders to buy more Nvidia chips, a sign that the AI financing market has slowed but not stopped.\n\nThe deal, first reported by Bloomberg and confirmed by Semafor, is being led by Blackstone, Apollo, and Goldman Sachs, and is the first to come from a consortium of banks and asset managers assembled earlier this year by Nvidia (before its CEO ouster and subsequent return). [...] The $500 billion financing framework is an effort to shift the huge cost of the AI buildout from the stretched balance sheets of big tech companies to Wall Street, though it coincided almost perfectly with the top of the AI market. [...] Nvidia would essentially backstop 25% of the deal by promising to support the future value of the chips, a person familiar with the matter said. That arrangement gets lenders more comfortable putting their money behind junk-rated borrowers like Anthropic. These “credit enhancement” setups have greased the wheels of the AI debt machine: In a similar deal over the summer, Broadcom agreed to lend Anthropic up to $42 billion to buy Google chips, partly by lending its credit rating.",
+      "title": "这次又不同了，正如上次一样：历史对AI繁荣的启示",
+      "link": "https://www.troweprice.com/en/us/investment-institute/insights/what-history-tells-us-about-the-ai-boom",
+      "snippet": "回顾历次技术泡沫，探讨本轮AI boom与历史周期的相似之处及潜在风险。",
+      "raw_snippet": "# This time it’s different, just like the last time: What history tells us about the AI boom\n## The scale of the bet\nWe live in an era when companies can command trillion‑dollar market capitalizations. Anthropic, which listed in November at a valuation above USD 1 trillion,1 is the latest example. OpenAI may be next. Even after adjusting for inflation, the combined value at listing of all U.S. venture‑backed companies that went public during the dot‑com era of 1995–2000 was less than Anthropic’s value at its initial public offering (IPO).2 [...] \n## An earnings bubble?\nBCA Research’s Peter Berezin (May 2026) adds a useful twist: The AI boom is better understood as an earnings bubble than a valuation bubble. Bubbles usually announce themselves in valuations, as they did in extremis in the dot‑com era, but a run‑up in earnings can hide one just as well. The surge in tech profits has pushed S&P 500 margins to record highs (Figure 4). [...] \n## What this means for investors\n### In the age of AI, better questions are the new investment edge\nWhat the world’s best forecasters can teach investors about judgment and uncertainty.\n\nBy Justin Thomson\n\n1 Reuters, Anthropic valued at $1.5 trillion as IPO raises record $81 billion.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 1
     },
     {
-      "title": "参议员拟加大对NIST AI中心资助并强化其职能",
-      "link": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/senators-eye-more-funding-stronger-role-for-nist-ai-center",
-      "snippet": "美国参议员计划增加NIST AI中心资金，并提升其在AI标准制定中的作用。",
-      "raw_snippet": "#### USDA reorganizes acquisition shop to meet FAR overhaul, offset staff cuts\n\nContracting\n\nRead more\n\nCAISSI has tripled its testing capacity over the past year, but lawmakers are eying more funding and a stronger role for the NIST center in managing AI risks.\n\nLawmakers are previewing plans in the next Congress to increase the resources and potentially the mandate of a National Institute of Standards and Technology unit responsible for testing advanced artificial intelligence models. [...] House lawmakers earlier this year also introduced a bipartisan proposal earlier this year to codify CAISSI into law and to increase its funding to as much as $100 million per year. In a letter submitted for Thursday’s hearing, OpenAI said company officials “strongly support the work of CAISSI, additional funding for CAISSI, and legislation to permanently authorize CAISSI.” [...] “We do the evaluations and we send our evaluations to all the key agencies that are named in presidential EOs and so they can take the decisions,” he said. “We’re not a decision-making body. We just do the best measurement science possible and send it forward.”\n\nSen. Chris Coons (D-Del.) argued the AI industry has been allowed to self-regulate for too long.",
+      "title": "新兴企业与增长季度报告：AI交易动态",
+      "link": "https://www.lw.com/admin/upload/SiteAttachments/ECG-Quarterly-Report-Q3-2026-Tactical-Opportunities.pdf",
+      "snippet": "聚焦新兴企业季度表现，梳理AI deal活动、融资趋势与增长动向。",
+      "raw_snippet": "# Emerging Companies & Growth Quarterly Report\n## AI Deal Activity\n#### AI captured record shares of global VC value and deal count in 2026.\n\nAI deal value nearly doubled from 2025, capturing most of global VC funding. AI deal count is on pace with 2025 as its share rose to a record. Global AI VC Deal Value Global AI VC Deal Count Deal Value ($B) Share of Deal Value Deal Count Share of Deal Count $600B 80% 16,000 40%\n\n$500B 60% 12,000 30% $400B\n\n$300B 40% 8,000 20%\n\n$200B 20% 4,000 10% $100B\n\n$0B 0% 0% YTD YTD [...] \n\n## Defense Tech Deal Activity\n\n#### Defense tech set records in both funding and exits through Q3 2026.\n\nDefense tech funding surpassed full-year 2025 on fewer, larger rounds. Q2’s mega-listing drove record exits as listings gained share of exit count. Global Defense Tech VC Deal Activity Global Defense Tech VC Exit Value by Type Deal Value ($B) Deal Count Public Listing Acquisition / Buyout $70B 1,250 $1,790B\n\n$60B 1,000 $40B $50B\n\n750 $40B $30B\n\n$30B 500 $20B\n\n$20B [...] \n## Cybersecurity Deal Activity\nWith an integrated BAND Artificial Intelligence, Technology global platform spanning key venture and growth capital hubs, we guide(Nationwide, California, and Massachusetts) clients through every stage of their lifecycle — from formation and early-Chambers USA 1 stage financings to IPOs and beyond.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 2
     },
     {
-      "title": "XAIX Stock Price | Xtrackers Artificial Intelligence and Big Data UCI ETF - Investing.com",
-      "link": "https://www.investing.com/etfs/xtrackers-ai-and-big-data-ucits",
-      "snippet": "Strong Buy\n|  |  | Upside |  |  |  |\n| --- | --- | --- | --- | --- | --- |\n| MSF...",
-      "raw_snippet": "Strong Buy\n|  |  | Upside |  |  |  |\n| --- | --- | --- | --- | --- | --- |\n| MSFT | 6.30% |  | 438.10 | +3.74% | 1,082,407 |\n| AAPL | 5.90% |  | 327.04 | +0.14% | 1,395,346 |\n| WMT | 5.54% |  | 119.05 | -0.32% | 3,564,893 |\n| META | 5.43% |  | 698.97 | +3.11% | 716,788 |\n| AMZN | 5.24% |  | 258.03 | +3.09% | 1,694,056 | [...] \n| GOOGL | 3.99% |  | 276.44 | +3.92% | 1,129,797 |\n| PLTR | 3.77% |  | 189.36 | +3.50% | 1,873,385 |\n| NVDA | 3.68% |  | 133.46 | +8.25% | 2,017,887 |\n| CSCO | 3.61% |  | 124.18 | +3.36% | 3,081,346 |\n| AMD | 3.55% |  | 486.58 | +7.07% | 695,036 | [...] \nIt is prohibited to use, store, reproduce, display, modify, transmit or distribute the data contained in this website without the explicit prior written permission of Fusion Media and/or the data provider. All intellectual property rights are reserved by the providers and/or the exchange providing the data contained in this website.  \nFusion Media may be compensated by the advertisers that appear on the website, based on your interaction with the advertisements or advertisers.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "AI新闻排行榜：OpenAI Astra 6.3能否无所不能",
-      "link": "https://aiweekly.co",
-      "snippet": "第548期AI新闻聚焦OpenAI Astra 6.3的能力边界与行业热点动态。",
-      "raw_snippet": "# AI News\n## #548 Can OpenAI's Astra 6.3 do everything? People are trying\n2026-12-15\n\n### Previous Issues\n\n#547 Point-and-click hacking is here: what free AI tools can and can't do#546 Anthropic's AI tried to hide its reasoning in a made-up language#545 Eric Schmidt on AI that improves AI: \"I can't keep up with it\"AI labs hold unpublished crypto \"bombshells,\" a top theorist saysAll 662 issues →\n\n### Live Alerts\n\n34Tsinghua uses GPT-6.3 for first subexponential elliptic-curve attackALERT\n\nfinancefeeds.com · 3h ago [...] 27China's cloud giants push to shrink Samsung, SK Hynix memory deals\n\ntheinformation.com · 1h ago\n\n28EU fines TikTok €1.91B for addictive design under DSAALERT\n\ndigital-strategy.ec.europa.eu · 3h ago\n\n26Senate Banking wants Nvidia chair Jones and three directors to testify\n\ninvesting.com · 1h ago\n\n26Music labels appeal India's fair-dealing win for OpenAI\n\nstratnewsglobal.com · 3h ago\n\nAll live stories → [...] \n## AI News Today\nEx-OpenAI and Anthropic staff swear safety got sidelined pre-launch\n\ntechcrunch.com · 7h ago\n\nOpus 5.5 flags Huawei Atlas local-model query and downgrades to Opus 5\n\nnews.ycombinator.com · 1h ago\n\nAt least 16 Americans wrongfully arrested on AI facial recognition errors\n\nwsj.com · 1h ago\n\nNYT: Nvidia's yearslong campaign targeted think tanks to dilute chip rules\n\nnytimes.com · 3h ago\n\nOpenAI's $20B round stalls as investors chase Anthropic instead\n\nfortune.com · 5h ago",
+      "title": "Sibill完成2560万欧元B轮融资",
+      "link": "https://www.sesamers.com/job/private-equity-intelligence-lenders-analyst-at-gain",
+      "snippet": "Sesamers报道，AI财务平台Sibill获€25.6M Series B融资，持续扩展业务。",
+      "raw_snippet": "Funding. All Funding → Latest Sibill raises €25.6M Series B to bring AI to Italy's accountants Yonder raises £38.6M to take its rewards card",
       "is_chinese": false,
       "source_type": "funding",
       "index": 3
     },
     {
-      "title": "荷兰监管机构警告AI辅助网络攻击激增",
-      "link": "https://www.thenews.com.pk/latest/1428026-dutch-watchdog-warns-of-surge-in-ai-assisted-cyberattacks",
-      "snippet": "荷兰监管机构警示，AI工具正被广泛用于发动网络攻击，安全威胁持续上升。",
-      "raw_snippet": "# Dutch watchdog warns of surge in AI-assisted cyberattacks\n- Nvidia faces fresh Senate pressure over China chip exports: What to know Nvidia faces fresh Senate pressure over China chip exports: What to know\n- Google to add important Magic Capture warning to Pixel 11 phones Google to add important Magic Capture warning to Pixel 11 phones\n- Canadian researchers uncover Israeli-made spyware targeting WeChat users  Canadian researchers uncover Israeli-made spyware targeting WeChat users [...] \nMake us preferred on Google\n- Is T-Mobile still down? Users report service restoration following hours of outage  Is T-Mobile still down? Users report service restoration following hours of outage\n- France makes fresh push to keep under-15s off social media France makes fresh push to keep under-15s off social media\n- SpaceX clears major hurdle for Elon Musk's share gift to American kids SpaceX clears major hurdle for Elon Musk's share gift to American kids [...] \n- Google pays $1B FTC settlement, offers schools AI-free search  Google pays $1B FTC settlement, offers schools AI-free search\n- Italy bans social media for under-13s in global youth crackdown Italy bans social media for under-13s in global youth crackdown\n- Anthropic seeks $17 billion in funding to purchase Nvidia chips Anthropic seeks $17 billion in funding to purchase Nvidia chips",
+      "title": "One Stop Systems以3200万美元收购Novi Space进军太空",
+      "link": "https://www.procopio.com/resource/oss-acquires-novi-space",
+      "snippet": "AI创新企业One Stop Systems收购Novi Space，拓展太空计算与边缘AI业务。",
+      "raw_snippet": "# AI Innovator One Stop Systems Expands Into Space With $32-Million Acquisition of Novi Space\nAI Innovator One Stop Systems Expands Into Space With $32-Million Acquisition of Novi Space\n\nLongtime Procopio client and enterprise computing innovator One Stop Systems (Nasdaq: OSS) has acquired Novi Space, Inc., a developer of advanced computing technologies for space missions, for approximately $32 million in cash and stock, subject to purchase price adjustments and a three-year earnout. [...] The acquisition extends the Escondido, California-based company’s high-performance computing capabilities into the rapidly growing space-based computing market, including AI-enabled satellite systems and on-orbit data processing. [...] Procopio Managing Partner Dennis Doucette led the legal team representing OSS in the acquisition, with support from Helen Goldstein, Jennifer Trowbridge, Kelsey Tidgewell, Gabriela Turner, Eric Swenson, John Miles and Jennifer Kay. The transaction involved complex securities, tax and regulatory matters. Dennis has represented OSS since its initial public offering in 2017, including in its 2018 acquisition and subsequent $22.4-million sale of German subsidiary Bressner Technology GmbH.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 4
     },
     {
-      "title": "Acquisition of Interpretation Support Tender, ID 153495259",
-      "link": "https://www.canadatenders.com/tender/acquisition-interpretation-support-tools-using-artificial-intelligence-ai-radiology-92626db.php",
-      "snippet": "# Acquisition of Interpretation Support Tools Using Artificial Tender\nNotice for...",
-      "raw_snippet": "# Acquisition of Interpretation Support Tools Using Artificial Tender\nNotice for Acquisition of Interpretation Support Tools Using Artificial Intelligence (Ai) in Radiology in Canada. The reference ID of the tender is 153495259 and it is closing on 18 Dec 2026.\n\n1d 23h 39m 22s\n\n18 Dec 2026\n\nCanada\n\n153495259\n\n## Tender overview\n\nAcquisition of Interpretation Support Tools Using Artificial Intelligence (Ai) in Radiology [...] ACQUISITION D’OUTIL D’AIDE À L’INTERPRÉTATION PAR INTELLIGENCE ARTIFICIELLE (IA) EN RADIOLOGIE\n\nRefer Document\n\nGoods\n\nGovernment\n\nCountry\n\nCanada\n\nCAT Ref No\n\n153495259\n\nPublished\n\n05 Dec 2026\n\nDeadline\n\n18 Dec 2026\n\nNotice type\n\nTender\n\nSector\n\nComputer Hardware and Software Services\n\nSub-sector\n\nIT services: consulting, software development, Internet and support\n\nFinancier\n\nSelf Financed\n\nCompetition\n\nICB\n\nDocument fees\n\nRefer Document\n\nDocument ref. no.\n\nLogin to view\n\nDocuments [...] \n\n1 file View documents\n\nCPV classification72200000 - Software programming and consultancy services\n\n## Purchaser's details\n\n## Description\n\n## Documents\n\nAcquisition of Interpretation Support Tools Using Artificial Intelligence (Ai) in Radiology - Canada Tender\n\nThe HEALTH QUEBEC OUTAOUAIS, a Government sector organization in Canada, has announced a new tender for Acquisition of Interpretation Support Tools Using Artificial Intelligence (Ai) in Radiology.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Securing the Expanding Reach of AI Agents - Palo Alto Networks Blog",
-      "link": "https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-clutch-security",
-      "snippet": "# What This Will Mean for Enterprises\nannouncement of the proposed acquisition o...",
-      "raw_snippet": "# What This Will Mean for Enterprises\nannouncement of the proposed acquisition on the parties’ commercial relationships and workforce; the ability to satisfy the conditions to the closing of the acquisition; the ability to consummate the proposed acquisition on a timely basis or at all; significant and/or unanticipated difficulties, liabilities or expenditures relating to proposed transaction, risks related to disruption of management time from ongoing business operations due to the proposed acquisition and the ongoing integration [...] of other recent acquisitions; our ability to effectively operate Clutch Security’s operations and business following the closing, integrate Clutch Security’s business and products into our products following the closing, and realize the anticipated synergies in the transaction in a timely manner or at all; changes in the fair value of our contingent consideration liability associated with acquisitions or the fair value of our convertible senior notes and capped call [...] and integrate other companies, products, or technologies in a successful manner; our debt repayment obligations; and our share repurchase program, which may not be fully consummated or enhance shareholder value, and any share repurchases which could affect the price of our common stock.\n\nAdditional risks and uncertainties that could affect our financial",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "UK’s Burnham announces plan to replace House of Lords with elected senate | Politics News | Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
-      "snippet": "# UK’s Burnham announces plan to replace House of Lords with elected senate\nThe ...",
-      "raw_snippet": "# UK’s Burnham announces plan to replace House of Lords with elected senate\nThe United Kingdom’s Prime Minister Andy Burnham has laid out plans to abolish the country’s unelected upper chamber, the House of Lords, under sweeping reforms aimed at “rewiring” the British state and redistributing power around the country.\n\nHe said the 700-year-old House of Lords would be replaced by an indirectly “elected Senate of the Nations and Regions” after the country’s next election, which must be held by 2029.\n\n## Recommended Stories\n\nlist of 3 items [...] \n- list 1 of 3UK far-right activist Tommy Robinson handed suspended 12-month prison term\n- list 2 of 3BBC to be funded by 150-pound fee for all UK households\n- list 3 of 3Blair knew war on Taliban likely unlawful after 9/11: Official UK papers [...] \nThe undemocratic appointment process has angered parts of the British public, who see the chamber as a relic of a bygone era.\n\nThe prime minister’s 10-year plan, titled “Hope for Britain”, also aims to reindustrialise the economy, build more social housing, provide better care for the elderly, decentralise power, get closer to the European Union, and harness artificial intelligence (AI).",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "SEC.gov | Division of Investment Management Staff No-Action and Interpretive Letters",
-      "link": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters",
-      "snippet": "SEC homepageImage 4: U.S. Securities and Exchange CommissionImage 5: U.S. Securi...",
-      "raw_snippet": "SEC homepageImage 4: U.S. Securities and Exchange CommissionImage 5: U.S. Securities and Exchange Commission\n\n Menu \n\nImage 6: U.S. Securities and Exchange Commission\n\n Close \n\nSearch SEC.gov & EDGAR Search\n*   Search Filings [...] \n\n# Search Filings\n    *   Full Text Search\n    *   Latest Filings\n    *   Mutual Fund Search\n    *   Variable Insurance Products Search\n    *   SIC Codes\n    *   CIK Lookup\n    *   Public Dissemination Service (PDS)\n    *   Search Assistance\n*   Submit Filings\n### Submit Filings\n    *   EDGAR Filer Management Portal\n    *   EDGAR Filing Portal\n    *   Online Forms Management Portal\n    *   EDGAR Next\n    *   Forms Index\n    *   Filer Support & Resources\n*   Data & Research [...] \n# Data & Research\n*   Featured Topics",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Andy Burnham’s UK 10-Year Plan: From Pushing AI to Ending 700 Years of Lords - Bloomberg",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/from-pushing-ai-to-ending-700-years-of-lords-burnham-s-uk-plan",
-      "snippet": "UK\n\n# From Pushing AI to Ending 700 Years of Lords: Burnham’s UK Plan\n\n## Takeaw...",
-      "raw_snippet": "UK\n\n# From Pushing AI to Ending 700 Years of Lords: Burnham’s UK Plan\n\n## Takeaways by Bloomberg AI\n\nUK Prime Minister Andy Burnhamleft it to parliament’s last sitting day of the year to articulate his vision for the next ten.\n\nAnnouncing the plan he’s titled Hope for Britain, the premier vowed to reshape Britain “from top to bottom,” fleshing out his ideas for a more activist state on issues like electoral reform, housing and artificial intelligence.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Talent Acquisition Partner (Temporary) - Iterative Health",
-      "link": "https://www.welcometothejungle.com/en/companies/iterative-health/jobs/talent-acquisition-partner-temporary_new-york_bd3g2b4t",
-      "snippet": "Iterative Health - formerly known as Iterative Scopes, develops AI-driven precision medicine technology for gastroenterologists, applying computer vision to the",
-      "raw_snippet": "Iterative Health - formerly known as Iterative Scopes, develops AI-driven precision medicine technology for gastroenterologists, applying computer vision to the",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "美商务部长Lutnick就Nvidia对华芯片出口作证",
-      "link": "https://www.bbc.com/news/live/cw808zkp1p8yt",
-      "snippet": "美国商务部长Lutnick在国会就Nvidia对华AI芯片出口限制作证，凸显科技博弈。",
-      "raw_snippet": "# Suspected Chinese spy who had affair with Nvidia boss could be indicted soon, US commerce secretary says\n## Summary\n*   The US commerce secretary says Alice Huang, the suspected Chinese spy who had an affair with Nvidia's boss, could be indicted \"very soon\"\n*   Howard Lutnick mentions the former Megaspeed boss while facing questions from US senators about AI chip maker Nvidia's business activities - watch live above\n*   However, it's not clear where Alice Huang is currently located [...] \n*   This comes after senators questioned Nvidia boss Jensen Huang concerning the possible diversion of US tech to China\n*   _Why does this hearing matter? Some of the most valuable US chips used in AI tech were smuggled to China and Lutnick's department is responsible for enforcing the rules -_read more from our correspondent\nAdvertisement\n\nPrevious Next, 2 to 3 of 7 [...] Previous Next, 2 to 3 of 7\n*   0:22 GOP senator: 'We're not going to stop on this investigation' 00:00:22, play video GOP senator: 'We're not going to stop on this investigation'Image 7: Mike Rounds speaks to reporters at Capitol Hill. \n*   0:33 Lutnick questioned about intellectual property leaks in 2025. 00:00:33, play video Lutnick questioned about intellectual property leaks in 2025Image 8: Howard Lutnick speaks into a mic. ",
+      "title": "AI firms' FX borrowing - IDEAS/RePEc",
+      "link": "https://ideas.repec.org/p/bis/bisblt/142.html",
+      "snippet": "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies",
+      "raw_snippet": "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies",
       "is_chinese": false,
       "source_type": "funding",
       "index": 5
     },
     {
-      "title": "Artificial intelligence in ophthalmology: a bibliometric analysis of current status, hot topics, and trends (2016-2025).",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43080569",
-      "snippet": "# Artificial intelligence in ophthalmology: a bibliometric analysis of current s...",
-      "raw_snippet": "# Artificial intelligence in ophthalmology: a bibliometric analysis of current status, hot topics, and trends (2016-2025).\n## Aim\nTo systematically analyze the current state of research, evolving trends, and future directions regarding the application of artificial intelligence (AI) in ophthalmology from 2016 to 2025, thereby providing a reference for researchers in this field. [...] \n## Results\nThe global annual publication volume showed a continuous upward trend, entering a period of stable growth after 2021. China ranked first globally with 1964 papers, followed by USA and India. University of London (204 papers), University College London (190 papers), and Sun Yat-sen University (190 papers) were the top three institutions by publication volume. [...] \n## Keywords\nartificial intelligence, deep learning, diabetic retinopathy, hotspot, ophthalmology, trends",
+      "title": "Advancing the measurement of investments in artificial intelligence | OECD",
+      "link": "https://www.oecd.org/en/publications/advancing-the-measurement-of-investments-in-artificial-intelligence_13e0da2f-en.html",
+      "snippet": "This working paper presents a methodology for estimating public and private arti...",
+      "raw_snippet": "This working paper presents a methodology for estimating public and private artificial intelligence (AI) investments in European Union (EU) Member States, focusing on assets and capabilities. It categorises investments into four groups: skills, research and development, data and equipment, and other intellectual property products. [...] The methodology also disaggregates investments in areas such as information and communication technologies, specialist remuneration, corporate training, software and databases, and telecommunications equipment. This work supports efforts to measure the evolving AI investment landscape in the EU.\n\n# Advancing the measurement of investments in artificial intelligence\n\nWorking paper\n\nShare\n\nFacebook Twitter LinkedIn [...] \n## Related publications\n- 18 December 20266 Pages\n-  17 December 202670 Pages\n- Policy paper17 December 202650 Pages\n- 16 December 202624 Pages\n- Policy brief\nConsiderations for reshaping practice and policy in higher education\n  \n  14 December 202614 Pages\n- Working paper\nEvidence from the new Global Economic Survey on AI\n  \n  11 December 202666 Pages\n- 11 December 202645 Pages\n-  9 December 2026186 Pages",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "The Future of Workforce Planning with AI Tickets, Thursday, December 17  •  4 PM - 5 PM UTC | Eventbrite",
-      "link": "https://www.eventbrite.com/e/the-future-of-workforce-planning-with-ai-tickets-1995072890722",
-      "snippet": "The Future of Workforce Planning with AI\n\n# The Future of Workforce Planning wit...",
-      "raw_snippet": "The Future of Workforce Planning with AI\n\n# The Future of Workforce Planning with AI\n\nLearn how AI and talent intelligence can help you make smarter workforce planning decisions before hiring begins.\n\nREGISTER VIA OUR WEBSITE: \n\nTraditional workforce planning was built around forecasting headcount, setting hiring targets, and filling open positions. But today's hiring landscape is far less predictable. [...] In this session, we'll explore how AI can support smarter workforce planning—from understanding talent markets and validating hiring strategies before opening a role to improving decision-making throughout the hiring process. Through practical examples, demonstrations of AI tools, and a real-world case study, you'll learn how to combine talent intelligence with AI to build workforce strategies based on data rather than assumptions.\n\nWhat we'll cover [...] What we'll cover\n- Where AI adds value throughout the hiring process—from market research and job design to sourcing, candidate engagement, interviews, and hiring analytics.  \n- Practical examples of AI tools that support better workforce planning and hiring decisions without replacing recruiters.  \n- A real-world case study showing how AI and talent intelligence can improve workforce planning and hiring outcomes.",
+      "title": "Alternative Data, AI and Women's Access to Credit | Women's World Banking",
+      "link": "https://www.womensworldbanking.org/insights/alternative-data-ai-women-credit-access",
+      "snippet": "Alternative data and artificial intelligence (AI) could help financial instituti...",
+      "raw_snippet": "Alternative data and artificial intelligence (AI) could help financial institutions recognize creditworthy women who have historically been overlooked. But these technologies also introduce risks. Without appropriate safeguards, they can reproduce existing inequalities or create new barriers to financing. [...] \n# What the research examines\n- Recognizing women’s financial activity. Alternative data, including digital payment and transaction records, may help lenders assess borrowers whose businesses are not fully represented in traditional credit records.\n- Identifying and addressing bias. AI systems can reproduce inequalities when the data used to develop them fail to reflect women’s circumstances, including differences in technology access, mobility, and financial behavior. [...] \n# Related resources\nFair Credit by Design: Making Alternative Data and AI Work for Women Borrowers was developed by Rebecca Runge, Victoria Johnson, Francesca Brown, and Aries Setiadi, with a foreword by Wendy Teleki, head of the Women Entrepreneurs Finance Initiative Secretariat.\n\nThis policy brief was developed with funding from the Swiss State Secretariat for Economic Affairs (SECO).",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Live trending GitHub repositories — daily momentum ranking | Trendshift",
-      "link": "https://trendshift.io",
-      "snippet": "无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽...",
-      "raw_snippet": "无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！\n\nfrom vibe coding to agentic engineering - practice makes claude perfect\n\nOpen-source, fast, native, keyboard-first file manager and Finder alternative for macOS\n\n115网盘脚本 | 超越所见\n\nOpen-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. [...] 🎬 Open-source Higgsfield & LibTV alternative — full-stack AI director studio to ship 1M-view & $100K short dramas at 1/10 cost. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Make one short drama, localize & monetize globally on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.\n\nSkills for Real Engineers. Straight from my .agents directory.\n\nFastest Enterprise AI Gateway for Routing, Governing, and Securing all your AI Traffic [...] 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.\n\nYour app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "title": "DNDi receives Google grant to harness AI technology to discover new drugs against river blindness | DNDi",
+      "link": "https://dndi.org/news/2026/dndi-receives-google-grant-to-harness-ai-technology-to-discover-new-drugs-against-river-blindness",
+      "snippet": "The non-profit medical research organization Drugs for Neglected Diseases initia...",
+      "raw_snippet": "The non-profit medical research organization Drugs for Neglected Diseases initiative (DNDi) has been awarded a grant of USD 265,000 in funding support from Google.org’s Research Activation Fund to use artificial intelligence (AI) to identify new potential treatments for river blindness, also known as onchocerciasis, a neglected tropical disease that affects millions of people, mainly in sub-Saharan Africa. [...] Over the next 9 to 12 months, DNDi researchers will use Google DeepMind’s Hypothesis Generation tool to identify targets on the adult Onchocerca volvulus parasitic worm that causes river blindness and investigate host-parasite interaction mechanisms that allow adult worms to survive in the human body for years. The objective is to identify molecules that could kill or sterilize both juvenile and adult worms for progression to laboratory testing. [...] The project also presents a significant opportunity to test whether AI can connect fragmented evidence from across river blindness research – including parasite biology, drug-target data, and host-parasite interactions – to accelerate drug discovery, including by repurposing existing medicines.\n\nCurrent treatments for river blindness rely largely on mass administration of the drug ivermectin, which has several limitations. Although it is effective against immature O.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "VC warns two well-funded fintech firms have suffered ‘company ending hacks’ | Fortune",
-      "link": "https://fortune.com/2026/12/17/vc-well-funded-fintech-firms-company-ending-hacks",
-      "snippet": "Ontop, however, has publicly announced only a $20 million Series A in 2021, and ...",
-      "raw_snippet": "Ontop, however, has publicly announced only a $20 million Series A in 2021, and its disclosed funding totals roughly $35 million, according to research platform PitchBook. But given that five years have elapsed since the Series A, and venture firms typically engage in multiple fundraising rounds, it is possible that Ontop has raised but not disclosed an additional round. [...] \n# A bad year for cyberattacks\nIn August, thieves stole roughly $116 million in Bitcoin from owners of Coldcard, a cold wallet that keeps the secret passcode to a person’s crypto offline. In September, hackers took more than $387 million from the exchange Bitget. The biggest heist came in October, when about $6.3 billion was drained from Binance, the world’s largest crypto exchange. North Korea, which blockchain analytics firm TRM Labs links to 83% of this year’s crypto theft, has been blamed for the latter two attacks. [...] breaks the traditional barrier between audience and newsroom. The show transforms\n\nFortune Daily\n\nFortune’s trusted reporting into actionable, conversational, and entertaining insights for an emerging class of business leaders.\n\nWatch here.",
+      "title": "Parallel | Web Search and Research APIs for AI Agents",
+      "link": "https://parallel.ai",
+      "snippet": "# Web search built for AI scale\n## Put the web to work across every industry\nWat...",
+      "raw_snippet": "# Web search built for AI scale\n## Put the web to work across every industry\nWatch the things your business runs on: portfolio companies, target accounts, competitor pricing, regulations. Get a structured alert the moment something material changes, so you only hear what matters to you.\n\nExample query: Find the latest funding rounds for AI infrastructure startups\n*   Answer with fresh facts, inside your product [...] \nDrop in a list or describe who you're looking for. Get back live, structured profiles: target accounts, investment candidates, vendors, or the long tail. Every field cited and confidence-scored, ready for your CRM or pipeline.\n\nExample query: Enrich these 50 accounts with headcount and funding\n\nImage 27Image 28Image 29Image 30Image 31Image 32Image 33Image 34Image 35Image 36Image 37 [...] \n## Designed to compose\nEXTRACT\n\nPull funding details from these 40 press releases\n\nMONITOR\n\nAlert me when any of them raises a new round\n\nDEEP RESEARCH\n\nBuild a cited brief on the most active investors\n\nWith Parallel, agents can find quick answers, watch the web for changes, enrich databases, and do deep research across the deepest corners of the web, all through a single API.\n\nAPI PlaygroundAPI Playground",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "NTUC Income AR 2017",
-      "link": "https://www.income.com.sg/annual-report/2017/files/assets/common/downloads/publication.pdf?uni=0021804e612d2bc16aba61cad6161f70",
-      "snippet": "# 2 0 1 7 ANNUAL REPORT Every Day Made Different CONTENTS\n1\n\nEvery Day Made Diff...",
-      "raw_snippet": "# 2 0 1 7 ANNUAL REPORT Every Day Made Different CONTENTS\n1\n\nEvery Day Made Different \n\n4\n\nDirectors’ Report \n\n11 \n\nBoard of Directors \n\n15 \n\nCorporate Governance \n\n28 \n\nAppointed Actuary’s Report \n\n29 \n\nStatement by Directors \n\n30 \n\nIndependent Auditors’ Report \n\n38 \n\nConsolidated Statement of Financial Position \n\n40 \n\nConsolidated Statement of Comprehensive Income \n\n44 \n\nConsolidated Statement of Changes in Equity \n\n46 \n\nConsolidated Statement of Cash Flows \n\n48 [...] \n\nNotes to the Financial Statements \n\n126 \n\nShareholding \n\n127 \n\nCorporate Information \n\n128 \n\nNotice of Annual General Meeting Every Day Made Different \n\nToday, as we become one of Singapore’s leading life, health and general insurance provider, we remain steadfast as a social enterprise. We stay focused on our founding mission to deliver insurance that is accessible and affordable to all. [...] \n# DIRECTORS’ REPORT\n> $32.9\n> 2017\n> $36.3\n> 2016\n> $91.8\n> 2017\n> $115.5 25.8% 14.3% 10.4% 2016 2017\n\nGeneral insurance Life & health insurance $3,093.4 $3,551.3 $320.6   \n\n> $3,871.9\n> $292.7\n> $3,386.1\n> 4NTUC INCOME INSURANCE CO-OPERATIVE LIMITED ANNUAL REPOR T 2017\n\nFOR THE FINANCIAL YEAR ENDED 31 DECEMBER 2017 \n\nSHAREHOLDERS \n\nThe Directors have proposed a dividend of 6.0% for the financial year ended 31 December 2017. \n\nOUR FINANCIAL STRENGTH AND CORPORATE GOVERNANCE",
+      "title": "Deals Delivering Deal Value Associate - PwC - Built In Charlotte",
+      "link": "https://builtincharlotte.com/job/deals-delivering-deal-value-associate/13793087",
+      "snippet": "Coordinates project milestones, maps processes and systems, contributes to change management, and prepares client reports using digital and AI-",
+      "raw_snippet": "Coordinates project milestones, maps processes and systems, contributes to change management, and prepares client reports using digital and AI-",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "University of Florida - Recent Jobs",
-      "link": "https://explore.jobs.ufl.edu/en-us/job/541640/overnight-access-services-assistant-library-assistant-3",
-      "snippet": "University of Florida\n\n# Careers at UF\n\nSearch\n\nSearch [...] \n## Search results\n| Position | Department | Location | Closes |\n| --- | --- | --- | --- |\nduring peak workload periods. | | | | [...] \n| [Benefits Specialis |",
-      "raw_snippet": "University of Florida\n\n# Careers at UF\n\nSearch\n\nSearch [...] \n## Search results\n| Position | Department | Location | Closes |\n| --- | --- | --- | --- |\nduring peak workload periods. | | | | [...] \n| [Benefits Specialis |",
+      "title": "Senate Appropriators Press for Increased AI Safety Funding",
+      "link": "https://legis1.com/news/super-intelligence-center-senate-appropriators",
+      "snippet": "# Why It Matters\nSenate appropriators questioned the acting head of the Center f...",
+      "raw_snippet": "# Why It Matters\nSenate appropriators questioned the acting head of the Center for Advancing Innovation and Standards for Super Intelligence on Dec. 17 about its funding, leadership and ability to evaluate increasingly advanced artificial intelligence systems. The center's funding remains flat under a continuing resolution, despite the Trump administration's request for $27 million in fiscal 2027. ​ [...] The Senate Appropriations Subcommittee on Commerce, Justice, Science, and Related Agencies held the hearing with one witness, Arvind Raman, under secretary of commerce for standards and technology and director of the National Institute of Standards and Technology (NIST). Sen. Jerry Moran (R-KS) chairs the subcommittee, and Sen. Chris Van Hollen (D-MD) is its ranking member. [...] \n# What Is the Center and What Does the Review Cover?\nPresident Donald Trump's Sept. 29 executive order, \"Inaugurating the Era of Super Intelligence,\" published in the Federal Register, directs federal agencies to use \"Super Intelligence\" in place of \"Artificial Intelligence\" in nonstatutory documents. The order addresses federal terminology rather than the center's specific operations.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "US House votes overwhelmingly to approve Chinese car ban - CNA",
-      "link": "https://www.channelnewsasia.com/business/us-house-votes-overwhelmingly-approve-chinese-car-ban-6723621",
-      "snippet": "# US House votes overwhelmingly to approve Chinese car ban\nUS House votes overwh...",
-      "raw_snippet": "# US House votes overwhelmingly to approve Chinese car ban\nUS House votes overwhelmingly to approve Chinese car ban\n\nImported vehicles are seen at a car dealership in Tianjin bonded zone, China January 2, 2019. Picture taken January 2, 2019. REUTERS/Yilei Sun [...] WASHINGTON, Dec 17 : The US House on Thursday overwhelmingly passed legislation that would ban Chinese cars until at least 2042 in the ‌United States, the most significant auto legislation in decades, and sent it to President Donald Trump for approval.",
+      "title": "Governing the Intersection of Artificial Intelligence and Quantum Computing: Applying Export Controls and Research and Innovation Security Measures",
+      "link": "https://www.sipri.org/publications/2026/other-publications/governing-intersection-artificial-intelligence-and-quantum-computing-applying-export-controls-and",
+      "snippet": "# Executive summary\nArtificial intelligence (AI) and quantum computing are emerg...",
+      "raw_snippet": "# Executive summary\nArtificial intelligence (AI) and quantum computing are emerging technologies with the potential to transform a wide range of scientific fields and economic activities. The impact of these technologies is likely to be accelerated by their intersection and convergence, which could drive rapid advances in both fields and the emergence of hybrid applications. [...] \n# 3.The application of export controls to artificial intelligence and quantum computing technology\n## National research and innovation security measures and their application to AI and quantum computing\nThese efforts focus on raising awareness about risks while leaving the final responsibility to decide on future international partnerships to research institutions and individual researchers.75 That said, some states have adopted legally binding measures, including due diligence requirements in funding mechanisms and the control of physical access to certain research labs. [...] times are required to, use to conduct research or innovation security risk assessments, the great majority feature both AI and quantum computing.81 For example, Canada regularly updates its sensitive technology research areas (STRA) list, which together with a list of named research organizations, is meant to clarify which research affiliations Canada considers to be at the highest risk.82 Canada will not provide federal funding to applications that ‘aim to advance’ key research areas in AI and",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Artificial Intelligence and the Future of Personalized Digital ...",
-      "link": "https://www.preprints.org/manuscript/202612.2133",
-      "snippet": "Artificial intelligence (AI) now mediates much of what people see, read, buy and...",
-      "raw_snippet": "Artificial intelligence (AI) now mediates much of what people see, read, buy and learn online, and personalization has become a default",
+      "title": "Making Your Campus AI Ready: How tech",
+      "link": "https://www.verizon.com/business/resources/executivebriefs/making-your-campus-ai-ready.pdf",
+      "snippet": "# Tcation.\n“It’s definitely a challenge for us, but we have been planning for it...",
+      "raw_snippet": "# Tcation.\n“It’s definitely a challenge for us, but we have been planning for it for a while,” Pendse says. “AI has ac- celerated the speed of investments we have made.” [...] Currently, the system’s data centers are university funded, but “in the future, we have to find co-funding opportunities with industry in order to afford the technology, to afford the purchase of it, and to afford the repurchase of it when it expires in five years, when it’s no longer useful,” Kellen says. “It’s an arms race with R1s.” [...] \n# Ccampus are nothing new in higher\n##### “One of the biggest things that most institutions overlook is\n\n##### whether or not AI is something that aligns morally or ethically\n\n##### with their goals and visions.”\n\ndecisions about the multimillion-dollar deals their institutions are striking with AI companies.",
       "is_chinese": false,
-      "source_type": "people"
+      "source_type": "funding"
     },
     {
-      "title": "3能否无所不能",
-      "link": "https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti",
-      "snippet": "第548期AI新闻聚焦OpenAI Astra 6.3的能力边界与行业热点动态。",
-      "raw_snippet": "Pasinetti, cofounder and CEO of Kira, an AI startup that runs teaching and learning for school districts, universities and national education ministries, has raised a $35 million Series B to sell schools his answer, Fortune can exclusively report: use AI to set exactly how hard the work is, student by student.\n\n“Learning has always required friction, or what educators call productive struggle,” Pasinetti told Fortune. [...] Andrew Ng, Kira’s founding board chair and the Google Brain cofounder who now runs the AI learning startup LearnVector, put it more bluntly onstage at Fortune’s Brainstorm AI conference last week: “AI chatbots are terrible for learning.” [...] \n# The plumbing of a school\nKira began as a research project Pasinetti started as an entrepreneur in residence at AI Fund during a summer break from Stanford’s joint MBA and computer science master’s program. He and Jagriti Agrawal cofounded the company in 2022, and it first sold schools a way to teach K-12 computer science.",
+      "title": "Webinar on AI-Powered Sales in Insurance",
+      "link": "https://www.insuranceinstituteofindia.com/documents/d/college-of-insurance/webinar-on-ai-powered-sales-in-insurance-19-12-2026",
+      "snippet": "# Webinar on AI-Powered Sales in Insurance\nBackground: Insurance sales is changi...",
+      "raw_snippet": "# Webinar on AI-Powered Sales in Insurance\nBackground: Insurance sales is changing quickly. Customers now research, compare and buy with the help of digital tools and AI assistants, and they expect personalised, timely and consistent advice. Artificial Intelligence (AI) and Generative AI (GenAI) give sales teams, agents and distributors practical ways to meet these expectations. They help teams work faster, reach the right prospects and have better conversations with customers. [...] \n- AI uses data to predict, score and recommend. GenAI uses large language models to create text, summaries and conversational responses. Together they support the whole sales lifecycle:\n- Smarter prospecting and lead prioritisation: AI can flag high-potential leads, renewals and customers at risk of lapsing, so that sales effort goes where it is most likely to pay off. [...] \nImportance of AI and Generative AI in the Sales Function:\n- Cross-sell and up-sell insights: AI can compare similar customer profiles and highlight coverage gaps and next-best actions.\n- Always-on customer support: Virtual assistants can answer product questions and help customers compare options at any time of day.\n- Coaching and consistency: GenAI can offer talking points, objection handling and real-time guidance, which helps maintain a consistent quality of sales conversations.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Showcase and Ideas Exchange About Bias in Health Care Artificial ...",
+      "link": "https://www.nih.gov/showcase-and-ideas-exchange-about-bias-health-care-artificial-intelligence-webinar",
+      "snippet": "Showcase and Ideas Exchange About Bias in Health Care Artificial Intelligence Webinar ... Grants & Funding · Data & Literature · Clinical · Health · Cancer · Rare",
+      "raw_snippet": "Showcase and Ideas Exchange About Bias in Health Care Artificial Intelligence Webinar ... Grants & Funding · Data & Literature · Clinical · Health · Cancer · Rare",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Exhibition: AI: Mind the Gap - Cambridge Office for Tourism",
+      "link": "https://cambridgeusa.org/event/exhibition-ai-mind-the-gap-2/2026-12-19",
+      "snippet": "Loading Events\n\n# Exhibition: AI: Mind the Gap\n\nExhibition: AI: Mind the Gap [.....",
+      "raw_snippet": "Loading Events\n\n# Exhibition: AI: Mind the Gap\n\nExhibition: AI: Mind the Gap [...] \n\n## December 19 @ 10:00 am - 5:00 pm\nThe irony of artificial intelligence is that it often reveals more about human intelligence than machines themselves. Researchers at MIT have been at the forefront of this evolving field. The work presented in this exhibition builds on the pioneering contributions of figures such as Claude Shannon and Seymour Papert, while highlighting contemporary research that spans computer science, mechanical engineering, neuroscience, and the social sciences. [...] With AI now embedded in everyday life, we are challenged to ask critical questions about its potential, its risks, and the boundaries between machine ability and human capability. Join us in shining light on the tremendous promise, unforeseen impacts, and everyday misconceptions of AI in this riveting, interactive exhibition.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Artificial Intelligence conference in December 2026",
+      "link": "https://conferenceinusa.com/artificial-intelligence/december-2026",
+      "snippet": "Attending a Artificial Intelligence conference in December 2026-2027 Securing yo...",
+      "raw_snippet": "Attending a Artificial Intelligence conference in December 2026-2027 Securing your pass for a Artificial Intelligence conference in December 2026-2027 provides an intense, deeply technical deep dive right when the industry needs it most. This specialised timeframe offers professionals a unique opportunity to submit research paper drafts detailing their latest operational milestones. The focused nature of these monthly events… [...] Securing your pass for a Artificial Intelligence conference in December 2026-2027 provides an intense, deeply technical deep dive right when the industry needs it most. This specialised timeframe offers professionals a unique opportunity to submit research paper drafts detailing their latest operational milestones. The focused nature of these monthly events creates phenomenal networking opportunities that are far more intimate and direct than those at massive, general conventions. [...] Joining this dedicated technical community helps you polish your current datasets, learn cutting-edge methodologies, and build lasting professional ties that stretch far into the future.\n\nThere are no upcoming conferences on this page at the moment — it may fill up again soon. In the meantime, explore these:\n\nGet curated alerts for upcoming events, paper deadlines, and early-bird registrations delivered straight to your inbox.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "EWOR GmbH招聘AI联合创始人",
+      "link": "https://remoteli.io/jobs/artificial-intelligence-co-founder-head-of-sales-100-remote-mfd-ewor-gmbh",
+      "snippet": "EWOR GmbH通过Remoteli远程招聘AI Co-Founder，推动AI创业项目落地。",
+      "raw_snippet": "EWOR GmbH is hiring an Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d). Open to candidates in Philippines.",
       "is_chinese": false,
       "source_type": "people",
       "index": 6
     },
     {
-      "title": "绿色地平线：AI卫星智能助力气候韧性农业与CAP透明管理",
-      "link": "https://futurium.ec.europa.eu/en/eu-mission-adaptation-community/resources/green-horizon-ai-powered-satellite-intelligence-climate-resilient-agriculture-and-transparent-cap",
-      "snippet": "PROTOS AI Agency利用卫星与AI技术，支持气候适应型农业及欧盟CAP透明管理。",
-      "raw_snippet": "At PROTOS AI Agency, a Greek artificial intelligence research and development company based in Thessaloniki, we developed Green Horizon, a multimodal AI system combining satellite intelligence, machine learning and agricultural data analysis. [...] \n# From research to public administration\nIn September 2025, the completed concept was submitted by Ioanna Markou, CEO of PROTOS AI Agency, to the Greek Ministry of Rural Development and Food. The source code and original concept were also deposited with a notary in Thessaloniki to document their development. [...] \n# Towards European research cooperation\nAuthor: Grigorios Tsinaforniotis  \nFounder & CEO, PROTOS AI Agency  \nRegistered European Commission Expert · EU AI Pact Signatory\n\nFurther information:\n\nGreen Horizon – AI-powered satellite intelligence for climate-resilient agriculture, vegetation monitoring and sustainable water resource management. Developed by PROTOS AI Agency, Thessaloniki, Greece.\n\nGreen Horizon – AI-powered satellite intelligence",
+      "title": "EWOR GmbH招聘AI联合创始人/增长负责人",
+      "link": "https://remotive.com/remote/jobs/artificial-intelligence/artificial-intelligence-co-founder-head-of-growth-6948293",
+      "snippet": "全远程岗位，招募AI Co-Founder兼Head of Growth，驱动AI产品与业务扩张。",
+      "raw_snippet": "EWOR GmbH is hiring a remote Artificial Intelligence Co-Founder / Head of Growth. Check it out and browse more remote jobs on remotive.com!",
       "is_chinese": false,
       "source_type": "people",
       "index": 7
     },
     {
-      "title": "Handle联合创始人Adam Stevens谈AI如何解决行业难题",
-      "link": "https://medium.com/authority-magazine/adam-stevens-of-handle-on-how-artificial-intelligence-can-solve-business-problems-bd11090ab775",
-      "snippet": "Adam Stevens介绍Handle AI代理如何帮助本地企业提升效率、解决实际业务问题。",
-      "raw_snippet": "Adam Stevens is the Co-Founder. Handle, the AI agent for local businesses that learns how a business operates, connects to existing tools, and",
+      "title": "融合情感智能与人工智能以取得领先",
+      "link": "https://www.entrepreneur.com/entrepreneurs/how-to-combine-emotional-and-artificial-intelligence-to-outpace-the-competition",
+      "snippet": "探讨如何将EQ与AI结合，提升决策、领导力与职场竞争优势。",
+      "raw_snippet": "# How to Combine Emotional and Artificial Intelligence to Outpace the Competition\n## Key Takeaways\nWith artificial intelligence at the center of so many professional conversations, it’s tempting to think that the future belongs to businesses that can best leverage AI to create superior products, then use AI to sell those products. After all, AI is really good at both — and getting even better with every advance in its capabilities. [...] \n## Don’t start your business strategy with AI\nIt’s all too easy, and can seem fruitful, to start your business endeavors with AI. Whether you’re doing basic research on an issue, looking to create a memo or a presentation or figuring out how to deliver your pitch, AI typically has useful insights and can produce solid, even polished products. [...] \n## Bring AI in throughout your processes\nAs long as you give AI sufficient direction and can sift through the content it produces, it’ll enhance every business product. You can either use AI to create parallel content and then compare and augment your final product, or ask AI for input on what you’ve created, or both.",
       "is_chinese": false,
       "source_type": "people",
       "index": 8
     },
     {
-      "title": "Rent the AI. Own the Decisions - CIO",
-      "link": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html",
-      "snippet": "Buy what everyone needs and build what makes you different. What has changed is ...",
-      "raw_snippet": "Buy what everyone needs and build what makes you different. What has changed is that AI has blurred the line between the two. Nearly every",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Parallel推出面向AI Agent的网络搜索与研究API",
-      "link": "https://parallel.ai",
-      "snippet": "Parallel为AI Agent提供可规模化网络搜索与研究API，助力构建更精准答案。",
-      "raw_snippet": "# Web search built for AI scale\n## Better answers start with better web search\nYour agent\nThe company closed a $40M Series B last week and has been hiring aggressively in enterprise sales since, a signal they're moving upmarket. The lead contact joined as VP of Product in January, previously led product at a direct competitor, and published a piece last week flagging retrieval quality as their biggest infrastructure gap.\n\nHigh confidence [...] \n## Pioneers of the agentic web are building with Parallel\n> “You cannot make mistakes in financial services. With Parallel, our banking customers run agents that complete complex KYB checks in minutes, not hours.”\n> \n> Maik Taro Wehmeyer, Co-Founder & CEO, Taktile [...] Image 100: Notion\n\n> ”Parallel provided us with a big upgrade in speed and index coverage. Combined with a 5x improvement in cost efficiency, it was an easy decision to build our agents with them.”\n> \n> Vikas Velagapudi  \n> Founder, Convoke\n\nImage 101: Convoke\n\n> ”You cannot make mistakes in financial services. With Parallel, our banking customers run agents that complete complex KYB checks in minutes, not hours.”\n> \n> Maik Taro Wehmeyer  \n> Co-Founder & CEO, Taktile\n\nImage 102: Taktile",
+      "title": "EWOR GmbH招聘AI联合创始人/销售负责人（全远程）",
+      "link": "https://eworgmbh.recruitee.com/o/artificial-intelligence-co-founder-head-of-sales-100-remote-mfd-12",
+      "snippet": "招募全远程AI Co-Founder兼Head of Sales，负责AI产品商业化与客户增长。",
+      "raw_snippet": "... Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d). Hybrid. Kampala, Central, Uganda. Join us and build a €1B+ company with us!",
       "is_chinese": false,
       "source_type": "people",
       "index": 9
     },
     {
-      "title": "Artificial Intelligence | Ingram Micro",
-      "link": "https://www.ingrammicro.com/en-us/solutions/ai",
-      "snippet": "# Actual intelligence\nIngram Micro helps partners find where AI fits, build what...",
-      "raw_snippet": "# Actual intelligence\nIngram Micro helps partners find where AI fits, build what’s next and turn opportunity into repeatable, profitable growth.\n\nGet started\n\n###### Making sense of AI\n\n## Start with the basics\n\nAI can help tackle repetitive routines, untangle complicated ideas and extend what businesses already do. The next step is knowing which kind of AI can help you get there.Basics Generative AI\n\nWhat it includes:\n- Large language models (LLMs)\n- Diffusion models\n- Multimodal models [...] \n## How does Ingram Micro use AI?\nAI is built for pattern recognition. It can produce some incredible results for your business that humans wouldn’t naturally think of, or take a long time to discover. And that benefit is absolutely worth focusing on, too.\n\nHere are the main things you need to keep in mind when finding the right AI tool: [...] \n### Do you know the difference between them?\nAlexa, Gemini and Bixby are all examples of AI assistants living in your personal devices. They respond to your requests or questions by either pulling information from your phone or from the internet. ChatGPT, Grok, Claude, Gemini and Copilot are also AI assistants on the internet or in your business environment. They only do what you tell them to do. This is the important distinction to remember.\n\nAI agents",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Snowflake CEO谈AI行业洗牌与GAAP盈利之路",
-      "link": "https://www.barrons.com/podcasts/at-barrons/snowflake-ceo-on-the-ai-shakeout-path-to-gaap-profit-and-data-center-backlash/21802fc2-b051-4d6c-b053-d749160d1e4b?page=1",
-      "snippet": "Snowflake首席执行官接受Barron's专访，探讨AI市场洗牌及实现GAAP盈利的路径。",
-      "raw_snippet": "Join Barron's Andy Serwer as he sits down with top CEOs and business leaders to discuss the biggest stories in business, including the economy,",
+      "title": "ServiceNow招聘AI Workflow Factory出站产品管理高级总监",
+      "link": "https://careers.servicenow.com/jobs/jbr0005090/sr-director-outbound-product-management-ai-workflow-factory",
+      "snippet": "工作地点Santa Clara，主导ServiceNow AI Workflow Factory的Outbound Product Management战略。",
+      "raw_snippet": "# About us\nIt all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone—freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the Super Intelligence Control Tower for business reinvention. [...] \n# The role\nThe team\n\nThe AI Workflow Factory Outbound team helps customers, partners, and our field get real value from the ServiceNow AI Platform, the foundation behind every ServiceNow solution. We turn product capabilities into adoption at scale through launch readiness, enablement, early access programs, and the customer insight that shapes what we build next. [...] \n- Team leadership: Lead, hire, and develop a global team of Outbound Product Managers across levels. Build a culture of accountability, curiosity, and customer obsession, and grow the next generation of outbound leaders.\n- Go to market and launch: Partner with Inbound Product, Product Marketing, and Sales leadership to define positioning, packaging input, launch plans, and field readiness for every AI Workflow Factory release.",
       "is_chinese": false,
       "source_type": "people",
       "index": 10
     },
     {
-      "title": "What Happens When Artificial Intelligence Becomes Infrastructure ...",
-      "link": "https://community.openai.com/t/what-happens-when-artificial-intelligence-becomes-infrastructure-but-access-remains-a-subscription/1438713",
-      "snippet": "For years, much of the public conversation surrounding artificial intelligence h...",
-      "raw_snippet": "For years, much of the public conversation surrounding artificial intelligence has focused on whether AI will eventually replace human workers.",
+      "title": "The Secret To Building A World-Class AI Company Is ..... Leadership. – JOSH BERSIN",
+      "link": "https://joshbersin.com/podcast/the-secret-to-building-a-world-class-ai-company-is-leadership",
+      "snippet": "# The Secret To Building A World-Class AI Company Is ….. Leadership.\nJosh Bersin...",
+      "raw_snippet": "# The Secret To Building A World-Class AI Company Is ….. Leadership.\nJosh Bersin\n\nBelieve it or not, Anthropic is now valued at almost 60% that of Google, yet Google’s revenues are 12-times higher.\n\nWell Sergey Brin is now back and he’s entered “Founder Mode,” while many frustrated leaders start to exit. Remember that Google “invented” AI (the “transformer” paper came from Google) and has more AI engineers than OpenAI and Anthropic combined. [...] And I don’t mean just “leading for growth, I mean dealing with “the Innovator’s Dilemma.” AI companies (and this includes Workday, SAP, Salesforce, Databricks, Nvidia, Amazon, and many more) have to deal with the balance between innovation, today’s revenue generation, and long term market growth.\n\nAnd right now, if you’re not disrupting the business you’re in, it’s likely you’re falling behind. [...] In today’s podcast I discuss these companies and the paradoxes they face. I also explain why “go to market” always wins in the end, so it’s not who has the best tech, it’s who can market, sell, and distribute it best. This, btw, is why I believe Jensen Huang may go dowin history as the greatest technology sales person since Steve Jobs.\n\nAdditional Resources About Leadership and AI\n\nSergey Brin’s remaking of Google (FT)\n\n“Hit Refresh” by Satya Nadella (recommended)",
       "is_chinese": false,
       "source_type": "people"
     },
     {
-      "title": "\"AI and the Future of Work\" - Guest Lecture with Roy Tomizawa",
-      "link": "https://www.kuas.ac.jp/en-jp/archives/18062",
-      "snippet": "During the lecture, Mr. Tomizawa traced the evolution of artificial intelligence...",
-      "raw_snippet": "During the lecture, Mr. Tomizawa traced the evolution of artificial intelligence and explored its growing impact on society, business, and",
+      "title": "Product Manager (2x YC founder mentorship) - Built In San Francisco",
+      "link": "https://www.builtinsf.com/job/product-manager-2x-yc-founder-mentorship/13792161",
+      "snippet": "We're building the first AI-powered advisor to manage all your physical assets. ...",
+      "raw_snippet": "We're building the first AI-powered advisor to manage all your physical assets. We started with the car in 2019, now we're expanding into new",
       "is_chinese": false,
       "source_type": "people"
     },
     {
-      "title": "Hiring Now: 4,771 Artificial Intelligence Part Time Jobs in Remote – Great Pay & Flexible Hours (December 16, 2026) | Indeed",
-      "link": "https://www.indeed.com/q-artificial-intelligence-part-time-l-remote-jobs.html",
-      "snippet": "# artificial intelligence part time jobs in Remote\n  - Fellows who have more tim...",
-      "raw_snippet": "# artificial intelligence part time jobs in Remote\n  - Fellows who have more time and show strong work can advance to leading their own research directions.\n  - Fellows commit to a multi-month blocks, so we need an…\n- Fellows who have more\n- Sunmait TechnologiesRemote in New Providence, NJ 07974\n  - Experience in building business process optimization systems in enterprise;\n  - Experience with different AI technologies, such as LLM, NLP, OCR/CV, Scoring based…\n- Podium EducationRemote in Austin, TX 78704 [...] - Enthusiasm for supporting students, both those with non-technical and technical majors learning how to build websites with AI for the first time or hundredth…\n<!--THE END--> [...] \n## Job Post Details\nSelected candidates will use their personal AI assistant accounts and existing conversation history to support the evaluation process.\n\nThis is an excellent opportunity for individuals interested in AI technology who want to contribute to the development and improvement of advanced AI systems.\n\nKey Responsibilities",
+      "title": "AI Workforce Strategy for Building Technical Teams",
+      "link": "https://emerj.com/how-technology-leaders-can-assess-skills-and-build-teams-for-ai-enabled-work",
+      "snippet": "# Hire for Judgment, Not Just Technical Ability\nPapi Menon used to require every...",
+      "raw_snippet": "# Hire for Judgment, Not Just Technical Ability\nPapi Menon used to require every product manager candidate to complete a strategic case study, partly to assess their writing. ChatGPT can now produce a polished analysis in two minutes, and Menon expects his product managers to use tools like it in their work. He questions hiring managers who have responded to AI by moving interviews back on-site: [...] > “What is the point of having an engineer come into your office and write code on your whiteboard and prove that they are perfectly good at doing that when in their real life they’re not gonna be writing code on a whiteboard? They are gonna be using AI to generate it. So you are testing for a skill that is not relevant to the way they do their work.”\n> \n> — Papi Menon, Chief Product Officer and Vice President of Product Management at Outshift by Cisco [...] > \n> — Carrol Chang, CEO of Andela\n\nAndela’s assessments track how candidates approach and solve problems, helping distinguish strong problem solvers from those with novice-level skills. Menon urges hiring managers to keep refining interviews as roles and tools change. He considers hiring the right people the most important work a leader does.",
       "is_chinese": false,
       "source_type": "people"
     },
     {
-      "title": "Best of Product Hunt: December 18, 2026 | Product Hunt",
-      "link": "https://www.producthunt.com/leaderboard/daily/2026/12/18",
-      "snippet": "Best Products Orbit Awards Awards powered by what reviewers actually say AI Work...",
-      "raw_snippet": "Best Products Orbit Awards Awards powered by what reviewers actually say AI Workflow Automation → AI Dictation Apps → Trending Categories Engineering & Development LLMs Productivity Marketing & Sales Design & Creative Social & Community Finance AI Agents Other Categories Trending Categories Vibe Coding Tools AI Dictation Apps AI notetakers Code Review Tools No-code Platforms Figma Plugins Static site generators Engineering & Development Vibe Coding Tools AI Coding Agents AI Code Editors LLMs AI [...] Chatbots AI Infrastructure Tools Prompt Engineering Tools Productivity AI notetakers Note and writing apps Team collaboration software Search AI Workflow Automation Marketing & Sales Lead generation software Marketing automation platforms Design & Creative Video editing Design resources Graphic design tools AI Generative Media Social & Community Social Networking Professional networking platforms Community management Finance Accounting software Fundraising resources Investing AI [...] Agents AI Voice Agents Launches Launch archive Most-loved launches by the community Launch Guide Checklists and pro tips for launching Community Discuss Forums Ask questions, find support, and connect Events Meet others online and in-person Kitty Points Leaderboard The highest scoring community members Streaks The most active community members Read Newsletter The best of Product Hunt, every day Stories Tech news, interviews, and tips from makers Changelog New Product Hunt features",
+      "title": "Global Product Lead, Conversational AI Intelligence — Google Careers",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/75546693721825990-global-product-lead-conversational-ai-intelligence?page=110",
+      "snippet": "# Global Product Lead, Conversational AI Intelligence\n## Responsibilities\n- Desi...",
+      "raw_snippet": "# Global Product Lead, Conversational AI Intelligence\n## Responsibilities\n- Design and execute global launch plans, operational readiness, seller onboarding, enablement playbooks, evaluation rubrics, and early-access pilot cohorts with sales leadership to drive adoption.\n- Track north star metrics (daily active usage, time savings, customer satisfaction, pipeline impact) and executive readiness diagnostics, delivering ROI and efficiency readouts to senior leadership. [...] \ngender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), expecting or parents-to-be, criminal histories consistent with legal requirements, or any other basis protected by law. See also Google's EEO Policy, Know your rights: workplace discrimination is illegal, Belonging at Google, and How we hire. [...] To all recruitment agencies: Google does not accept agency resumes. Please do not forward resumes to our jobs alias, Google employees, or any other organization location. Google is not responsible for any fees related to unsolicited resumes.\n\nEquity is granted exclusively and discretionarily by Alphabet Inc. on the basis of an agreement concluded between you and Alphabet Inc. Alphabet Inc. is your sole contractual partner with respect to equity grants.",
       "is_chinese": false,
       "source_type": "people"
     },
     {
-      "title": "Principal Product Designer - Highlight AI | Built In",
-      "link": "https://builtin.com/job/principal-product-designer/13713028",
-      "snippet": "Highlight AI is hiring for a Principal Product Designer in San Francisco, CA, US...",
-      "raw_snippet": "Highlight AI is hiring for a Principal Product Designer in San Francisco, CA, USA. Find more details about the job and how to apply at Built",
+      "title": "Member of Product Staff, Growth - Abridge AI | Built In",
+      "link": "https://builtin.com/job/member-product-staff-growth/13787950",
+      "snippet": "Founded in 2018, Abridge is the first AI-native clinician intelligence platform ...",
+      "raw_snippet": "Founded in 2018, Abridge is the first AI-native clinician intelligence platform organized around the patient, built for clinicians, and designed",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "snippet": "# Unable to save cookie preferences\nBrowse all products\n\nTransformation Hubs\n\nMi...",
+      "raw_snippet": "# Unable to save cookie preferences\nBrowse all products\n\nTransformation Hubs\n\nMigrate to modernize → Modernize to unlock data → unlock data to run AI\n\nMigrate & Modernize Clear technical debt, modernize infrastructure, and move to the cloud\n\nData & Analytics Future proof your data foundation for agentic AI\n\nArtificial Intelligence Get production-ready AI that automates, builds, creates, decides, and engages at scale\n\nFeatured Products\n\nGet started with one of these featured services or browse all\n\nBrowse all products [...] Solutions for any organization\n\nFrom startups to enterprises, find AWS solutions scaled to your needs. Access tailored resources, pricing models, and support levels.\n\nAnalytics Solutions Discover curated Solutions that address varied analytics use cases\n\nAI Solutions Discover curated Solutions that address varied artificial intelligence use cases\n\nMigration & Modernization Solutions Discover curated Solutions that address varied migration and modernization use cases [...] \n# Introducing GLM 5.4 on Amazon Bedrock\n## Artificial Intelligence\n\nby Alex Thewsey and Chaitanya Manani on 18 DEC 2026 in Amazon Bedrock, Announcements, Intermediate (200)PermalinkShare\n*   \n*   \n*   \n*   ",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Who should control the context that powers AI?",
+      "link": "https://www.brookings.edu/articles/who-should-control-the-context-that-powers-ai",
+      "snippet": "As generative AI answers and executes faster than people can think through and a...",
+      "raw_snippet": "As generative AI answers and executes faster than people can think through and act on problems, it is now easy for humans to avoid cognitive effort that builds the knowledge and mastery on which human agency depends. Cognitive offloading to AI—now common in coding, workslop (low-quality AI-generated work products), and AI-assisted homework—risks hollowing the human mind and gradually disempowering humans within economic, cultural, and public institutions.\n\nThe second is societal. [...] As AI spreads faster than markets and institutions can adapt, there is a risk that millions of people and firms rely on the same few closed systems, all of which are designed and deployed in a very similar way. In evolution, monocultures are fragile, and the same holds for AI. [...] Dynamic markets for diverse, competing, and specialized artificial intelligences are needed to sustain diverse, competing human intelligences that underpin innovation, shared problem-solving, and the safety and alignment of AI systems themselves.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Director AI/ML Applied Science at UnitedHealth Group",
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/director-ai-ml-applied-science/34088/104781835680",
+      "snippet": "# Director AI/ML Applied Science\n## Caring. Connecting. Growing together.\nGrowin...",
+      "raw_snippet": "# Director AI/ML Applied Science\n## Caring. Connecting. Growing together.\nGrowing together.\n\nAs Director of Applied Science (AI/ML) for Optum Insight, you will own applied science end to end for a portfolio of AI agents and products: evaluating them in practice, optimizing them, and moving new research into production so they get measurably better while staying safe and certifiable. Your initial focus is the AI agents that support core healthcare workflows, and your focus may shift as the organization grows. [...] \n- 10+ years of professional experience in data science, applied artificial intelligence, or machine learning research and development\n- 5+ years of leadership experience managing multi-tiered data science or applied research teams, with a track record of leading managers or managing teams of 15+ members [...] \nPreferred Qualifications:\n- Experience architecting multi-agent systems, agent routing, orchestration pipelines, or advanced retrieval-augmented generation (RAG) frameworks\n- Track record of scientific contributions, patents, or peer-reviewed publications in machine learning, NLP, or artificial intelligence",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "AI for Managers: Strategy & ROI | KI für Führungskräfte (DE/EN) Tickets, Saturday, December 19 • 8:30 AM - 12 PM UTC | Eventbrite",
+      "link": "https://www.eventbrite.com/e/ai-for-managers-strategy-roi-ki-fur-fuhrungskrafte-deen-tickets-2005420389369",
+      "snippet": "- How to identify useful AI opportunities in a team or department\n- A straightfo...",
+      "raw_snippet": "- How to identify useful AI opportunities in a team or department\n- A straightforward way to assess effort, cost and expected return\n- How to set priorities and avoid scattered, low-value experiments\n- The leadership tasks around skills, oversight and responsible use\n- A simple decision frame you can take back to your organisation [...] \nWho it is for\n\nTeam leads, department heads, founders and managers who need a clear, practical view of AI strategy and value without a technical deep dive.\n\nFormat\n\nOnline live via Google Meet, held in German and English. Small group of max. 20 participants. Saturday, 19 December 2026, 09:30–13:00 (Berlin time). The session includes hands-on exercises.\n\nParticipants receive an attendance certificate that can be used as documentation of AI literacy under Article 4 of the EU AI Act.\n\nDeutsch [...] \n- Sinnvolle KI-Einsatzfelder in einem Team oder Bereich erkennen\n- Aufwand, Kosten und erwarteten Nutzen nüchtern einschätzen\n- Prioritäten setzen und vereinzelte Experimente mit geringem Nutzen vermeiden\n- Führungsaufgaben rund um Kompetenzen, Kontrolle und verantwortungsvolle Nutzung\n- Einen einfachen Entscheidungsrahmen für die eigene Organisation",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Best Android App Builders with AI for 2026 | Ranked & Compared",
+      "link": "https://www.appypie.com/blog/best-android-app-builders-with-ai",
+      "snippet": "# Best Android App Builders with AI for 2026 (Ranked & Compared)\n## Why Does AI ...",
+      "raw_snippet": "# Best Android App Builders with AI for 2026 (Ranked & Compared)\n## Why Does AI Play a Central Role in Android App Creation Today?\nArtificial intelligence now supports far more than simple automation within app development workflows. A modern AI app builder plays an active role across the entire creation lifecycle, helping users move from idea validation to structured layouts and functional feature sets. Rather than overwhelming creators with dozens of configuration choices at the start, AI evaluates intent, usage goals, and industry context to recommend sensible defaults that reduce friction and improve early decisions. [...] \n## What are the Best Android App Builders with AI?\n### Key advantages in 2026\nPractical example: A retail brand can launch a loyalty-focused Android app, update promotions weekly, and analyze engagement without hiring external developers.\n\n### 2. Glide\n\nBest for: internal dashboards, operational tools, and data-driven workflows. [...] \n## 3. Adalo\n### Key advantages in 2026\nPractical example: A creator building a community or portfolio app can design custom-branded screens, define user journeys, and launch a visually distinctive Android app without relying on developers.\n\n## 4. FlutterFlow\n\nBest for: technically inclined teams, freelancers, and advanced builders seeking deeper control.",
       "is_chinese": false,
       "source_type": "people"
     }
