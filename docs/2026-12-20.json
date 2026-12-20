@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-20",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "Lane Morgan（Baker McKenzie）就ServiceNow收购G2K Group Gmb提供咨询",
+      "link": "https://www.bakermckenzie.com/api/pdf?url=%2Fen%2Fpeople%2Fm%2Fmorgan-lane%2F",
+      "snippet": "贝克·麦坚时律师Lane Morgan担任ServiceNow收购G2K Group Gmb的法律顾问。",
+      "raw_snippet": "Advised ServiceNow, Inc. in its acquisition of G2K Group GmbH, a cutting-edge technology company in the artificial intelligence and IoT space in the retail",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "Ikor：公司简介、融资与投资者",
+      "link": "https://www.startuplist.africa/startups/ikor",
+      "snippet": "Ikor是一家运营中的AI写作智能体，可将内容生成流程自动化。",
+      "raw_snippet": "Ikor logo\n\n# Ikor\n\nOperating\n\nAI writing agent that turns speech or handwritten notes into formatted text wherever the user types.\n- Artificial Intelligence→\n- Unknown\n- Founded 2026\n- sayikor.com ↗ [...] \n## More Artificial Intelligence startups in Nigeria\n- Kredete\nKredete is a FinTech platform focused on enabling African immigrants to build credit scores and send money back home, · Nigeria\n- RxAll\nRxAll is a multiple-award winning deep learning-hyperspectral IoT platform for authenticating drugs in real time. · Nigeria\n- Minicor\nAI-callable APIs for legacy desktop software · Nigeria\n- ImaliPay [...] \nImaliPay is a digital financial platform offering tailored financial products that promote the inclusion of gig economy platforms across Africa. · Nigeria\n- Cybervergent\nCybervergent automates compliance, risk, and governance with AI-native posture management tools. · Nigeria\n- Rulebase",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "Parallel：面向AI Agent的网页搜索与研究API",
+      "link": "https://parallel.ai",
+      "snippet": "Parallel提供面向AI规模构建的网页搜索与研究API，让AI Agent高效调用全网数据。",
+      "raw_snippet": "# Web search built for AI scale\n## Put the web to work across every industry\nWatch the things your business runs on: portfolio companies, target accounts, competitor pricing, regulations. Get a structured alert the moment something material changes, so you only hear what matters to you.\n\nExample query: Find the latest funding rounds for AI infrastructure startups\n*   Answer with fresh facts, inside your product [...] \nDrop in a list or describe who you're looking for. Get back live, structured profiles: target accounts, investment candidates, vendors, or the long tail. Every field cited and confidence-scored, ready for your CRM or pipeline.\n\nExample query: Enrich these 50 accounts with headcount and funding\n\nImage 27Image 28Image 29Image 30Image 31Image 32Image 33Image 34Image 35Image 36Image 37 [...] \n## Designed to compose\nEXTRACT\n\nPull funding details from these 40 press releases\n\nMONITOR\n\nAlert me when any of them raises a new round\n\nDEEP RESEARCH\n\nBuild a cited brief on the most active investors\n\nWith Parallel, agents can find quick answers, watch the web for changes, enrich databases, and do deep research across the deepest corners of the web, all through a single API.\n\nAPI PlaygroundAPI Playground",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "真实世界证据与AI助力精准肿瘤非侵入性生物标志物开发（npj Precision Oncology）",
+      "link": "https://www.nature.com/articles/s41698-026-01824-0",
+      "snippet": "该研究探讨结合真实世界证据与AI/机器学习，开发非侵入性生物标志物，推进精准肿瘤学。",
+      "raw_snippet": "# Abstract\nArtificial intelligence (AI) and machine learning (ML) provide solutions for abstracting complex and unstructured RWE. AI-guided decentralized strategies facilitate multicenter scalability by sharing only mathematical parameters without transferring raw data. ML models support the multimodal integration of clinical, genomic, imaging, pathological, and noninvasive biomarker data, thereby refining clinical risk stratification. [...] \n# Funding\nThis work was supported in part by Mr. and Mrs. Steven McKenzie’s Endowment, Katherine Russell Dixie’s Distinguished Professorship Endowment, and donor funds from Jamie’s Hope and Mrs. and Mr. James Ritter for Dr. Tsimberidou’s Personalized Medicine Program. This work was in part also supported by the National Institutes of Health/National Cancer Institute award number P30 CA016672 (University of Texas MD Anderson Cancer Center). [...] \n\n# Ethics declarations\n## Competing interests\nA.M.T reports grants: Clinical Trial Research Support/Grant Funding through the institution from 7 Hills Pharma, Immatics, OBI Pharma, Tempus, Parker Institute for Cancer Immunotherapy, Agenus, Novocure, Tvardi Therapeutics, Orionis, Tachyon, Vividion Therapeutics, AbbVie Macrogenics, Avaneon, Pilatus, Clinical and Translational Science Award Grant (CTSA) 1UM1TR0045906.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "Product Hunt精选：2026年12月20日",
+      "link": "https://www.producthunt.com/leaderboard/daily/2026/12/20",
+      "snippet": "本期汇总Product Hunt最佳产品及Orbit Awards等由用户评价驱动的奖项。",
+      "raw_snippet": "Best Products Orbit Awards Awards powered by what reviewers actually say AI Workflow Automation → AI Dictation Apps → Trending Categories Engineering & Development LLMs Productivity Marketing & Sales Design & Creative Social & Community Finance AI Agents Other Categories Trending Categories Vibe Coding Tools AI Dictation Apps AI notetakers Code Review Tools No-code Platforms Figma Plugins Static site generators Engineering & Development Vibe Coding Tools AI Coding Agents AI Code Editors LLMs AI [...] Chatbots AI Infrastructure Tools Prompt Engineering Tools Productivity AI notetakers Note and writing apps Team collaboration software Search AI Workflow Automation Marketing & Sales Lead generation software Marketing automation platforms Design & Creative Video editing Design resources Graphic design tools AI Generative Media Social & Community Social Networking Professional networking platforms Community management Finance Accounting software Fundraising resources Investing AI [...] Agents AI Voice Agents Launches Launch archive Most-loved launches by the community Launch Guide Checklists and pro tips for launching Community Discuss Forums Ask questions, find support, and connect Events Meet others online and in-person Kitty Points Leaderboard The highest scoring community members Streaks The most active community members Read Newsletter The best of Product Hunt, every day Stories Tech news, interviews, and tips from makers Changelog New Product Hunt features",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "AI服务与软件产品高级副总裁",
+      "link": "https://www.dice.com/job-detail/2c701152-f04b-49f3-8bda-71dd8d92c869",
+      "snippet": "该职位聚焦创建新的创收专业服务，推动AI服务与软件产品战略落地。",
+      "raw_snippet": "Summary · Creation of new revenue generating professional services and software solutions leveraging AI · Desire to drive transformation within the organization",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Google DeepMind",
+      "link": "https://deepmind.google",
+      "snippet": "DeepMind致力于负责任地构建AI，以造福全人类。",
+      "raw_snippet": "# Our mission is to build AI responsibly to benefit humanity\nAbout Google DeepMind\n\nResponsibility Ensuring AI safety through proactive security, even against evolving threatsNews Discover our latest AI breakthroughs, projects, and updatesCareers We’re looking for people who want to make a real, positive impact on the world\n\nLearn more\n\nEducationOur National Partnerships for AIAccelerator programsThe PodcastDeepMind Institute\n\nModels\n\n## Explore our next generation AI systems\n\nExplore models [...] Image 37Image 38\n\nGoogle AI Learn about all our AIGoogle DeepMind Explore the frontier of AIGoogle Labs Try our AI experimentsGoogle Research Explore our research\n\nProducts and apps\n\nGemini app Chat with GeminiGoogle AI Studio Build with our next-gen modelsGoogle Antigravity Our agentic development platformGemini for business Use Gemini grounded in your business data\n\nModels\n\nResearch\n\nScience\n\nAbout\n\nBuild with GeminiTry Gemini\n\n# Gemini Helium\n\nRead blogLearn more\n\nImage 39\n* [...] \n## The Podcast\nI accept Google's Terms and Conditions and acknowledge that my information will be used in accordance with Google's Privacy Policy.\n\nSign up\n\nBuild AI responsibly to benefit humanity\n\nModels\n\nGeminiGemini OmniNano BananaGemini AudioImage 68: footer_gemma__lightImage 69: footer_gemma__dark GemmaGenieLyriaVeo\n\nResearch\n\nGemini RoboticsBreakthroughsEvalsPublicationsFrontier safetyResponsibility\n\nScience\n\nAlphaFoldAlphaGenomeWeatherNextAlphaEarthAlphaEvolve\n\nProducts",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "EXL Service合同招聘专员岗位",
+      "link": "https://app.joinhandshake.com/public/jobs/12030301",
+      "snippet": "EXL Service招聘合同招聘专员，负责相关人才招聘工作。",
+      "raw_snippet": "# Contract Recruiter at EXL Service\nSkip to content\n\nEmployersJob seekersCareer centersHandshake AIResearch\n\nLog inSign up\n\nImage 1: EXL Service logo\n\nEXL ServiceManagement Consulting\n\n# Contract Recruiter\n\nPosted 3 weeks ago∙Apply by December 21, 2026 at 1:59 AM\n\nSave Apply\n\n### At a glance\n\n$25–40/hr\n\nRemote\n\nJob\n\nFull-time\n\nUS work authorization requirements unknown\n\n### Job description\n\nDescription [...] \n## About the employer\nImage 2 #### EXL Service Management Consulting [...] At EXL, innovation isn't just a buzzword—it's how we solve complex challenges and create lasting value. By integrating cutting-edge technologies like machine learning, AI, and cloud computing, we enable our clients to stay ahead of the curve. Whether it's revolutionizing customer experiences, streamlining back-office operations, or uncovering new revenue streams, innovation fuels everything we do. To learn more about EXL please visit  \n\nLearn more about EXL Service\n\nSave Apply\n\nImage 6",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "ICAIDSIIS 2026：人工智能、数据科学与智能信息系统国际会议（上海）",
+      "link": "https://www.academicsworld.org/conferences/international-conference-on-artificial-intelligence-data-science-and-intelligent-information-systems-shanghai-china-19th-december-2026",
+      "snippet": "该会议将于2026年在中国上海举办，聚焦人工智能、数据科学与智能信息系统。",
+      "raw_snippet": "The International Conference on Artificial Intelligence, Data Science and Intelligent Information Systems (ICAIDSIIS 2026) brings together researchers, academics, business professionals, and policymakers to explore how organizations can lead responsibly, encourage innovation, and build sustainable strategies in a changing global economy. [...] ICAIDSIIS 2026 welcomes university faculty, doctoral and postgraduate researchers, business leaders, entrepreneurs, consultants, sustainability professionals, and policymakers.\n\nParticipants can contribute research, exchange professional perspectives, and identify opportunities for future collaboration. Researchers working in Artificial Intelligence, Data Science and Intelligent Information Systems and related disciplines are especially encouraged to participate. [...] academicsworld is proud to initiate a program to honour attendees with awards to celebrate and inspire their achievements at its various conferences and events. We acknowledge the hard work and effort put in by individuals within an ever-evolving industry and aim to recognize the pinnacle of professional accomplishment. The awards are backed by a panel of esteemed industry leaders and are a testament to the recipient's impressive credentials.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "ICCSAI 2026：计算机科学与人工智能国际会议（迪拜）",
+      "link": "https://www.conferencealert360.com/event/4461/the-international-conference-on-computer-science-and-artificial-intelligence-iccsai-2026",
+      "snippet": "该会议将于2026年在阿联酋迪拜举行，聚焦计算机科学与人工智能前沿研究。",
+      "raw_snippet": "Conference Alert 360 Logo   Ref: #4461\n\n# The International Conference on Computer Science and Artificial Intelligence, (ICCSAI 2026)\n\nStarts\n\nEnds\n\nLocation\n\nDubai, United Arab Emirates\n\nFormat\n\nHybrid\n\n## Introduction\n\nPapers presented at the conference will have the opportunity to be published in our subsequent affiliated SCOPUS-indexed journal publications. [...] \n\n## Fields of Interest\nAgricultureApplied SciencesArtificial IntelligenceBioengineeringBioinformaticsComputer ScienceEngineeringEnvironmental ScienceInformaticsInformation TechnologyInterdisciplinaryMaterials ScienceRenewable EnergyRoboticsScienceSustainabilityTechnology",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
