@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-21",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "Anthropic估值：20个月内从615亿美元跃升至1.5万亿美元",
+          "link": "https://www.startupbooted.com/anthropic-valuation",
+          "snippet": "Anthropic估值在20个月内由615亿美元飙升至1.5万亿美元，引发市场对其AI商业化前景的广泛关注。",
+          "index": 1
+        },
+        {
+          "title": "FAA暗示直接授标Palantir，华尔街估值分歧，Foundry生态扩大",
+          "link": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/palantir-s-foundry-ecosystem-widens-as-faa-signals-direct-award-and-wall-street-splits-on-valuation/70691259",
+          "snippet": "美国联邦航空局暗示将直接授予Palantir合同，华尔街对其估值看法分化，Foundry平台生态持续扩展。",
+          "index": 2
+        },
+        {
+          "title": "OpenAI 2027年IPO须走钢丝——《华尔街日报》",
+          "link": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020",
+          "snippet": "WSJ称OpenAI需在2027年IPO中走钢丝，SpaceX与Anthropic的大规模上市将成为其重要的参照样本。",
+          "index": 3
+        },
+        {
+          "title": "Anthropic Fable 5项目重启，Claude创作工具有望回归",
+          "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/958964/anthropic-claude-fable-5-is-back",
+          "snippet": "被长期搁置的Anthropic Fable 5项目获准重启，Claude生态或将迎来新的内容创作与互动更新，引发创作者关注。",
+          "index": 4
+        },
+        {
+          "title": "Nvidia 130亿美元收购Hugging Face将接受欧盟并购审查",
+          "link": "https://www.mlex.com/mlex/dealrisk/articles/2569678/nvidia-s-13bn-hugging-face-takeover-to-get-eu-merger-review",
+          "snippet": "欧盟并购监管机构将对Nvidia斥资130亿美元收购Hugging Face的交易展开审查，涉及AI开源平台竞争。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "AI期望鸿沟：95%的CEO预期转型，仅7%已实现",
+          "link": "https://www.prnewswire.com/news-releases/the-great-ai-expectation-gap-95-of-ceos-expect-transformation-7-have-achieved-it-302972461.html",
+          "snippet": "调查显示95%的CEO认为AI将带来重大变革，但只有7%的企业真正落地转型，凸显预期与现实的巨大落差。",
+          "index": 6
+        },
+        {
+          "title": "生成式AI与Deepfake重塑数字性工作：数据女性主义视角",
+          "link": "https://journals.sagepub.com/doi/10.1177/29777984261494645",
+          "snippet": "研究探讨生成式AI和Deepfake如何重塑数字性工作与成人内容创作，并从数据女性主义视角审视其承诺与风险。",
+          "index": 7
+        },
+        {
+          "title": "2026年顶尖AI公司评测",
+          "link": "https://www.goodfirms.co/artificial-intelligence?page=293",
+          "snippet": "Goodfirms | Goodfirms发布2026年度顶尖AI公司榜单与评测，为企业选型提供参考，覆盖多家生成式AI与服务提供商。",
+          "index": 8
+        },
+        {
+          "title": "Chris Barber访谈Intelligence.co CEO：探讨Agent驱动型公司",
+          "link": "https://x.com/chrisbarber/status/2134700793127473214",
+          "snippet": "Chris Barber在X平台采访了Intelligence.co联合创始人兼CEO，探讨由AI Agent运营的公司模式与未来影响。",
+          "index": 9
+        },
+        {
+          "title": "OpenAI开发者社区热议：AI、ChatGPT与“幼儿园式领导”",
+          "link": "https://community.openai.com/t/openai-artificial-intelligence-kindergarten-leadership/1444078",
+          "snippet": "OpenAI开发者社区一篇帖子讨论AI产品与ChatGPT，并以“幼儿园式领导”形容当前管理或产品策略的争议。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
