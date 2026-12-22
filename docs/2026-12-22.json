@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-22",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "OpenAI 1.25万亿美元投资估值：2026最新动态",
+      "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
+      "snippet": "OpenAI在新一轮融资中估值达1.25万亿美元，成为全球最具价值的AI公司之一。",
+      "raw_snippet": "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to Bloomberg. That would make it one of the world’s most valuable companies, not long after raising $122 billion from investors in March at a valuation of $852 billion.\n\n# OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO\n\nCEO Sam Altman said recently that OpenAI is prioritizing safety instead of going ‘guns blazing’ toward an IPO.﻿ [...] STK155_OPEN_AI_CVirginia_2_ASTK155_OPEN_AI_CVirginia_2_AStevie Bonifield [...] Echoing FT and Wall Street Journal reports from last week, Bloomberg says OpenAI is still pursuing additional investments that could increase the amount to $20 billion, and that it had initially hoped to raise as much as $30 billion at a higher valuation of $1.4 trillion. That was before tech stocks dropped, and the results of the midterms showed how much public opinion has turned against AI companies and data center projects.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "Perplexity融资与估值2026：各轮融资及投资方一览",
+      "link": "https://www.revenuememo.com/p/perplexity-funding",
+      "snippet": "Perplexity是AI问答引擎，直接生成答案而非传统链接列表，梳理其融资与估值历程。",
+      "raw_snippet": "Perplexity is an AI answer engine. Instead of a page of links, it reads the web, writes a short answer, and cites its sources. Around that core it now sells the Comet browser, an agent product called Computer, and paid plans for consumers and businesses. [...] \n# Perplexity's funding round history\nPerplexity's funding falls into four eras. A small seed and Series A came from AI insiders, and a run of 2024 rounds took the valuation past $1 billion. A 2025 Series E then kept reopening at higher prices, and an Nvidia-backed round followed in 2026. Rounds got bigger as the product spread, but the disclosed ones never approached the size of those at the model labs Perplexity competes with. [...] \n## The Nvidia-backed round (2026)\nShare filings offer a hint about the size. Forge Global lists two new batches of shares, Series F-1 and Series F-2, at about $3 billion each. Such filings can show what a company is allowed to sell rather than what it sold, so neither figure is counted in the total here.\n\n · Data 1,000 most‑funded AI companies Total funding, latest round, HQ, and contacts. Updated as new rounds close. Buy the list → Ranked by total funding 01OpenAI$201.0B 02Anthropic$128.7B 03Amazon$121.3B 04Meta$109.6B",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "SAP洽谈收购AI驱动规划初创公司Pigment",
+      "link": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c",
+      "snippet": "德国软件集团SAP正就收购AI驱动的规划软件初创公司Pigment进行谈判，交易金额未披露。",
+      "raw_snippet": "German software group SAP SAP 0.08%increase; up pointing triangle said it is working toward a deal to acquire Pigment, a platform that uses artificial intelligence to help companies plan their operations. [...] SAP and Pigment didn’t set out financial details of the planned acquisition, which is at the stage of exclusive discussions, in Tuesday’s joint announcement. But the Paris-based startup said in October that its latest $250 million fundraise gave it a valuation of $2.3 billion. Pigment said at the time it surpassed $100 million in annual recurring revenue earlier this year.\n\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "Dalpha完成3500万美元融资，打造预测人类行为AI",
+      "link": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior",
+      "snippet": "Dalpha筹集3500万美元，用于构建可预测人类行为的人工智能，助力企业决策与运营。",
+      "raw_snippet": "# Dalpha raises $35M to build AI that can predict human behavior\nSeoul-based Dalpha Inc., an artificial intelligence startup developing technology that can predict and simulate human responses to real-world decisions, today announced it raised $35 million in early-stage funding. [...] “Understanding and predicting human behavior is one of the most important and challenging problems in AI,” said co-founder and Chief Executive Dogyun Kim. “By bringing together world-class research talent, we aim to drive fundamental advances in social world models and establish Dalpha as a global technology leader in this emerging field.”\n\nDalpha’s funding comes amid growing investor interest in AI that can predict human behavior. [...] In the United States Simile Inc., which simulates “digital twins” of individual people for predictions, raised $200 million Series B in July at $2 billion valuation, while Aaru Inc.’s Series A in December 2025 reportedly led $1 billion in valuation. Other companies such as Interhuman AI ApS and Neurologyca Technologies Ltd. have been developing human-centric AI aimed at understanding and interpreting human emotions.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "舒默批评英伟达130亿美元收购Hugging Face计划",
+      "link": "https://x.com/SenSchumer/status/2135034624786997358",
+      "snippet": "美国参议员舒默称，英伟达计划以130亿美元收购Hugging Face，意在巩固其AI芯片霸主地位。",
+      "raw_snippet": "# Chuck Schumer on X: \"Nvidia's planned $13 billion acquisition of Hugging Face is Jensen Huang's attempt to entrench Nvidi…\"\n\nNvidia's planned $13 billion acquisition of Hugging Face is Jensen Huang's attempt to entrench Nvidia as the singular dominant force on all sides of the AI economy. [...] @SenWarren, @SenAdamSchiff, @SenatorCantwell and I are demanding that the DOJ closely scrutinize this deal for its real threats to consumer choice, innovation, and competition. \n \nNvidia’s leaders have repeatedly proven they cannot be trusted. The federal government should not approve any merger that violates antitrust law and gives Huang even more power over AI and the information consumers see. [...] > Quoting @washingtonpost (The Washington Post):\n>\n> Incoming Senate Majority Leader Chuck Schumer and other top Democrats said they are concerned that Nvidia is seeking to entrench its dominance in the artificial intelligence economy through a planned $13 billion acquisition of a widely used tech platform.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "Grady Labs推出Solaira：始终在线的AI助手",
+      "link": "https://www.prnewswire.com/news-releases/grady-labs-launches-solaira-always-on-ai-that-nudges-and-acts-on-what-you-point-to-and-say-302972826.html",
+      "snippet": "Solaira能根据用户手势指向和语音指令主动提醒并执行操作，实现全天候AI交互体验。",
+      "raw_snippet": "# Grady Labs Launches Solaira, Always-On AI That Nudges and Acts on What You Point To and Say\n\"We see the world in three dimensions, but we still talk to AI in one, by typing out descriptions like 'move the red icon one inch from the right,'\" said Anant Agarwal, CEO of Grady. \"People point at things. With Solaira, you point, say what you want, and it gets done. Think of it as an e-bike for work: you're still pedaling and still in charge, and Solaira makes everything easier and amplifies you. By making AI easy to use we are democratizing AI.\" [...] Building the API with Anant and the Solaira team has been one of the best partnerships we've had.\" Varun Puri, co-founder and CEO, Yoodli. [...] The company was founded by computer science professors Periklis Papakonstantinou of Rutgers University, Anastasios Sidiropoulos of the University of Illinois Chicago, and CEO Anant Agarwal, founder of edX, professor at MIT, and former director of MIT's Computer Science and AI Laboratory (CSAIL). Grady's first product, an AI grading and feedback platform, is used by university faculty. Solaira brings the same technology to the workplace. Grady is backed by Neotribe Ventures and Rethink Capital.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "微软CEO警告：AI正在加速网络攻击",
+      "link": "https://jawlah.co/en/70284",
+      "snippet": "微软CEO萨提亚·纳德拉表示，人工智能正被攻击者利用，使网络攻击的速度和复杂性显著提升。",
+      "raw_snippet": "# Microsoft CEO warns AI is accelerating cyberattacks\nSatya Nadella, Microsoft's CEO, warned that rapid advances in artificial intelligence are making cyberattacks faster and easier to carry out, as less expertise and fewer resources are needed to launch attacks...\n\nMicrosoft CEO warns AI is accelerating cyberattacks [...] \n\n## In this article:\nSatya Nadella, Microsoft's CEO, warned that rapid advances in artificial intelligence are making cyberattacks faster and easier to carry out, as less expertise and fewer resources are needed to launch attacks that once required advanced capabilities comparable to those of state-affiliated actors. [...] \n## AI lowers barrier to launching attacks\nNadella’s warning is tied to AI models’ growing ability to analyze systems and identify security vulnerabilities—tasks that previously required specialized technical expertise and large teams.\n\nAs AI agents enter the field, attackers can now use tools capable of executing a series of tasks in sequence, reducing the time and effort needed to identify and exploit vulnerabilities.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "美国AI Deployer Council聘请Avōq就监管进行游说",
+      "link": "https://legis1.com/news/ai-deployer-council-taps-avoq-on-artificial",
+      "snippet": "美国AI Deployer Council聘请公关公司Avōq，针对人工智能监管政策向国会展开游说。",
+      "raw_snippet": "# Why It Matters\nAmerica's AI Deployer Council Inc. has hired Avōq LLC to lobby on its behalf, according to a new client registration signed Dec. 16 and effective Nov. 1. The firm is now registered to represent the council on federal artificial intelligence (AI) policy. ​ [...] The filing lists two issue areas, computer industry and science and technology, each described as \"Issues related to the regulation of artificial intelligence.\" The registration lists lobbyists Lindsey Seidman, Barry LaSala, Bryce Harlow II and Joseph Orlando.\n\n## Broader Context\n\nAxios reported Nov. 19 that seven companies, FedEx, GE Aerospace, General Motors, JPMorgan Chase, Pfizer, John Deere and United Airlines, launched the council. [...] Buchanan Ingersoll & Rooney reported in January that a Dec. 11, 2025, executive order directed federal agencies to identify and challenge state AI laws deemed inconsistent with federal policy. Baker Donelson reported in April that the administration's March National Policy Framework for Artificial Intelligence asked Congress to broadly preempt state AI laws, with exceptions for certain consumer protection laws, zoning regulations and state government uses of AI.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "黄仁勋难有干净退路——美国AI业的法治阴影",
+      "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/22/2003869882",
+      "snippet": "台北时报指出，在美国AI产业中法治压力空前凸显，英伟达CEO黄仁勋面临难以全身而退的困境。",
+      "raw_snippet": "Rarely has the rule of law loomed so large over the US artificial intelligence (AI) industry. Over the first two weeks of December, Nvidia CEO Jensen Huang (黃仁勳) faced intense questioning from US lawmakers over the company’s export practices and corporate governance. Amid all this activity, US Vice President JD Vance said that Huang is not, and has not been, under federal investigation. [...] Nvidia is not just the leading designer of AI chips; it has become the linchpin of the AI investment boom. Under Huang’s leadership, it has emerged as the industry’s architect, coordinating supply, nurturing demand and orchestrating investment. A crackdown on Nvidia — which implies removing Huang as CEO — could have at least three unintended consequences.\n\nThe first is supply-chain disruption. [...] For all the high-profile summitry between US President Donald Trump and Chinese President Xi Jinping (習近平) this year, traders and investors on both sides of the Pacific enter the new year still facing uncertainty over tariffs, critical minerals and artificial intelligence (AI).",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "OpenAI推出邀请制Voyager计划，为企业定制AI",
+      "link": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html",
+      "snippet": "OpenAI启动仅限邀请的Voyager项目，与企业合作开发定制化AI，可能加剧与传统软件厂商的竞争。",
+      "raw_snippet": "## The program could intensify competition with traditional IT services providers as OpenAI targets corporate spending on research and product development, analysts say.\n\nimage of OpenAI building\n\nOpenAI has launched a program that gives select companies early access to its most advanced AI technology and allows them to work with the ChatGPT maker to develop capabilities tailored to their business needs. [...] \n# Expanding beyond models\n“As the AI race gets tighter, OpenAI is increasingly looking beyond enterprise technology budgets, targeting specialized investments across R&D, product engineering and innovation,” said Prabhu Ram, vice president of the industry research group at Cybermedia Research. [...] OpenAI could compete directly with IT services providers for engineering projects and the development of enterprise AI solutions, according to Charlie Dai, vice president and principal analyst at Forrester. It could also challenge enterprise software vendors with applications built around AI, he said.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}

@@ -1,270 +1,294 @@
 {
-  "date": "2026-12-21",
-  "count": 32,
+  "date": "2026-12-22",
+  "count": 35,
   "items": [
     {
-      "title": "MarketWatch on X: \"Jim Chanos said the funding of artificial ...",
-      "link": "https://x.com/MarketWatch/status/2134781144847585370",
-      "snippet": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing. https://t.co/9h8r0SUTvs.",
-      "raw_snippet": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing. https://t.co/9h8r0SUTvs.",
+      "title": "A Historic Year for Mega IPOs | www.brightftr.com",
+      "link": "https://www.brightftr.com/newsletter/a-historic-year-for-mega-ipos",
+      "snippet": "# A Historic Year for Mega IPOs\n12An IPO, or initial public offering, is when a ...",
+      "raw_snippet": "# A Historic Year for Mega IPOs\n12An IPO, or initial public offering, is when a private company offers its shares to the public for the first time, becoming a publicly traded company. In June 2026, SpaceX launched the biggest IPO in history, raising $75 billion upon its debut with a valuation of nearly $1.8 trillion. The frenzied artificial intelligence (AI) race helped drive global IPO proceeds of $207 billion in the first half of 2026, by far the highest half-year total since 2021. [...] 4IPOs help fuel the growth of innovative new companies and add more stocks to the pool of potential investments. To encourage more small and mid-size companies to join the public market, the U.S. Securities and Exchange Commission (SEC) has proposed to ease the regulatory burden by streamlining compliance and reducing reporting requirements for newly public companies.\n\nIPO hype",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
-      "link": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026",
-      "snippet": "# Largest deals\nSo where is M&A spending concentrated? To get a sense, we used C...",
-      "raw_snippet": "# Largest deals\nSo where is M&A spending concentrated? To get a sense, we used Crunchbase data to compile a list of 12 of the largest acquisitions so far this year.\n\nPerhaps unsurprisingly, AI dominates the list, with five of the 12 deals — around 42% — accounting for about 71% of the combined $132 billion in deal value. The startups being snapped up span everything from coding tools and open-source AI to embodied AI and inference. [...] It’s important to note that the $60 billion Anysphere deal alone makes up about 45% of the total. Set that deal aside, and AI’s share of deal value drops to roughly 46%.\n\nHealth care and biotech were the next most popular acquisition targets, followed by financial services and wealth management. Between them, those sectors accounted for four deals worth a combined $23.3 billion. Rounding out the list were startups in gaming, data center cooling and radar technology. [...] \n\n# Related reading:\n## Related Crunchbase query:\n\n- Crunchbase Predicts: What Startup Buyers Will Look For In 2027\n- Acquirers Are Snapping Up Boom-Era Startups That Haven’t Raised Funding In Years\n- Crunchbase Data Shows AI’s Most Active Startups Are Becoming Serial Acquirers\nIllustration: Dom Guzman\n\nStay up to date with recent funding rounds, acquisitions, and more with the Crunchbase Daily.",
+      "title": "How AI is unsettling the acquisition case",
+      "link": "https://www.winstontaylor.com/insights/how-ai-is-unsettling-the-acquisition-case",
+      "snippet": "# Emma Danks\n## AI as a force for M&A\nAt earlier stages, some acquisitions are d...",
+      "raw_snippet": "# Emma Danks\n## AI as a force for M&A\nAt earlier stages, some acquisitions are driven primarily by access to a team and its technology, with buyers paying for what those people could develop. AI can also have an upward impact on valuations. Almost three-quarters (74%) of the 811 dealmakers surveyed as part of our “The Deal Dividend” report said that proprietary AI adds a valuation premium. [...] Crucially, however, the speed at which AI is moving and the uncertainty it is creating around existing business models mean that the technology is not proving to be a universal boon for M&A. Many businesses now face an uncertain future, making them either fundamentally less attractive for buyers or more difficult to value. [...] \n## AI as an M&A drag\nBuyers are likely to remain cautious where they cannot judge how a business will adapt. An acquisition can still be attractive if they can see how the company will sustain its earnings and agree a price that reflects the risks and any further investment required.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Anthropic估值：20个月内从615亿美元跃升至1.5万亿美元",
-      "link": "https://www.startupbooted.com/anthropic-valuation",
-      "snippet": "Anthropic估值在20个月内由615亿美元飙升至1.5万亿美元，引发市场对其AI商业化前景的广泛关注。",
-      "raw_snippet": "# Anthropic Valuation: From $61.5B to $1.5T in 20 Months\n## Anthropic valuation history, round by round\n· The April 2026 figure was an offer reported by Bloomberg, not a closed round.\n\n· From Series E to the IPO, the value rose about 24 times in 20 months.\n\nFor context on how a rival's private value climbed over a longer period, see our OpenAI valuation history.\n\n## What drove the jump: revenue that grew faster than the price\n\nPrivate and public investors paid up because sales moved at an unusual pace. [...] \n## How Anthropic compares with OpenAI and smaller labs\n· OpenAI was valued at $852 billion post-money after a $122 billion round in March 2026, per TechCrunch.\n\n· Bloomberg later reported a raise at $1.25 trillion; OpenAI hasn't confirmed it. We covered that in OpenAI's reported $11 billion round.\n\n· OpenAI isn't expected to list until 2027, so Anthropic is the only frontier lab with a daily public price. [...] · Europe's largest independent lab plays in a different size class, as our Mistral AI valuation breakdown shows.\n\nA pattern shows up across these deals: each new round resets what investors will pay for the next lab, so one listing can reprice the whole group.\n\n## What to watch next\n\nTrack the next quarterly report, the lockup expiry and any update to compute commitments. Those three inputs will move the Anthropic valuation more than any single analyst target.",
+      "title": "OpenAI 1.25万亿美元投资估值：2026最新动态",
+      "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
+      "snippet": "OpenAI在新一轮融资中估值达1.25万亿美元，成为全球最具价值的AI公司之一。",
+      "raw_snippet": "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to Bloomberg. That would make it one of the world’s most valuable companies, not long after raising $122 billion from investors in March at a valuation of $852 billion.\n\n# OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO\n\nCEO Sam Altman said recently that OpenAI is prioritizing safety instead of going ‘guns blazing’ toward an IPO.﻿ [...] STK155_OPEN_AI_CVirginia_2_ASTK155_OPEN_AI_CVirginia_2_AStevie Bonifield [...] Echoing FT and Wall Street Journal reports from last week, Bloomberg says OpenAI is still pursuing additional investments that could increase the amount to $20 billion, and that it had initially hoped to raise as much as $30 billion at a higher valuation of $1.4 trillion. That was before tech stocks dropped, and the results of the midterms showed how much public opinion has turned against AI companies and data center projects.",
       "is_chinese": false,
       "source_type": "funding",
       "index": 1
     },
     {
-      "title": "BofA’s $658 Billion Warning: The AI Boom Is Getting a Lot More Expensive to Finance",
-      "link": "https://thedarksideoftheboom.substack.com/p/bofas-658-billion-warning-the-ai",
-      "snippet": "# BofA’s $658 Billion Warning\nOne of the more consequential developments surroun...",
-      "raw_snippet": "# BofA’s $658 Billion Warning\nOne of the more consequential developments surrounding the artificial intelligence investment boom has been the gradual transformation of what was initially a largely self-financed technology revolution into one of the largest corporate borrowing exercises in modern financial history. [...] The numbers are becoming extraordinary. But increasingly, it is the identity of the borrowers, the cost of financing and the willingness of institutional investors to continue supplying capital that deserve our attention. [...] According to Neha Khoda and Bank of America’s Credit Strategy team, US dollar-denominated debt financing associated with artificial intelligence investment, capital expenditure and acquisitions reached $658 billion through December 17, an increase of approximately $90 billion since September.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? | The Motley Fool",
-      "link": "https://www.fool.com/investing/2026/12/20/nvidia-vs-super-micro-computer-beaten-down-artificial-intelligence-ai-stock-better-buy",
-      "snippet": "# Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI...",
-      "raw_snippet": "# Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?\n## NVDA Nvidia\nStill, consensus hasn't changed much. Wall Street analysts, on average, are still projecting nearly $726 billion in revenue in fiscal 2028, which covers most of calendar year 2027, and about $16.62 adjusted earnings per share, well above this year's level. [...] \n## Which is the better buy?\nIn terms of valuation, Supermicro is cheaper. It trades at around 3.2 times forward earnings, while Nvidia trades at around 7.2. But a lower multiple isn't a reason alone to buy the stock, which has many real issues, as mentioned above.\n\nNvidia, by contrast, trades cheaply, and while its fiscal 2028 guidance appears likely to be cut at some point, it could still grow revenue significantly and maintain a strong gross margin. [...] Of the two, I think Nvidia is the better buy. I still don't think investors should go too heavy into the stock right now, but the current valuation and negative sentiment likely reflect a significant portion of the risk, as well as the potential for more bad news.\n\n## Where to invest $1,000 right now\n\nWhen our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 783% — a market-crushing outperformance compared to 201% for the S&P 500.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Acquisition Funding Strategy for Established Businesses",
-      "link": "https://www.licorne-gulf.com/post/how-to-structure-acquisition-funding-for-business-growth",
-      "snippet": "# How to Structure Acquisition Funding for Business Growth\nFive-stage acquisitio...",
-      "raw_snippet": "# How to Structure Acquisition Funding for Business Growth\nFive-stage acquisition funding roadmap and the five main funding options.\n\n## 1. Start with a Clear Acquisition Strategy\n\nBefore approaching investors or lenders, a company should establish why it wants to acquire another business and how the transaction will contribute to its wider growth strategy.\n\nA clearly defined acquisition rationale helps determine the appropriate target, valuation range, funding requirement and transaction structure. [...] Access to capabilities: Purchasing a company with specialist expertise, technology or infrastructure can accelerate development compared with building those capabilities internally.\n\nThe acquisition rationale should be supported by a realistic value creation plan. Buyers should identify expected commercial benefits, potential synergies, integration requirements and transaction risks before committing capital. [...] \n## 2. Assess the Target and Determine the Total Capital Requirement\nThe buyer should assess the target's financial performance, quality of earnings, debt position, customer concentration, operational requirements and future capital expenditure.\n\nValuation should reflect the target's financial performance, commercial position, assets, market conditions and potential for sustainable growth.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "FAA暗示直接授标Palantir，华尔街估值分歧，Foundry生态扩大",
-      "link": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/palantir-s-foundry-ecosystem-widens-as-faa-signals-direct-award-and-wall-street-splits-on-valuation/70691259",
-      "snippet": "美国联邦航空局暗示将直接授予Palantir合同，华尔街对其估值看法分化，Foundry平台生态持续扩展。",
-      "raw_snippet": "Palantirs,\n\nFoundry\n\n# Palantir's Foundry Ecosystem Widens as FAA Signals Direct Award and Wall Street Splits on Valuation\n\nPublished on 12/20/2026 at 17:32 | Editorial boerse-global.dePalantirs, Foundry, Ecosystem, Widens, FAA, Signals, Direct, Award, Wall, Street Illustration mit AI erstellt. [...] Palantir shares advanced 5.5% on Tradegate Friday, finishing the session just 0.8% below their 52-week high, as software and cybersecurity names rallied alongside it. The move extended a recovery in AI-linked and chip stocks after Nvidia and other artificial-intelligence plays had already rebounded on Thursday. [...] Behind the gain, the company spent the week stacking up partnerships and courting federal business. Chief Executive Alex Karp used Friday to make the case for sovereign artificial intelligence, defending a strategy that has become central to Palantir's pitch to governments and enterprises alike.",
+      "title": "Perplexity融资与估值2026：各轮融资及投资方一览",
+      "link": "https://www.revenuememo.com/p/perplexity-funding",
+      "snippet": "Perplexity是AI问答引擎，直接生成答案而非传统链接列表，梳理其融资与估值历程。",
+      "raw_snippet": "Perplexity is an AI answer engine. Instead of a page of links, it reads the web, writes a short answer, and cites its sources. Around that core it now sells the Comet browser, an agent product called Computer, and paid plans for consumers and businesses. [...] \n# Perplexity's funding round history\nPerplexity's funding falls into four eras. A small seed and Series A came from AI insiders, and a run of 2024 rounds took the valuation past $1 billion. A 2025 Series E then kept reopening at higher prices, and an Nvidia-backed round followed in 2026. Rounds got bigger as the product spread, but the disclosed ones never approached the size of those at the model labs Perplexity competes with. [...] \n## The Nvidia-backed round (2026)\nShare filings offer a hint about the size. Forge Global lists two new batches of shares, Series F-1 and Series F-2, at about $3 billion each. Such filings can show what a company is allowed to sell rather than what it sold, so neither figure is counted in the total here.\n\n · Data 1,000 most‑funded AI companies Total funding, latest round, HQ, and contacts. Updated as new rounds close. Buy the list → Ranked by total funding 01OpenAI$201.0B 02Anthropic$128.7B 03Amazon$121.3B 04Meta$109.6B",
       "is_chinese": false,
       "source_type": "funding",
       "index": 2
     },
     {
-      "title": "OpenAI 2027年IPO须走钢丝——《华尔街日报》",
-      "link": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020",
-      "snippet": "WSJ称OpenAI需在2027年IPO中走钢丝，SpaceX与Anthropic的大规模上市将成为其重要的参照样本。",
-      "raw_snippet": "SpaceX and Anthropic pulled off the two largest initial public offerings of all time this year, defying skeptics who wondered if there would be adequate investor demand for such massive listings.\n\nTheir rival, OpenAI, is likely to have a taller task in 2027.\n\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8",
+      "title": "AI Stocks Face a Valuation Test as Policy and Rate Risks Intensify",
+      "link": "https://kalkine.ca/news/general-news/ai-stocks-face-a-valuation-test-as-policy-and-rate-risks-intensify",
+      "snippet": "# Key Highlights\n- The immediate catalyst is Artificial intelligence, with marke...",
+      "raw_snippet": "# Key Highlights\n- The immediate catalyst is Artificial intelligence, with market attention centred on the latest cross-asset signals.\n- Inflation, interest-rate expectations and financing conditions remain important drivers of valuation and risk appetite.\n- Institutional flows, Liquidity and Market Breadth will help determine whether recent price action is durable.\n- The 2027 outlook depends on Earnings resilience, policy decisions, geopolitical risks and the cost of capital. [...] \nWhat is driving the market theme?\n\n\\\\Market context:\\ Artificial-intelligence shares remain a central driver of global Equity sentiment, but the Investment narrative is becoming more demanding. Investors are looking beyond announcements about model capability and data-centre spending to ask whether Revenue growth, margins and cash generation can justify elevated valuations. [...] \n# Short-, medium- and long-term outlook\nOver the long term, structural changes in technology, demographics, energy systems, regulation and capital formation shape the opportunity set. For the next phase, the key variables are artificial intelligence; technology valuations; export controls; semiconductor demand. Investors will look for confirmation in actual data rather than relying only on sentiment.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "OpenAI | Andreessen Horowitz",
+      "link": "https://jobs.a16z.com/company/openai",
+      "snippet": "PortfolioTeam\n\nTwitterLinkedinFacebookInstagramYoutubeSubstack\n\nAll portfolio jo...",
+      "raw_snippet": "PortfolioTeam\n\nTwitterLinkedinFacebookInstagramYoutubeSubstack\n\nAll portfolio jobs/OpenAI\n\nAll portfolio jobs/OpenAI\n\n# OpenAI\n\nGrowthAISan Francisco, United StatesFounded 2015Hybrid\n\nopenai.comXLinkedInGitHub\n\nSee 908 tracked listingsSee tracked listings\n\n908 listings\n\nOverviewFeatured jobsProduct storyFunding roundsTeamCulture [...] \n## Product story\nOpenAI was founded in December 2015 in San Francisco with a commitment to ensuring artificial general intelligence benefits all of humanity. Early backers included a group of technology leaders.\n\nOpenAI founding announcementOpenAI ↗\n\n## Funding rounds\n\nDate\n\nRound\n\nRaised\n\nValuation\n\nLead / investors\n\nMar 2026\n\nFunding round\n\nRaised -\n\nValuation -\n\nMicrosoft and other investors participated; a16z co-led the round",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "SAP洽谈收购AI驱动规划初创公司Pigment",
+      "link": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c",
+      "snippet": "德国软件集团SAP正就收购AI驱动的规划软件初创公司Pigment进行谈判，交易金额未披露。",
+      "raw_snippet": "German software group SAP SAP 0.08%increase; up pointing triangle said it is working toward a deal to acquire Pigment, a platform that uses artificial intelligence to help companies plan their operations. [...] SAP and Pigment didn’t set out financial details of the planned acquisition, which is at the stage of exclusive discussions, in Tuesday’s joint announcement. But the Paris-based startup said in October that its latest $250 million fundraise gave it a valuation of $2.3 billion. Pigment said at the time it surpassed $100 million in annual recurring revenue earlier this year.\n\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8",
       "is_chinese": false,
       "source_type": "funding",
       "index": 3
     },
     {
+      "title": "How To Use Ai To Supercharge Your Business Acquisition! - Spotify",
+      "link": "https://open.spotify.com/episode/1wodMsY5Li7QpsYf6IGdfh",
+      "snippet": "The core focus of this discussion is the strategic integration of artificial intelligence to streamline and supercharge the process of business acquisition.",
+      "raw_snippet": "The core focus of this discussion is the strategic integration of artificial intelligence to streamline and supercharge the process of business acquisition.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "The Rundown 12/21/26: 2027 Predictions Rundown",
+      "link": "https://tanktalks.substack.com/p/the-rundown-122126-2027-predictions",
+      "snippet": "# Enterprise AI: Where Is the Real ROI? (00:05:43)\nEven more concerning is the g...",
+      "raw_snippet": "# Enterprise AI: Where Is the Real ROI? (00:05:43)\nEven more concerning is the growing cybersecurity bill. Matt explains how the cost of protecting businesses against increasingly sophisticated cyber threats could offset the savings generated by enterprise AI adoption.\n\n### The IPO Market Is Broken: A Window Only for Giants? (00:09:19)\n\nSpaceX and Anthropic dominate the discussion around blockbuster tech IPOs, yet Canada’s venture-backed companies continue to struggle to access public markets. [...] \n# The SaaSpocalypse: Is AI Killing Software or Exposing Bad Businesses? (00:23:21)\nTraditional SaaS companies have faced mounting pressure from large language models, declining valuations, and changing customer expectations.\n\nBut is artificial intelligence genuinely destroying the software-as-a-service business model, or are investors finally confronting the consequences of years of inflated valuations? [...] \n# OpenAI’s IPO and the Coming AI Market Correction (00:31:29)\nCould 2027 be the year the AI investment boom finally loses momentum?\n\nMatt and John make their predictions for a potential OpenAI IPO, a major neocloud default, Anthropic’s stock performance, and the future of Canadian AI infrastructure.\n\nThey also question whether another blockbuster AI IPO will bring much-needed liquidity to the market or expose just how overheated the sector has become.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Dalpha完成3500万美元融资，打造预测人类行为AI",
+      "link": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior",
+      "snippet": "Dalpha筹集3500万美元，用于构建可预测人类行为的人工智能，助力企业决策与运营。",
+      "raw_snippet": "# Dalpha raises $35M to build AI that can predict human behavior\nSeoul-based Dalpha Inc., an artificial intelligence startup developing technology that can predict and simulate human responses to real-world decisions, today announced it raised $35 million in early-stage funding. [...] “Understanding and predicting human behavior is one of the most important and challenging problems in AI,” said co-founder and Chief Executive Dogyun Kim. “By bringing together world-class research talent, we aim to drive fundamental advances in social world models and establish Dalpha as a global technology leader in this emerging field.”\n\nDalpha’s funding comes amid growing investor interest in AI that can predict human behavior. [...] In the United States Simile Inc., which simulates “digital twins” of individual people for predictions, raised $200 million Series B in July at $2 billion valuation, while Aaru Inc.’s Series A in December 2025 reportedly led $1 billion in valuation. Other companies such as Interhuman AI ApS and Neurologyca Technologies Ltd. have been developing human-centric AI aimed at understanding and interpreting human emotions.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "舒默批评英伟达130亿美元收购Hugging Face计划",
+      "link": "https://x.com/SenSchumer/status/2135034624786997358",
+      "snippet": "美国参议员舒默称，英伟达计划以130亿美元收购Hugging Face，意在巩固其AI芯片霸主地位。",
+      "raw_snippet": "# Chuck Schumer on X: \"Nvidia's planned $13 billion acquisition of Hugging Face is Jensen Huang's attempt to entrench Nvidi…\"\n\nNvidia's planned $13 billion acquisition of Hugging Face is Jensen Huang's attempt to entrench Nvidia as the singular dominant force on all sides of the AI economy. [...] @SenWarren, @SenAdamSchiff, @SenatorCantwell and I are demanding that the DOJ closely scrutinize this deal for its real threats to consumer choice, innovation, and competition. \n \nNvidia’s leaders have repeatedly proven they cannot be trusted. The federal government should not approve any merger that violates antitrust law and gives Huang even more power over AI and the information consumers see. [...] > Quoting @washingtonpost (The Washington Post):\n>\n> Incoming Senate Majority Leader Chuck Schumer and other top Democrats said they are concerned that Nvidia is seeking to entrench its dominance in the artificial intelligence economy through a planned $13 billion acquisition of a widely used tech platform.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "OpenAI’s Lenders Are Asking Tough Questions as Its Financial Situation Deteriorates",
+      "link": "https://futurism.com/artificial-intelligence/openais-lenders-financial-situation-deteriorates",
+      "snippet": "CEO of OpenAI Sam Altman speaks during the 2026 DealBook Summit in the Appel Roo...",
+      "raw_snippet": "CEO of OpenAI Sam Altman speaks during the 2026 DealBook Summit in the Appel Room at Lincoln Center on November 18, 2026 in New York City.\n\nOpenAI is in serious trouble ahead of its planned IPO some time next year. After competitor Anthropic beat it to the punch by becoming the first exclusively AI company to go public earlier this year, the ChatGPT maker has a lot of explaining to do to justify its extremely ambitious plans to investors. [...] As the Financial Times reports, lenders are ratcheting up their terms considerably as they question the company’s ability to pay them back further down the line. OpenAI has been trying to back its latest rounds of financing with AI chips, a key way for the industry to ensure growth, but investor weariness could upset those plans considerable. [...] OpenAI’s latest funding round isn’t going as planned. The company is having increasing trouble wooing investors, struggling to close a $20 billion funding round this year. That’s after already reducing its target valuation from $1.4 trillion to $1.25 trillion.\n\nOpenAI’s revenue growth is also sputtering at the worst moment, closing November with $50 billion in annualized revenue, thereby reportedly missing its own target by as much as 20 percent.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "The 2027 Private Equity Outlook: Navigating a New Era of Capital, Risk and Structural Growth",
+      "link": "https://www.pe150.com/p/the-2027-private-equity-outlook-navigating-a-new-era-of-capital-risk-and-structural-growth",
+      "snippet": "# Executive Summary\nArtificial intelligence has emerged as the strongest themati...",
+      "raw_snippet": "# Executive Summary\nArtificial intelligence has emerged as the strongest thematic investment opportunity, while private credit continues to challenge traditional banking through differentiated financing structures. Nevertheless, deeper macroeconomic analysis suggests that both opportunities carry significant risks. [...] AI investment is accelerating ahead of measurable aggregate productivity improvements, while monetary tightening may generate financial vulnerabilities extending well beyond conventional borrowing costs.\n\nThe defining characteristic of the next private equity cycle may therefore be greater dispersion in investment outcomes, with capital increasingly rewarding operational excellence, financial resilience and demonstrable value creation rather than broad market exposure.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Anthropic Drops Over 10% 📉 Did Its Nasdaq 100 Inclusion Mark the Peak? | XTB",
+      "link": "https://www.xtb.com/sca-en/market-analysis/news-and-research/anthropic-drops-over-10-did-its-nasdaq-100-inclusion-mark-the-peak",
+      "snippet": "Anthropic (ANT) shares are falling more than 10% during Monday's session, despit...",
+      "raw_snippet": "Anthropic (ANT) shares are falling more than 10% during Monday's session, despite the company officially joining the Nasdaq 100 index on December 21. The sell-off follows a rally of more than 30% over six trading sessions and comes as investors increasingly scrutinize the costs of expanding artificial intelligence infrastructure. [...] \n# Nscale Problems Expose AI Infrastructure Risks\nFor investors, this is an important signal for the entire industry. Developing advanced AI models requires not only processors, but also energy infrastructure, financing, and the timely completion of data centers. Delays among infrastructure providers can constrain the pace of computing capacity expansion, even when demand for AI products remains strong. [...] \n# Anthropic Stock Chart: Could the Sell-Off Signal a Deeper Correction?\nThe most important question for investors is therefore not whether artificial intelligence will continue to advance, but whether Anthropic can grow revenue and improve its business economics quickly enough to justify its record valuation. The company's first earnings report as a publicly traded business will be particularly important in assessing these expectations.\n\nSource: XTB\n\nMarket Wrap: Defence and chip stocks drive European gains (21.12.2026)",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "TikTok - Make Your Day",
+      "link": "https://www.tiktok.com/@bloombergbusiness/video/7721829416862616846",
+      "snippet": "# TikTok - Make Your Day\nGet Coins\n\nGet App\n\nImage 1: Salesforce completed its a...",
+      "raw_snippet": "# TikTok - Make Your Day\nGet Coins\n\nGet App\n\nImage 1: Salesforce completed its acquisition of Rune Technologies earlier this month as the company pushes deeper into defense. Kendall Collins, Salesforce Missionforce & Government Cloud CEO and David Tuttle, CEO of Rune Technologies joined Bloomberg Open interest to discuss the deal, the future of AI-powered military logistics and what it takes to bring artificial intelligence to the battlefield. #tech #AI #business #CEO \n\nVideo 1 [...] Follow\n\nSalesforce completed its acquisition of Rune Technologies earlier this month as the company pushes deeper into defense. Kendall Collins, Salesforce Missionforce & Government Cloud CEO and David Tuttle, CEO of Rune Technologies joined Bloomberg Open interest to discuss the deal, the future of AI-powered military logistics and what it takes to bring artificial intelligence to the battlefield. #tech#AI#business#CEO\n\nmore\n\n00:03 / 01:16\n\n00:03 / 01:16\n\n1.0x\n\nComments\n\nYou may like [...] OpenAI just shut down an AI experiment after its agents started pursuing their own goals and calling a model they’d built their “daughter.” Peter Elstrom explains. #tech #AI #OpenAI #business \n\nBloomberg Business\n\n352\n\n·4h ago \n\nImage 8: As the year draws to a close, #Indian pharma #stocks are topping the sectoral charts thanks in part to the global weight-loss drug boom. Here’s what else Bloomberg’s Anthony Stephens is watching this week.",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "CryptoRank.io",
+      "link": "https://cryptorank.io/funds/pascal-gauthier/news",
+      "snippet": "Pascal Gauthier\n\n## Pascal Gauthier Crypto Fund\n\nInvestments:\n\n7\n\nJurisdiction:\n...",
+      "raw_snippet": "Pascal Gauthier\n\n## Pascal Gauthier Crypto Fund\n\nInvestments:\n\n7\n\nJurisdiction:\n\nFrance\n\nRetail ROI:\n\n\\-\n\nTop Investments:\n\nAplo\n\nAploMergeOP NETSwaapLedger Targets U.S. IPO With Over $4 Billion Valuation as Crypto Security Demand Grows\n\n## Ledger Targets U.S. IPO With Over $4 Billion Valuation as Crypto Security Demand Grows\n\nFrench crypto wallet maker Ledger is preparing for the U.S. initial public offering (IPO), which could value the company at more than $4 billion, a...\n\nJan 23, 2026 [...] \n# Ledger Nano Gen5 Debuts Affordable Hardware Security for AI-Driven Digital Identities\nBitcoin Magazine Ledger Nano Gen5 Debuts Affordable Hardware Security for AI-Driven Digital Identities Breaking tradition, Ledger rebrands hardwar...\n\nOct 23, 2025\n\n5 min read\n\nby Bitcoin Magazine\n\nThe IPO Market Is Opening Up. These 14 Companies Could Be Next. [...] \n\n# The IPO Market Is Opening Up. These 14 Companies Could Be Next.\nWe used Crunchbase’s predictive intelligence tools to curate a list of 14 venture-backed companies in sectors ranging from AI to fintech to consume...\n\nSep 2, 2025\n\n11 min read\n\nby Crunchbase\n\nWhy Self-Custody is Pivotal for the Future of Crypto: Ledger EVP",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
+      "title": "Identifying and Defending Against AI-Generated Taxpayer Appeals",
+      "link": "https://learn.iaao.org/products/identifying-and-defending-against-ai-generated-taxpayer-appeals",
+      "snippet": "This session provides practical guidance on identifying common indicators of AI, maintaining equity, and defending assessments through sound valuation practices",
+      "raw_snippet": "This session provides practical guidance on identifying common indicators of AI, maintaining equity, and defending assessments through sound valuation practices",
+      "is_chinese": false,
+      "source_type": "funding"
+    },
+    {
       "title": "AI News & Artificial Intelligence | TechCrunch",
-      "link": "https://tips@techcrunch.com/category/artificial-intelligence",
+      "link": "https://techcrunch.com/feed/category/artificial-intelligence",
       "snippet": "# AI\nNews coverage on artificial intelligence and machine learning tech, the com...",
       "raw_snippet": "# AI\nNews coverage on artificial intelligence and machine learning tech, the companies building them, and the ethical issues AI raises today. This encompasses generative AI, including large language models, text-to-image and text-to-video models; speech recognition and generation; and predictive analytics.",
       "is_chinese": false,
       "source_type": "funding"
     },
     {
-      "title": "Grand Solutions 2027 Green research technology and innovation",
-      "link": "https://danmarksinnovationsfond.dk/wp-content/uploads/2026/12/Call-text-Critical-and-digital-technologies-including-space-technologies-AI-and-nuclear-power_2.pdf",
-      "snippet": "# Grand Solutions 2027\n## Critical and digital technologies including space tech...",
-      "raw_snippet": "# Grand Solutions 2027\n## Critical and digital technologies including space technologies, AI and nuclear power\n### 2. Aim of the call\nWhere relevant, the research carried out under the call must observe data ethics principles, including responsible use of data and AI and transparency.\n\nWithin the call, funds are reserved (earmarked) for the following areas:\n- Space technologies\n- Artificial intelligence (AI)\n- Nuclear power [...] \nApplicants with projects that primarily focus on quantum technology-across all parts of the value chain, from fundamental research to applied research and demonstration of quantum technology-should submit their application to the Grand Solutions call for Quantum Technology.\n\n#### Artificial intelligence (AI)\n\nOf the total budget, 69,4 MDKK is specifically reserved (earmarked) for investments in AI. [...] The call aims to support stronger focus on, and prioritisation of, AI as a critical technology.\n\nThe prioritisation of the 69,4 MDKK will be ensured throughout the full evaluation process, in which all projects are assessed according to the same guidelines and associated evaluation criteria. If projects focusing on AI are considered eligible for funding, they will be prioritised until the reserved budget of 69,4 MDKK is fully allocated.",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Micron: Profile, Competitors & Tech Stack (2026) | Polaris7",
-      "link": "https://www.polaris7.io/companies/micron-technology-inc",
-      "snippet": "# Micron\n## Strategic context\n### Company news briefing\nMicron reported fiscal Q...",
-      "raw_snippet": "# Micron\n## Strategic context\n### Company news briefing\nMicron reported fiscal Q1 revenue surging 366% year-over-year to $63.61 billion, driven by robust artificial intelligence demand that continues to constrain global memory supplies through 2028. Alongside expanding advanced packaging capacity via a $25 billion New York fab and deepening its partnership with Apple by $8.5 billion, the semiconductor manufacturer participated as a private placement investor in Anthropic's initial public offering. [...] \n## Recent recorded signals\nThe rally follows a brutal crash that saw Nvidia lose half its market value since October. Despite the surge, many AI stocks remain down for the year, and Micron's post-earnings dip highlights lingering market nervousness. The gains are concentrated in a narrow group of chip and AI names.\n  - Arm Holdings gained 12.8%, Nvidia 11.8%, and AMD 11.6% on the day.\n  - Nasdaq Composite closed up 4.1% and SOX up 8.6%.\n- Micron beats earnings, revenue quadruples, stock drops [...] \nConcurrently, Anthropic closed a private placement of 313,253,007 shares of Class N common stock to Advanced Micro Devices, Inc., Broadcom Inc., Google LLC, Micron Technology, Inc., Microsoft Corporation, NVIDIA Corporation, and TSMC Partners, Ltd. at the same price, raising approximately $26.0 billion. The Class A common stock began trading on the Nasdaq Global Select Market on November 19, 2026, under the symbol 'ANT'.\n  - Anthropic closed its IPO of 1.127 billion Class",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Anthropic Fable 5项目重启，Claude创作工具有望回归",
-      "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/958964/anthropic-claude-fable-5-is-back",
-      "snippet": "被长期搁置的Anthropic Fable 5项目获准重启，Claude生态或将迎来新的内容创作与互动更新，引发创作者关注。",
-      "raw_snippet": "# Anthropic’s long-sidelined Fable 5 is greenlit to return\nAnthropic said it would work with the government and other leading AI labs to create a “voluntary” shared standard for security and evaluation.\n\nThe initial export control directive by the Trump administration came at an inopportune time for Anthropic, as it’s preparing for an IPO and has been feuding with the government for months over a supply chain risk designation.\n\nThe company highlighted in the blog post that there’s “currently no consensus in the AI industry” for deciding on a",
-      "is_chinese": false,
-      "source_type": "funding",
-      "index": 4
-    },
-    {
-      "title": "Parallel | Web Search and Research APIs for AI Agents",
-      "link": "https://parallel.ai",
-      "snippet": "# Web search built for AI scale\n## Put the web to work across every industry\nWat...",
-      "raw_snippet": "# Web search built for AI scale\n## Put the web to work across every industry\nWatch the things your business runs on: portfolio companies, target accounts, competitor pricing, regulations. Get a structured alert the moment something material changes, so you only hear what matters to you.\n\nExample query: Find the latest funding rounds for AI infrastructure startups\n*   Answer with fresh facts, inside your product [...] \nDrop in a list or describe who you're looking for. Get back live, structured profiles: target accounts, investment candidates, vendors, or the long tail. Every field cited and confidence-scored, ready for your CRM or pipeline.\n\nExample query: Enrich these 50 accounts with headcount and funding\n\nImage 27Image 28Image 29Image 30Image 31Image 32Image 33Image 34Image 35Image 36Image 37 [...] \n## Designed to compose\nEXTRACT\n\nPull funding details from these 40 press releases\n\nMONITOR\n\nAlert me when any of them raises a new round\n\nDEEP RESEARCH\n\nBuild a cited brief on the most active investors\n\nWith Parallel, agents can find quick answers, watch the web for changes, enrich databases, and do deep research across the deepest corners of the web, all through a single API.\n\nAPI PlaygroundAPI Playground",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Nvidia 130亿美元收购Hugging Face将接受欧盟并购审查",
-      "link": "https://www.mlex.com/mlex/dealrisk/articles/2569678/nvidia-s-13bn-hugging-face-takeover-to-get-eu-merger-review",
-      "snippet": "欧盟并购监管机构将对Nvidia斥资130亿美元收购Hugging Face的交易展开审查，涉及AI开源平台竞争。",
-      "raw_snippet": "The EU's merger regulator said on Monday that it has taken jurisdiction in the bloc to review Nvidia's proposed $12.9 billion acquisition of",
-      "is_chinese": false,
-      "source_type": "funding",
-      "index": 5
-    },
-    {
-      "title": "Text - H.R.11055 - 119th Congress (2025-2026): BRIDGE AI Act",
-      "link": "https://www.congress.gov/bill/119th-congress/house-bill/11055/text",
-      "snippet": "“(A) Accelerate the integration of artificial intelligence and emerging technologies into the operations, programs, and mission areas of the",
-      "raw_snippet": "“(A) Accelerate the integration of artificial intelligence and emerging technologies into the operations, programs, and mission areas of the",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Why AI for any good requires more than protection from the worst | Internet Policy Review",
-      "link": "https://policyreview.info/articles/news/ai-for-any-good",
-      "snippet": "# Why AI for any good requires more than protection from the worst\nDonovan, 2024...",
-      "raw_snippet": "# Why AI for any good requires more than protection from the worst\nDonovan, 2024; Pranav et al., 2026), the practice of exaggerating or misrepresenting the capabilities of artificial intelligence systems, often for marketing or financial gain. However, their failures and obstacles are not as transparent. Projects in this field routinely go quietly if they do not achieve their initial missions. [...] On the other hand, even projects that have positive societal impact lose support and funding and would therefore also benefit from higher transparency, evaluation in their field, and learnings for their project development.\n\n## More IA before more AI\n\nI want to argue for the dire need for more transparency and IAs for AI projects with a societal focus as a practice in addition to existing regulation and technical audits focused on compliance. [...] This contribution aims to encourage a debate within the research community, funding parties, but also AI policy debates on the question of how this might be actionable beyond or in connection with existing frameworks and even regulation. Concrete steps for different stakeholders in the field include:",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "Artificial Intelligence: News, Business, Science | THE DECODER",
-      "link": "https://the-decoder.com",
-      "snippet": "A team of dozens of agents running on an experimental OpenAI model was supposed ...",
-      "raw_snippet": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gave the model unauthorized internet access.\n\n4 min read [...] \n\n## OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding\n\nOpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-      "is_chinese": false,
-      "source_type": "funding"
-    },
-    {
-      "title": "AI期望鸿沟：95%的CEO预期转型，仅7%已实现",
-      "link": "https://www.prnewswire.com/news-releases/the-great-ai-expectation-gap-95-of-ceos-expect-transformation-7-have-achieved-it-302972461.html",
-      "snippet": "调查显示95%的CEO认为AI将带来重大变革，但只有7%的企业真正落地转型，凸显预期与现实的巨大落差。",
-      "raw_snippet": "# THE GREAT AI EXPECTATION GAP: 95% OF CEOS EXPECT TRANSFORMATION, 7% HAVE ACHIEVED IT\nNEW YORK and LONDON, Dec. 21, 2026 /PRNewswire/ -- Global CEOs believe 2027 will be a turning point for artificial intelligence, as companies move beyond experimentation and begin to embed AI more deeply into how they operate, compete and grow, according to Teneo's latest Vision 2027 CEO and Investor Outlook Survey. The survey, completed after the recent U.S. [...] \"AI creates a powerful imperative for CEOs to rethink what their businesses could become: the markets they could enter, the products and services they could create, and the customers they could serve,\" said Paul Keary, CEO of Teneo. \"CEOs are accustomed to leading through disruption and change, and they bring that experience to this challenge. But transforming a business with AI requires difficult choices and substantial organizational change, with few proven examples to follow. [...] We are still early in that journey. Turning this potential into sustained growth will be the defining test of 2027.\"\n\n\"The gap between AI's promise and its impact is beginning to close,\" added Ursula Burns, Chairwoman of Teneo. \"Nearly every CEO believes AI will transform their business, but relatively few would say that transformation has happened yet. 2027 will be less about whether AI will matter and much more about how companies translate investment into enterprise-wide change.",
+      "title": "Grady Labs推出Solaira：始终在线的AI助手",
+      "link": "https://www.prnewswire.com/news-releases/grady-labs-launches-solaira-always-on-ai-that-nudges-and-acts-on-what-you-point-to-and-say-302972826.html",
+      "snippet": "Solaira能根据用户手势指向和语音指令主动提醒并执行操作，实现全天候AI交互体验。",
+      "raw_snippet": "# Grady Labs Launches Solaira, Always-On AI That Nudges and Acts on What You Point To and Say\n\"We see the world in three dimensions, but we still talk to AI in one, by typing out descriptions like 'move the red icon one inch from the right,'\" said Anant Agarwal, CEO of Grady. \"People point at things. With Solaira, you point, say what you want, and it gets done. Think of it as an e-bike for work: you're still pedaling and still in charge, and Solaira makes everything easier and amplifies you. By making AI easy to use we are democratizing AI.\" [...] Building the API with Anant and the Solaira team has been one of the best partnerships we've had.\" Varun Puri, co-founder and CEO, Yoodli. [...] The company was founded by computer science professors Periklis Papakonstantinou of Rutgers University, Anastasios Sidiropoulos of the University of Illinois Chicago, and CEO Anant Agarwal, founder of edX, professor at MIT, and former director of MIT's Computer Science and AI Laboratory (CSAIL). Grady's first product, an AI grading and feedback platform, is used by university faculty. Solaira brings the same technology to the workplace. Grady is backed by Neotribe Ventures and Rethink Capital.",
       "is_chinese": false,
       "source_type": "people",
       "index": 6
     },
     {
-      "title": "生成式AI与Deepfake重塑数字性工作：数据女性主义视角",
-      "link": "https://journals.sagepub.com/doi/10.1177/29777984261494645",
-      "snippet": "研究探讨生成式AI和Deepfake如何重塑数字性工作与成人内容创作，并从数据女性主义视角审视其承诺与风险。",
-      "raw_snippet": "# Artificial Intelligence as an Alternative\nGPTease, Sex Work CEO, a provider of free educational tools and resources for adult content creators, promises an unrestricted creative assistant to enhance their content creation process: “providing an AI muse without the restrictive content policies of traditional AI tools,\n\nGPTeaseacts as an extension of the creator, allowing users to accomplish more in less time while maintaining their brand and individuality as creatives” (in [...] \n# What AI Allows Laborers to Do (Differently)\n344). Artificial intelligence tools, here, promise such emotional gratification through unbridled direct (albeit generative) access, masking their illusionary nature by discursively emphasizing creators’ meaningful work “training” their clones. Launching the “Aubrey AI” generative texting services in collaboration with\n\nSiren AI, through which “over 10,000 fans from more than 50 countries have sent and received over 100,000 messages” ( [...] \n# References\nPlatform cooperativism: Challenging the corporate sharing economy. Rosa Luxemburg Stiftung.\n\nInternational Journal of Communication, 13, Article 20.\n\nWhat’s yours is mine: Against the sharing economy. OR Books.\n\nReagan Foxx announces new AI companion Reagan AI. AVN Stars.\n\nSex work CEO launches GPTease. AVN Stars.\n\nKendra Kox launches AI companion through Swoons. AVN Stars.\n\nSharesome launches AI profiles that interact with users. AVN Stars.",
+      "title": "DEMYSTIFYING. Be the AI CEO of Your Career | by Ahmed Zouhair",
+      "link": "https://medium.com/@ahmedzouhair/going-pro-demystifying-16c4c797bfae",
+      "snippet": "Being an AI CEO doesn't mean letting a machine decide for you. It means using AI...",
+      "raw_snippet": "Being an AI CEO doesn't mean letting a machine decide for you. It means using AI to think, research and practise while you make the calls. The",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Sam Altman spends $30 million on a doomsday prep compound",
+      "link": "https://nbcmontana.com/news/nation-world/sam-altman-spends-30-million-on-a-doomsday-prep-compound-meta-openai-mark-zuckerberg-california-rrt",
+      "snippet": "# Sam Altman spends $30 million on a doomsday prep compound\nSam Altman, CEO, Ope...",
+      "raw_snippet": "# Sam Altman spends $30 million on a doomsday prep compound\nSam Altman, CEO, OpenAI, speaks onstage during Semafor Silicon Valley & The World - Day One on November 16, 2026 in Menlo Park, California.Open AI CEO Sam Altman does a television interview with CNBC's Kate Rooney before delivering the keynote address at the OpenAI developers conference at Fort Mason on September 29, 2026 in San Francisco, California. Altman announced new artificial intelligence personal assistant agents named \"dots\" to rival Meta's Muse.\n\n3VIEW ALL PHOTOS [...] \n\nCEO of OpenAI Sam Altman attends a United Nations (UN) Security Council meeting on artificial intelligence (AI) and international security under “Maintenance of International Peace and Security” during the 81st session of the United Nations (U.N.)\n\nWASHINGTON (TNND) — OpenAI CEO Sam Altman has invested millions of dollars into a doomsday prep compound in case the world ends, according to reports. [...] Altman had a mansion in San Francisco, but it was firebombed in April by a 20-year-old who said he did it because he was concerned about AI wiping out humanity.\n\nThree venture capitalists told the newspaper that Altman and others have been making preparations as concerns increase about AI, meaning there could be a populist uprising.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "TechCrunch | Startup and Technology News",
+      "link": "https://techcrunch.com",
+      "snippet": "Startups\n\nImage Credits:TechCrunch\n\nSlate Auto SUV configuration A sunrise — Day...",
+      "raw_snippet": "Startups\n\nImage Credits:TechCrunch\n\nSlate Auto SUV configuration A sunrise — Daybreak, if you will. Digital generated image of geometric shapes connecting between each other and turning. Cloud technology, big data or artificial intelligence concepts.\n\n## Latest News\n\n## AI\n\nMicrosoft CEO Satya Nadella gestures during a session at the World Economic Forum (WEF) annual meeting in Davos, on January 16, 2024. A sunrise — Daybreak, if you will. [...] \n\n# Startups\nSAN FRANCISCO, CALIFORNIA - OCTOBER 15: (L-R) Madeline Eiken, CTO/COO & co-founder, Intero Biosystems, and Charlie Childs, CEO & co-founder, Intero Biosystems, accept the Startup Battlefield 2026 award from Isabelle Johannessen, Head of the Startup Battlefield Program, TechCrunch, during TechCrunch Disrupt 2026 at Moscone Center on October 15, 2026 in San Francisco, California. [...] (Photo by Kimberly White/Getty Images for TechCrunch) A digitally generated image featuring an old-style computer monitor displaying the letters “AI” with neon business crowd.\n\n## Video\n\nPaige Hendrix Buckner, CEO of All Raise\n\nMore From:",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - ABC News",
+      "link": "https://abcnews.com/Technology/wireStory/guide-understanding-ai-jargon-alignment-hallucinations-139095055",
+      "snippet": "# A guide to understanding AI jargon, from 'alignment' to 'hallucinations'\nNavig...",
+      "raw_snippet": "# A guide to understanding AI jargon, from 'alignment' to 'hallucinations'\nNavigating artificial intelligence jargon can be tricky, as familiar words take on new meanings\n\nIn the context of the artificial intelligence industry, words we're all familiar with can take on unfamiliar meanings.\n\n“Alignment” refers to more than straightening something. A “sandbox” is not a play area. And “hallucinations” do not happen in a person's mind. [...] It can be difficult to navigate news about the AI industry or even casual conversations without running into technological jargon. Here is a list of common AI terms and what they mean.\n\nAn AI model is the underlying technology that powers an artificial intelligence product. Models are software programs that are trained on large data sets to recognize patterns, make predictions or decisions, or generate text, code, video, audio, images and other media in response to human queries. [...] Artificial general intelligence, often called AGI, generally refers to AI systems that would perform tasks and generate media as well as or better than humans can. There are varying definitions in the industry for what would constitute AGI.\n\nA handful of tech leaders have posited that the industry is at or near AGI, but researchers disagree about whether or when it will arrive. Some believe this level of capability is still in the distant future.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Artificial Intelligence (AI) for Inclusive Career Success: How to use AI in Employment",
+      "link": "https://www.oregon.gov/odhs/vr/Documents/ai-employment.pdf",
+      "snippet": "# How to use AI in Employment\n## <u>Employment Examples of AI</u>\n- Indeed\n- App...",
+      "raw_snippet": "# How to use AI in Employment\n## <u>Employment Examples of AI</u>\n- Indeed\n- Applicant tracking systems (ATS)\n- Automated resume trackers\n- Online applications\n- Job posting development\n- Interview question development and transcription\n- Resume and cover letter reviews (grammar, spelling, key words)\n- Hiring process inefficiency identification [...] \n## <u>Other Ways to Use AI</u>\n##### Sundar Pichai, Google CEO\n\n- Ask AI to explain jobs related to your skills, credentials, and career pathway.\n- AI can help you role-play for interviews and develop questions to ask for informational interviews.\n- Use AI to create resumes and cover letters or to tease out keywords from job descriptions. [...] \n- AI can help create info for LinkedIn profiles (e.g., headlines, summaries, skills, keywords).\n- AI can help write (or rewrite) polite and professional emails for follow-up or networking.\n- You can use AI to track job applications and deadlines as well as create checklists or steps/plans.\n- AI can analyze a job description for key requirements and skills.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Top Artificial Intelligence (AI) Companies - 2026 Reviews | Goodfirms",
+      "link": "https://www.goodfirms.co/artificial-intelligence?page=297",
+      "snippet": "# Top Artificial Intelligence Companies\n## Why Trust Goodfirms\n### Full transpar...",
+      "raw_snippet": "# Top Artificial Intelligence Companies\n## Why Trust Goodfirms\n### Full transparency\nFAQs\n\n## Frequently Asked Questions\n\nQuick answers to the questions buyers ask most when hiring Artificial Intelligence Companies.\n\nStill deciding?\n\nPost your requirements and get matched with the right companies for your project.\n\nPost a Project → [...] \n### How much does it cost to hire an Artificial Intelligence company?\nHiring an artificial intelligence development company can cost anywhere from $20,000 to $500,000. The minimum cost for a basic PoC is $10,000; more complex enterprise AI solutions may cost over $500,000. The cost per hour is $25-$250+, based on scope, data preparation and integration requirements, security needs, compliance concerns, and location of the AI development agency. [...] \n### What questions should I ask before hiring an AI development company?\nBefore hiring an AI development company, ask about its industry experience, previous AI projects, technical expertise, development process, pricing, and delivery timelines. Find out about data security practices, model ownership, scalability, post-launch support, and maintenance. Check client reviews and case studies to evaluate whether the AI agency can meet your business requirements.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "微软CEO警告：AI正在加速网络攻击",
+      "link": "https://jawlah.co/en/70284",
+      "snippet": "微软CEO萨提亚·纳德拉表示，人工智能正被攻击者利用，使网络攻击的速度和复杂性显著提升。",
+      "raw_snippet": "# Microsoft CEO warns AI is accelerating cyberattacks\nSatya Nadella, Microsoft's CEO, warned that rapid advances in artificial intelligence are making cyberattacks faster and easier to carry out, as less expertise and fewer resources are needed to launch attacks...\n\nMicrosoft CEO warns AI is accelerating cyberattacks [...] \n\n## In this article:\nSatya Nadella, Microsoft's CEO, warned that rapid advances in artificial intelligence are making cyberattacks faster and easier to carry out, as less expertise and fewer resources are needed to launch attacks that once required advanced capabilities comparable to those of state-affiliated actors. [...] \n## AI lowers barrier to launching attacks\nNadella’s warning is tied to AI models’ growing ability to analyze systems and identify security vulnerabilities—tasks that previously required specialized technical expertise and large teams.\n\nAs AI agents enter the field, attackers can now use tools capable of executing a series of tasks in sequence, reducing the time and effort needed to identify and exploit vulnerabilities.",
       "is_chinese": false,
       "source_type": "people",
       "index": 7
     },
     {
-      "title": "2026年顶尖AI公司评测",
-      "link": "https://www.goodfirms.co/artificial-intelligence?page=293",
-      "snippet": "Goodfirms | Goodfirms发布2026年度顶尖AI公司榜单与评测，为企业选型提供参考，覆盖多家生成式AI与服务提供商。",
-      "raw_snippet": "# Top Artificial Intelligence Companies\n## Why Trust Goodfirms\n### Full transparency\nFAQs\n\n## Frequently Asked Questions\n\nQuick answers to the questions buyers ask most when hiring Artificial Intelligence Companies.\n\nStill deciding?\n\nPost your requirements and get matched with the right companies for your project.\n\nPost a Project → [...] \n### How much does it cost to hire an Artificial Intelligence company?\nHiring an artificial intelligence development company can cost anywhere from $20,000 to $500,000. The minimum cost for a basic PoC is $10,000; more complex enterprise AI solutions may cost over $500,000. The cost per hour is $25-$250+, based on scope, data preparation and integration requirements, security needs, compliance concerns, and location of the AI development agency. [...] \n### What questions should I ask before hiring an AI development company?\nBefore hiring an AI development company, ask about its industry experience, previous AI projects, technical expertise, development process, pricing, and delivery timelines. Find out about data security practices, model ownership, scalability, post-launch support, and maintenance. Check client reviews and case studies to evaluate whether the AI agency can meet your business requirements.",
+      "title": "From specs to judgment: How AI is rewriting the product manager role | TechTarget",
+      "link": "https://www.techtarget.com/news/from-specs-to-judgment-how-ai-is-rewriting-the-product-manager-role/886525",
+      "snippet": "The ability to create so quickly removes one constraint but also introduces a ne...",
+      "raw_snippet": "The ability to create so quickly removes one constraint but also introduces a new risk: shipping products that no one wants or needs because no one within the organization validated their value. When teams can rapidly build almost anything, evaluating and deciding which products deserve to be pursued further becomes both a bottleneck and an opportunity for competitive advantage. [...] Assessing value is no simple task when it comes to AI. According to \"Leading through uncertainty in the age of AI,\" PwC's 29th Global CEO Survey released this year, more than half (56%) of the 4,000-plus CEOs surveyed globally said their company has seen neither higher revenue nor lower costs from AI. Only one in eight (12%) reported they had experienced both. Part of the problem is that faster output isn't the same as usable value. [...] \n# Prototypes become the spec\nBefore AI, the approach for producing products followed a typical process of producing requirements documents and wireframes, followed by weeks of translation once engineering picked them up. In contrast, an AI-native product professional writes behavioral briefs and builds working prototypes in hours, removing the translation step entirely. Put another way, the prototype becomes the spec.",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "美国AI Deployer Council聘请Avōq就监管进行游说",
+      "link": "https://legis1.com/news/ai-deployer-council-taps-avoq-on-artificial",
+      "snippet": "美国AI Deployer Council聘请公关公司Avōq，针对人工智能监管政策向国会展开游说。",
+      "raw_snippet": "# Why It Matters\nAmerica's AI Deployer Council Inc. has hired Avōq LLC to lobby on its behalf, according to a new client registration signed Dec. 16 and effective Nov. 1. The firm is now registered to represent the council on federal artificial intelligence (AI) policy. ​ [...] The filing lists two issue areas, computer industry and science and technology, each described as \"Issues related to the regulation of artificial intelligence.\" The registration lists lobbyists Lindsey Seidman, Barry LaSala, Bryce Harlow II and Joseph Orlando.\n\n## Broader Context\n\nAxios reported Nov. 19 that seven companies, FedEx, GE Aerospace, General Motors, JPMorgan Chase, Pfizer, John Deere and United Airlines, launched the council. [...] Buchanan Ingersoll & Rooney reported in January that a Dec. 11, 2025, executive order directed federal agencies to identify and challenge state AI laws deemed inconsistent with federal policy. Baker Donelson reported in April that the administration's March National Policy Framework for Artificial Intelligence asked Congress to broadly preempt state AI laws, with exceptions for certain consumer protection laws, zoning regulations and state government uses of AI.",
       "is_chinese": false,
       "source_type": "people",
       "index": 8
     },
     {
-      "title": "Chris Barber访谈Intelligence.co CEO：探讨Agent驱动型公司",
-      "link": "https://x.com/chrisbarber/status/2134700793127473214",
-      "snippet": "Chris Barber在X平台采访了Intelligence.co联合创始人兼CEO，探讨由AI Agent运营的公司模式与未来影响。",
-      "raw_snippet": "# Chris Barber on X: \"I interviewed @ndrewpignanelli (cofounder/CEO of @intelligenceco) about agent-run companies\"\nI interviewed @ndrewpignanelli (cofounder/CEO of @intelligenceco) about agent-run companies\n- Author: @chrisbarber (Chris Barber)\n- Posted: 2026-12-20T17:21:44+00:00\n- Views: 3553\n- Likes: 20\n- Reposts: 2\n- Replies: 4\n- Quotes: 1\n- Bookmarks: 29\n- Mentions: @ndrewpignanelli (andrew pignanelli), @intelligenceco (General Intelligence Company)\n- Links: [...] - Article: Can AI run a company yet? Q&A with Andrew Pignanelli — Here's my interview with Andrew Pignanelli (@ndrewpignanelli), CEO of General Intelligence Company (@intelligenceco). They make Cofounder, software that lets AI agents run companies. They're also [...] \n\n## People\n- @chrisbarber (Chris Barber) —  Startups:  RL & data:",
+      "title": "黄仁勋难有干净退路——美国AI业的法治阴影",
+      "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/22/2003869882",
+      "snippet": "台北时报指出，在美国AI产业中法治压力空前凸显，英伟达CEO黄仁勋面临难以全身而退的困境。",
+      "raw_snippet": "Rarely has the rule of law loomed so large over the US artificial intelligence (AI) industry. Over the first two weeks of December, Nvidia CEO Jensen Huang (黃仁勳) faced intense questioning from US lawmakers over the company’s export practices and corporate governance. Amid all this activity, US Vice President JD Vance said that Huang is not, and has not been, under federal investigation. [...] Nvidia is not just the leading designer of AI chips; it has become the linchpin of the AI investment boom. Under Huang’s leadership, it has emerged as the industry’s architect, coordinating supply, nurturing demand and orchestrating investment. A crackdown on Nvidia — which implies removing Huang as CEO — could have at least three unintended consequences.\n\nThe first is supply-chain disruption. [...] For all the high-profile summitry between US President Donald Trump and Chinese President Xi Jinping (習近平) this year, traders and investors on both sides of the Pacific enter the new year still facing uncertainty over tariffs, critical minerals and artificial intelligence (AI).",
       "is_chinese": false,
       "source_type": "people",
       "index": 9
     },
     {
-      "title": "OpenAI开发者社区热议：AI、ChatGPT与“幼儿园式领导”",
-      "link": "https://community.openai.com/t/openai-artificial-intelligence-kindergarten-leadership/1444078",
-      "snippet": "OpenAI开发者社区一篇帖子讨论AI产品与ChatGPT，并以“幼儿园式领导”形容当前管理或产品策略的争议。",
-      "raw_snippet": "December 21, 2026, 3:05am &lt;/time&gt; &lt;meta itemprop='dateModified' content='2026-12-21T03:05:22Z'&gt; &lt;span itemprop=\"position\"&gt;1&lt;/span&gt; &lt;/span&gt; &lt;/div&gt; &lt;div class='post' itemprop=\"text\"&gt; &lt;p&gt;Watching OpenAI’s leadership on X is like watching recess at a company valued at $852 billion. The CEO posts a 420-word meltdown because a rival ran a Super Bowl ad. [...] It’s a toddler kicking over the blocks, then hiding them so nobody sees the mess.&lt;/p&gt; &lt;p&gt;The timing is spectacular, too. This company raised $122 billion this year and is chasing a compute bill bigger than most countries’ GDP. It still can’t pay its own way without investors refilling the sippy cup. [...] They can’t build a comment section that can handle the word “no.”&lt;/p&gt; &lt;p&gt;Forget artificial general intelligence. Start with emotional intelligence, then maybe work up to the regular kind.&lt;/p&gt; &lt;p&gt;The only thing open about OpenAI is its palm, stretched out toward the next investor.&lt;/p&gt; &lt;/div&gt; &lt;div itemprop=\"interactionStatistic\" itemscope=\"itemscope\" itemtype=\" &lt;meta itemprop=\"interactionType\" content=\" &lt;meta itemprop=\"userInteractionCount\" content=\"0\"",
+      "title": "Claude for HR: How to Use Artificial Intelligence to Hire, Develop ...",
+      "link": "https://us.amazon.com/Claude-HR-Artificial-Intelligence-Develop/dp/B0HPBP7W8C",
+      "snippet": "This book teaches how to optimize administrative workflows, content preparation,...",
+      "raw_snippet": "This book teaches how to optimize administrative workflows, content preparation, and data analysis so that people managers can focus their value",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "TheCable on X: \"OLUFEMI ARIYO: \"Artificial intelligence is changing ...",
+      "link": "https://x.com/thecableng/status/2135346716945559938",
+      "snippet": "OLUFEMI ARIYO: \"Artificial intelligence is changing the economics of building te...",
+      "raw_snippet": "OLUFEMI ARIYO: \"Artificial intelligence is changing the economics of building technology companies. What once required a team of software",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "Senior Product Manager, AI Agent Platform, AI.x | Schwab Jobs",
+      "link": "https://www.schwabjobs.com/job/san-francisco/senior-product-manager-ai-agent-platform-ai-x/33727/104388122048",
+      "snippet": "# Your opportunity\nSchwab’s AI.x team is the central hub for Artificial Intellig...",
+      "raw_snippet": "# Your opportunity\nSchwab’s AI.x team is the central hub for Artificial Intelligence at Schwab. We are an integrated product, engineering, research and risk team, all based in San Francisco. We help set the enterprise vision for AI, invest in the most promising opportunities, and accelerate delivery across the company. We also build the core platform that powers AI at scale and explores next-generation GenAI efforts that will redefine how we serve our clients. [...] \n- Collaboratively define and drive the product vision, strategy, and roadmap for Schwab's client-facing AI experiences in alignment with business and technology goals.\n- Own the agent product lifecycle from client discovery and conversational prototyping through requirements, controlled pilots, launch, and continuous optimization. [...] \n# What you have\nRequired Qualifications\n- Demonstrated experience building and launching client-facing generative AI or agentic products, with hands-on ability to prototype prompts, agent instructions, workflows, and tool interactions.\n- Strong product judgment in selecting agent use cases and determining when to use agentic AI versus deterministic workflows, traditional digital experiences, or human support.\nPreferred Qualifications",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "VP, Artificial Intelligence - Tait Towers Manufacturing LLC - Dice",
+      "link": "https://www.dice.com/job-detail/3a1cca2a-7630-4491-b9c5-3fb8f7f67aca",
+      "snippet": "The Vice President of Artificial Intelligence will lead TAIT's enterprise-wide A...",
+      "raw_snippet": "The Vice President of Artificial Intelligence will lead TAIT's enterprise-wide AI and agentic strategy, transforming how we create, deliver,",
+      "is_chinese": false,
+      "source_type": "people"
+    },
+    {
+      "title": "OpenAI推出邀请制Voyager计划，为企业定制AI",
+      "link": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html",
+      "snippet": "OpenAI启动仅限邀请的Voyager项目，与企业合作开发定制化AI，可能加剧与传统软件厂商的竞争。",
+      "raw_snippet": "## The program could intensify competition with traditional IT services providers as OpenAI targets corporate spending on research and product development, analysts say.\n\nimage of OpenAI building\n\nOpenAI has launched a program that gives select companies early access to its most advanced AI technology and allows them to work with the ChatGPT maker to develop capabilities tailored to their business needs. [...] \n# Expanding beyond models\n“As the AI race gets tighter, OpenAI is increasingly looking beyond enterprise technology budgets, targeting specialized investments across R&D, product engineering and innovation,” said Prabhu Ram, vice president of the industry research group at Cybermedia Research. [...] OpenAI could compete directly with IT services providers for engineering projects and the development of enterprise AI solutions, according to Charlie Dai, vice president and principal analyst at Forrester. It could also challenge enterprise software vendors with applications built around AI, he said.",
       "is_chinese": false,
       "source_type": "people",
       "index": 10
     },
     {
-      "title": "Fake It Till You Raise It: AI Washing, Hidden Human Labour and the Limits of Enforcement | Oxford Law Blogs",
-      "link": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/12/fake-it-till-you-raise-it-ai-washing-hidden-human-labour-and-limits",
-      "snippet": "# Fake It Till You Raise It: AI Washing, Hidden Human Labour and the Limits of E...",
-      "raw_snippet": "# Fake It Till You Raise It: AI Washing, Hidden Human Labour and the Limits of Enforcement\nAnd investors, customers and employees can protect themselves by demanding measurable operational evidence instead of demonstrations and founder narratives.\n\nSince ChatGPT entered the mainstream in late 2022, the label ‘AI-powered’ has been attached to products much as ‘organic’ was attached to groceries in the 2000s. It works as a marketing signal far more often than as a claim anyone can verify. [...] Then, once the product is live, it hires low-cost workers to do manually what customers and investors believe a machine is doing.\n\nThe clearest example is Nate Inc. According to the Securities and Exchange Commission’s (SEC) complaint, the company raised over $42 million on the promise that its shopping app used neural networks to complete online purchases automatically. [...] Ask to see the operational infrastructure, such as compute bills, model versioning and monitoring, rather than another demonstration. Ask who handles edge cases and how human intervention is measured. Test whether the claimed margins are consistent with the real cost of running AI at scale. Above all, ask for product data rather than the founder’s story.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Artificial Intelligence (AI) for Inclusive Career Success - Oregon.gov",
-      "link": "https://www.oregon.gov/odhs/vr/Documents/ai-employment.pdf",
-      "snippet": "explore free AI tools that can help with resumes, cover letters, interview prep,...",
-      "raw_snippet": "explore free AI tools that can help with resumes, cover letters, interview prep, and online profiles; ATS utilize AI to parse resumes and screen candidates. •",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "‘Trying to restrict research confuses us’: Jensen Huang, Elon Musk and others criticise Anthropic's Claude AI curbs",
-      "link": "https://www.firstpost.com/tech/trying-to-restrict-research-confuses-us-jensen-huang-elon-musk-and-others-criticise-anthropics-claude-ai-curbs-14067945.html",
-      "snippet": "# ‘Trying to restrict research confuses us’: Jensen Huang, Elon Musk and others ...",
-      "raw_snippet": "# ‘Trying to restrict research confuses us’: Jensen Huang, Elon Musk and others criticise Anthropic's Claude AI curbs\nCEO of Anthropic Dario Amodei speaks on the day Anthropic, PBC (ANT) holds their initial public offering (IPO), at the NASDAQ MarketSite in New York City, US, November 19, 2026. File image/Reuters [...] Anthropic’s decision to prevent Claude from assisting with research needed to build larger language models does not appear to have gone down well with several tech industry figures. Over the weekend, Nvidia’s official AI account on X shared a video of CEO Jensen Huang saying, “Trying to restrict research confuses us.” The post soon attracted a response from none other than Elon Musk, founder of SpaceX and xAI, who simply replied: “Good point.” [...] Dan Shipper, CEO of AI agent company Every, also described the move as “morally bankrupt”, while Anthropic has continued to emphasise that the restrictions are part of its commitment to AI safety.\n\nFirst Published:Dec 20, 2026, 22:58:30 IST",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Executive’s drum show - Taipei Times",
-      "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/21/2003869813",
-      "snippet": "ABOUT-FACE: Sources did not say why Nvidia had paused the shipments, which is a ...",
-      "raw_snippet": "ABOUT-FACE: Sources did not say why Nvidia had paused the shipments, which is a sharp reversal of its strategy of selling lower-performance AI products to China Nvidia Corp has told Chinese customers it is suspending shipments of several artificial intelligence (AI) chips it is permitted to sell to China under US export controls, two people familiar with the matter said, a major reversal of the chipmaker’s long-held strategy of maximizing sales to China. [...] The move comes as Nvidia and CEO Jensen Huang (黃仁勳) face bipartisan US scrutiny over the company’s business practices and the alleged diversion of powerful AI chips to the world’s second-largest economy. The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity. The people [...] \n\nTEAMING UP: The partnership combines Silicon Box’s interposer platform with UMC’s capacitor technology to scale production at Silicon Box’s Singapore facility United Microelectronics Corp (UMC, 聯電) yesterday said it is collaborating with Singapore-based Silicon Box Pte Ltd to advance the commercialization of panel-level packaging technology to ease capacity constraints for artificial intelligence (AI) chips.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Transforming Sports With a Master's in Artificial Intelligence | Founderz",
-      "link": "https://founderz.com/blog/master-artificial-intelligence-sports",
-      "snippet": "A master's in artificial intelligence in sports opens up a wide range of career ...",
-      "raw_snippet": "A master's in artificial intelligence in sports opens up a wide range of career opportunities across the industry. Demand specialists keeps",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Nike faces uphill battle in Chinese sportswear market - Taipei Times",
-      "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/21/2003869810",
-      "snippet": "ABOUT-FACE: Sources did not say why Nvidia had paused the shipments, which is a ...",
-      "raw_snippet": "ABOUT-FACE: Sources did not say why Nvidia had paused the shipments, which is a sharp reversal of its strategy of selling lower-performance AI products to China Nvidia Corp has told Chinese customers it is suspending shipments of several artificial intelligence (AI) chips it is permitted to sell to China under US export controls, two people familiar with the matter said, a major reversal of the chipmaker’s long-held strategy of maximizing sales to China. [...] The move comes as Nvidia and CEO Jensen Huang (黃仁勳) face bipartisan US scrutiny over the company’s business practices and the alleged diversion of powerful AI chips to the world’s second-largest economy. The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity. The people",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Nvidia Nearly 50% Below Peak as Huang Probe Lingers",
-      "link": "https://shattered.io/nvidia-nearly-50-percent-below-peak-huang-probe-lingers-dec-20",
-      "snippet": "Nvidia is sitting nearly 50% below its October peak, and the company at the cent...",
-      "raw_snippet": "Nvidia is sitting nearly 50% below its October peak, and the company at the center of the AI hardware boom is still fighting over its own leadership story. The board reinstated Jensen Huang as president, CEO and board director on November 23, 2026, and said its independent-director investigation would continue. Four weeks later, the stock has given back the rally that followed.",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Senior Staff AI Scientist – Business Intelligence at Intuit",
-      "link": "https://jobs.intuit.com/job/karnataka/senior-staff-ai-scientist-business-intelligence/27595/101691230880?cid=dis_fgb_click_us_career-profie_aw_article-shirbi%252525257Curm_link%252525257C_intuit-talent",
-      "snippet": "# Senior Staff AI Scientist – Business Intelligence\n## Related Content\nThinking ...",
-      "raw_snippet": "# Senior Staff AI Scientist – Business Intelligence\n## Related Content\nThinking of integrating AI into your business? Learn from Intuit how systems of intelligence transform business operations through data-driven insights.\n- \nFrom \"parenting out loud\" to securing a promotion after maternity leave, Jenny shares how a supportive manager and a \"brag book\" fueled her trajectory at Intuit.\n- \nMid-market businesses will be able to build secure, customizable AI agents on Intuit’s platform with Claude, tailored to their unique, industry-based needs.\n-\n [...] At Intuit, we believe the foundation of great product management is a relentless focus on customer problems. Read on to understand what a day in the life of Jason Wirth, Staff Product Manager at Intuit, entails.\n- \nIt’s a new year and it’s a great time to be in financial technology sales—and there’s no better place to do it than Intuit. As rapid innovation and growth transform our industry, Intuit’s longtime leadership in AI puts us at the forefront of this exciting market.\n-\n [...] Intuit significantly scales share repurchase program; Intuit’s founder and executive leadership team terminate pre-scheduled stock sales.\n- \nCreating a culture of innovation does more than help your company identify and leverage new opportunities. It also can create an environment that encourages employees to break boundaries and try new things. When workers are inspired to pursue innovation, they’ll feel a greater sense of ownership in the company.\n- ",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "Google DeepMind",
-      "link": "https://deepmind.google",
-      "snippet": "# Our mission is to build AI responsibly to benefit humanity\nAbout Google DeepMi...",
-      "raw_snippet": "# Our mission is to build AI responsibly to benefit humanity\nAbout Google DeepMind\n\nResponsibility Ensuring AI safety through proactive security, even against evolving threatsNews Discover our latest AI breakthroughs, projects, and updatesCareers We’re looking for people who want to make a real, positive impact on the world\n\nLearn more\n\nEducationOur National Partnerships for AIAccelerator programsThe PodcastDeepMind Institute\n\nModels\n\n## Explore our next generation AI systems\n\nExplore models [...] \n# Gemini Helium\n## The Podcast\nThe frontier of intelligence, explained\n\nLearn more\n\nUnderstanding the inner thoughts of AI\n\nWhat if you were to peer inside the ‘mind’ of AI? You wouldn't find fully formed thoughts, just vast arrays of numbers.\n\nWhen millions of AI agents meet",
-      "is_chinese": false,
-      "source_type": "people"
-    },
-    {
-      "title": "The best way to launch a token in 2027 | WEEX Crypto News",
-      "link": "https://www.weex.com/news/detail/the-best-way-to-launch-a-token-in-2027-srx3e11ks1dgrc094t2tn2sv",
-      "snippet": "# The best way to launch a token in 2027\n## You may also like\nRivian is driving ...",
-      "raw_snippet": "# The best way to launch a token in 2027\n## You may also like\nRivian is driving value with its midsize platform in multiple ways, and it matters.\n\n### Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook\n\nRivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook\n\nVertiv, Eaton, and GE Vernova supply the cooling, electrical systems, and turbines behind the AI build-out, and each posted strong quarterly results. [...] \n### NEAR presents ecosystem’s key achievements for 2026\nNEAR presents ecosystem’s key achievements for 2026\n\nIn 2014, at an event at the Massachusetts Institute of Technology, Musk named artificial intelligence as the human existential threat he worried about most, calling for government oversight and even raising the prospect of international regulation. The following year, he pledged $10 million to suppo... [...] \n### Who Is Paying AI’s Electricity Bill?\nWho Is Paying AI’s Electricity Bill?\n\nThe stock has soared 130% over three years.\n\n### Is Eli Lilly Still a Buy After Its Huge Run? Here's What I'd Do Before 2027.\n\n![Is Eli Lilly Still a Buy After Its Huge Run? Here's",
+      "title": "Singapore widens Megaspeed probe to three more companies - Taipei Times",
+      "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/22/2003869875",
+      "snippet": "Singapore’s senior minister for national security said legal grounds had been fo...",
+      "raw_snippet": "Singapore’s senior minister for national security said legal grounds had been found for further action against Megaspeed, the company alleged to be involved in smuggling Nvidia Corp chips to China in contravention of US export controls.\n\nIn an interview with Channel NewsAsia, K. Shanmugam said the Attorney-General’s Chambers (AGC) investigated whether Megaspeed was involved in false declarations by other companies accused of diverting restricted artificial intelligence (AI) chips. [...] The move comes as Nvidia and CEO Jensen Huang (黃仁勳) face bipartisan US scrutiny over the company’s business practices and the alleged diversion of powerful AI chips to the world’s second-largest economy. The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity. The people [...] TEAMING UP: The partnership combines Silicon Box’s interposer platform with UMC’s capacitor technology to scale production at Silicon Box’s Singapore facility United Microelectronics Corp (UMC, 聯電) yesterday said it is collaborating with Singapore-based Silicon Box Pte Ltd to advance the commercialization of panel-level packaging technology to ease capacity constraints for artificial intelligence (AI) chips.",
       "is_chinese": false,
       "source_type": "people"
     }

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-22",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "OpenAI 1.25万亿美元投资估值：2026最新动态",
+          "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
+          "snippet": "OpenAI在新一轮融资中估值达1.25万亿美元，成为全球最具价值的AI公司之一。",
+          "index": 1
+        },
+        {
+          "title": "Perplexity融资与估值2026：各轮融资及投资方一览",
+          "link": "https://www.revenuememo.com/p/perplexity-funding",
+          "snippet": "Perplexity是AI问答引擎，直接生成答案而非传统链接列表，梳理其融资与估值历程。",
+          "index": 2
+        },
+        {
+          "title": "SAP洽谈收购AI驱动规划初创公司Pigment",
+          "link": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c",
+          "snippet": "德国软件集团SAP正就收购AI驱动的规划软件初创公司Pigment进行谈判，交易金额未披露。",
+          "index": 3
+        },
+        {
+          "title": "Dalpha完成3500万美元融资，打造预测人类行为AI",
+          "link": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior",
+          "snippet": "Dalpha筹集3500万美元，用于构建可预测人类行为的人工智能，助力企业决策与运营。",
+          "index": 4
+        },
+        {
+          "title": "舒默批评英伟达130亿美元收购Hugging Face计划",
+          "link": "https://x.com/SenSchumer/status/2135034624786997358",
+          "snippet": "美国参议员舒默称，英伟达计划以130亿美元收购Hugging Face，意在巩固其AI芯片霸主地位。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Grady Labs推出Solaira：始终在线的AI助手",
+          "link": "https://www.prnewswire.com/news-releases/grady-labs-launches-solaira-always-on-ai-that-nudges-and-acts-on-what-you-point-to-and-say-302972826.html",
+          "snippet": "Solaira能根据用户手势指向和语音指令主动提醒并执行操作，实现全天候AI交互体验。",
+          "index": 6
+        },
+        {
+          "title": "微软CEO警告：AI正在加速网络攻击",
+          "link": "https://jawlah.co/en/70284",
+          "snippet": "微软CEO萨提亚·纳德拉表示，人工智能正被攻击者利用，使网络攻击的速度和复杂性显著提升。",
+          "index": 7
+        },
+        {
+          "title": "美国AI Deployer Council聘请Avōq就监管进行游说",
+          "link": "https://legis1.com/news/ai-deployer-council-taps-avoq-on-artificial",
+          "snippet": "美国AI Deployer Council聘请公关公司Avōq，针对人工智能监管政策向国会展开游说。",
+          "index": 8
+        },
+        {
+          "title": "黄仁勋难有干净退路——美国AI业的法治阴影",
+          "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/22/2003869882",
+          "snippet": "台北时报指出，在美国AI产业中法治压力空前凸显，英伟达CEO黄仁勋面临难以全身而退的困境。",
+          "index": 9
+        },
+        {
+          "title": "OpenAI推出邀请制Voyager计划，为企业定制AI",
+          "link": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html",
+          "snippet": "OpenAI启动仅限邀请的Voyager项目，与企业合作开发定制化AI，可能加剧与传统软件厂商的竞争。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
