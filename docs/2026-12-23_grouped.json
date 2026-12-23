@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-23",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "2026年12月22日初创融资动态：Mujin、Plaud、Earendil、Intalight、Quantivly等",
+          "link": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+          "snippet": "Plaud以超估值完成7300万美元融资，多家AI及科技初创公司同日公布最新融资进展与动态。",
+          "index": 1
+        },
+        {
+          "title": "企业领导者面临AI关键之年 — WSJ",
+          "link": "https://www.wsj.com/cio-journal/the-morning-download-company-leaders-face-pivotal-year-for-ai-a30a5668",
+          "snippet": "全球众多科技企业高管直觉认为，AI的重大突破将让今年成为公司战略与运营的关键转折之年。",
+          "index": 2
+        },
+        {
+          "title": "聚焦AI股：Redwood AI Corp.（CN:AIRX）的商业里程碑前景",
+          "link": "https://kalkine.ca/news/artificial-intelligence/ai-stock-in-focus-the-commercial-milestones-ahead-for-redwood-ai-corp-cnairx",
+          "snippet": "Redwood AI Corp.（AIRX）将迎来多个商业化里程碑，市场关注其未来增长与变现前景。",
+          "index": 3
+        },
+        {
+          "title": "2027年前必知的20条波士顿初创公司头条",
+          "link": "https://www.startupbos.org/post/20-boston-startup-headlines-you-need-to-know-before-2027",
+          "snippet": "汇总波士顿地区20家初创公司在融资、并购、产品与合作方面的重要动态，助你把握本地科技创新脉搏。",
+          "index": 4
+        },
+        {
+          "title": "Change Agents获AWS追加资助，推出Catch-Up Agentic AI视频工作室",
+          "link": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio/2496268",
+          "snippet": "Change Agents获AWS追加资助，推出Catch-Up Agentic AI视频工作室，抢抓智能视频需求。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "You.com｜Richard Socher谈AI如何攻克数学与科学",
+          "link": "https://you.com/resources/richard-socher-this-week-in-ai-openai-mathematicians",
+          "snippet": "Richard Socher在访谈中探讨AI如何攻克数学与科学难题，并分析OpenAI潜在收购话题。",
+          "index": 6
+        },
+        {
+          "title": "Claude 5.6与OpenAI GPT-Ada于12月21日发布｜TBR",
+          "link": "https://thebostonreport.com/2026/12/22/anthropic-claude-5-6-openai-gpt-ada-launch",
+          "snippet": "Claude 5.6与OpenAI GPT-Ada均于12月21日上线，为AI对话与推理模型市场带来新的竞争变量。",
+          "index": 7
+        },
+        {
+          "title": "Novo Nordisk与OpenAI合作加速药物发现",
+          "link": "https://www.ndtv.com/health/novo-nordisk-partners-with-openai-to-accelerate-drug-discovery-11354778/amp/1",
+          "snippet": "Novo Nordisk将与OpenAI合作，在药物研发全流程部署AI，以期提升新药发现效率与成功率。",
+          "index": 8
+        },
+        {
+          "title": "英伟达CEO黄仁勋称AI属于所有人，OpenAI与Anthropic却在收紧访问",
+          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-says-142227019.html",
+          "snippet": "黄仁勋表示AI属于每一个人，但OpenAI与Anthropic正收紧模型访问权限，引发开放与封闭路线之争。",
+          "index": 9
+        },
+        {
+          "title": "IndiaAI Mission与国家癌症网格推出CATCH 2.0，推进AI癌症诊疗",
+          "link": "https://www.newkerala.com/news/a/india-expands-ai-driven-cancer-screening-diagnosis-catch-20-689.htm",
+          "snippet": "IndiaAI Mission联合NCG发布CATCH 2.0，扩大AI驱动的癌症筛查与诊断覆盖，提升医疗可及性。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

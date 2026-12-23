@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-23",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "2026年12月22日初创融资动态：Mujin、Plaud、Earendil、Intalight、Quantivly等",
+      "link": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+      "snippet": "Plaud以超估值完成7300万美元融资，多家AI及科技初创公司同日公布最新融资进展与动态。",
+      "raw_snippet": "# Plaud raises $73 million in funding at a valuation exceeding $1 billion to expand AI note-taking hardware\nSan Francisco-based AI hardware startup Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion, CEO Nathan Xu disclosed in an exclusive interview with Inc.\n\nInvestors include Vertex Ventures and Carbide Ventures. [...] Privacy and consent also represent significant commercial challenges. As AI makes recording and analyzing conversations easier, companies must establish acceptable practices for capturing information involving employees, customers, and other individuals.\n\nThe financing reflects investor interest in a business that combines AI with physical distribution and information capture rather than relying exclusively on a software interface.\n\nFunding Details [...] \n- Startup: Plaud\n- Investors: Vertex Ventures, Carbide Ventures and others\n- Amount Raised: $73 million\n- Total Raised: Not fully disclosed\n- Funding Stage: Series A\n- Funding Date: December 21, 2026\n- Headquarters: San Francisco, California, United States\n- Sector: AI hardware, speech intelligence and productivity\n- Valuation: More than $1 billion",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "企业领导者面临AI关键之年 — WSJ",
+      "link": "https://www.wsj.com/cio-journal/the-morning-download-company-leaders-face-pivotal-year-for-ai-a30a5668",
+      "snippet": "全球众多科技企业高管直觉认为，AI的重大突破将让今年成为公司战略与运营的关键转折之年。",
+      "raw_snippet": "Good morning. Many technology leaders intuit that dramatic advances in the development of artificial intelligence are likely to cross an important threshold in the coming year. They don’t share a common descriptive language, and they don’t agree whether it is a good or bad thing, but they sense that something powerful looms on the horizon. [...] “We are on the precipice of superintelligence or AGI \\[artificial general intelligence] or whatever we want to call it,” VAST Data co-founder Jeff Denworth told me last week. “And we weren’t there last year, definitely weren’t there the year prior. But now we’re to the point where you can see whole \\[workforces] being augmented by AI,” said Denworth. [...] The company, with a valuation of about $30 billion after a funding in April, says it creates “the operating system that companies use to build and run AI models and applications at global scale.” (See highlights of our conversation here.)\n\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "聚焦AI股：Redwood AI Corp.（CN:AIRX）的商业里程碑前景",
+      "link": "https://kalkine.ca/news/artificial-intelligence/ai-stock-in-focus-the-commercial-milestones-ahead-for-redwood-ai-corp-cnairx",
+      "snippet": "Redwood AI Corp.（AIRX）将迎来多个商业化里程碑，市场关注其未来增长与变现前景。",
+      "raw_snippet": "# Key Highlights\n## Redwood AI Corp. — CN:AIRX\n\nRedwood AI Corp. (CN:AIRX) is a Canadian-listed artificial intelligence company whose Investment case should be assessed through operating execution, financial resilience and clearly measurable milestones.\n\nOn 22 December 2026, the central question is whether the company's next disclosed operating or financial milestones can support sustainable progress, rather than whether short-term market interest alone can sustain a share-price move. [...] \n# Investor Checklist: What to Follow Going Forward\nFirst, identify the next confirmed milestone for Redwood AI Corp. and the expected date. Second, check whether the company has enough cash and available funding to reach that milestone.\n\nInvestors should also consider valuation and liquidity independently of the business narrative. A promising project or product does not automatically make a share attractive at every price. [...] The central question for Redwood AI Corp. is whether upcoming evidence will confirm that strategy, funding and execution are aligned. Clear milestones and transparent reporting can improve confidence; delays, dilution or weaker-than-expected operating results can quickly change the outlook.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "2027年前必知的20条波士顿初创公司头条",
+      "link": "https://www.startupbos.org/post/20-boston-startup-headlines-you-need-to-know-before-2027",
+      "snippet": "汇总波士顿地区20家初创公司在融资、并购、产品与合作方面的重要动态，助你把握本地科技创新脉搏。",
+      "raw_snippet": "# 20 Boston Startup Headlines You Need to Know Before 2027\nStephanie Roulic\n\nBillion-dollar bets on fusion energy and advanced manufacturing. New unicorns in robotics, weather intelligence and enterprise AI. A Boston health and fitness company crossing the $10 billion valuation mark. And a string of biotech deals worth billions. [...] \n## 7. Form Energy Raises $750 Million to Scale Long-Duration Energy Storage\nFor Massachusetts' climate tech ecosystem, Form's growth illustrates what happens when university research moves beyond the lab and into infrastructure projects.\n\n### 8. Suno Raises Over $400 Million as AI Music Goes Mainstream\n\nJune 2026\n\nCambridge-based Suno announced more than $400 million in Series D funding in June, at a $5.4 billion valuation. [...] \n## 9. Walden Robotics Emerges From Stealth as a $1.1 Billion Unicorn\nAs investment in physical AI accelerates — bringing AI capabilities into machines that interact with the world around them — Boston's concentration of r",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "Change Agents获AWS追加资助，推出Catch-Up Agentic AI视频工作室",
+      "link": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio/2496268",
+      "snippet": "Change Agents获AWS追加资助，推出Catch-Up Agentic AI视频工作室，抢抓智能视频需求。",
+      "raw_snippet": "We believe Catch-Up is well positioned to capitalize on demand for automated, scalable video content creation solutions while supporting our broader strategy of developing agentic AI software platforms designed to generate recurring subscription revenue.”\n\nAbout Change Agents Corporation\n\nChange Agents Corporation (Nasdaq: CHGA) is a developer of agentic artificial intelligence software solutions. [...] Change Agents is evaluating technologies, strategic partnerships and acquisition opportunities intended to position the Company in markets where artificial intelligence, autonomous systems and advanced defense technologies converge. The Company's current portfolio includes Beacon, an AI Search Optimization platform, and Catch-Up, an autonomous AI-powered content creation platform. [...] Through its scalable Software-as-a-Service (SaaS) business model, Change Agents is focused on delivering innovative AI solutions that create measurable customer value while generating recurring subscription revenue and long-term shareholder returns. The Company is seeking to expand into various high growth sectors that are expected to benefit from artificial intelligence.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "You.com｜Richard Socher谈AI如何攻克数学与科学",
+      "link": "https://you.com/resources/richard-socher-this-week-in-ai-openai-mathematicians",
+      "snippet": "Richard Socher在访谈中探讨AI如何攻克数学与科学难题，并分析OpenAI潜在收购话题。",
+      "raw_snippet": "# Richard Socher on This Week In AI: Why OpenAI Should Buy Off the World's Top Mathematicians\nAbstract geometric shapes in lavender and blue on a blue gradient\n\n## Summary\n\nRichard Socher argues that AI-driven science should be welcomed rather than slowed, and that researchers will increasingly work as directors who delegate to AI. He joined hosts Jason and Lon Harris, Tessl founder Guy Podjarny, and Gecko Robotics CEO Jake Loosararian just as his book The Eureka Machine was launching. [...] Socher is co-founder and CEO of You.com and of Recursive Superintelligence. The episode closes with Podjarny's early results using Jev at Tessl: about 10 times faster and 6 times cheaper than a comparison model, with results that agree 88% of the time. [...] \n## Transcript\n### Meet the guests: Guy Podjarny, Richard Socher, and Jake Loosararian\n\\[1:12] My pleasure. First up, we've got a first-time guest here on This Week in AI: Guy Podjarny, the founder and CEO of Tessl. They're an agent enablement platform for AI software development. Next, we've got a returning buddy, co-founder and CEO of You.com and Recursive Superintelligence. His new book is The Eureka Machine. I have a copy right here, kind enough to send it along: Richard Socher.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Claude 5.6与OpenAI GPT-Ada于12月21日发布｜TBR",
+      "link": "https://thebostonreport.com/2026/12/22/anthropic-claude-5-6-openai-gpt-ada-launch",
+      "snippet": "Claude 5.6与OpenAI GPT-Ada均于12月21日上线，为AI对话与推理模型市场带来新的竞争变量。",
+      "raw_snippet": "# Read next in Artificial Intelligence\n- Artificial IntelligenceFour States Sue Anthropic, OpenAI, Meta, SpaceX and Google Over Advanced AI SafetyJohn O. Pastore Federal Building in Providence, R.I., a courthouse of the U.S. District Court for the District of Rhode Island, where states sue AI companies [...] \n- Artificial IntelligenceFBI Warns AI-Powered Hacking Campaigns Have Targeted Government Since October, but Names No AgenciesFBI headquarters, the J. Edgar Hoover Building, in Washington (file photo)\n- Artificial IntelligenceAustralia Calls National Cabinet Meeting as Cyber-Attacks Hit 30 Organizations in Two WeeksA Woolworths supermarket storefront in Fitzroy, Melbourne, Australia [...] \nGet The Boston Report Briefing\n\nEnjoyed this story? Get The Boston Report Briefing free every weekday: world news first, Boston news last. Unsubscribe anytime.\n\nFree. We never sell your address. Privacy policy",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "Novo Nordisk与OpenAI合作加速药物发现",
+      "link": "https://www.ndtv.com/health/novo-nordisk-partners-with-openai-to-accelerate-drug-discovery-11354778/amp/1",
+      "snippet": "Novo Nordisk将与OpenAI合作，在药物研发全流程部署AI，以期提升新药发现效率与成功率。",
+      "raw_snippet": "- Novo Nordisk partners with OpenAI to deploy AI across drug discovery and operations\n- AI will analyze data to identify drug candidates and shorten research timelines\n- Pilot AI programs will launch in R&D, manufacturing, and commercial areas by 2026 [...] \n\"This partnership is one important step in positioning Novo Nordisk to lead in the next era of healthcare,\" said Mike Doustdar, President and CEO of Novo Nordisk. \"Integrating AI in our everyday work gives us the ability to analyse datasets at a scale that was previously impossible, identify patterns we could not see, and test hypotheses faster than ever.\" [...] OpenAI CEO Sam Altman said the collaboration reflects the growing role of artificial intelligence in life sciences. \"AI is reshaping industries and in life sciences, it can help people live better, longer lives,\" he said. \"This collaboration...will help accelerate scientific discovery, run smarter global operations, and redefine the future of patient care.\"",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "英伟达CEO黄仁勋称AI属于所有人，OpenAI与Anthropic却在收紧访问",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-says-142227019.html",
+      "snippet": "黄仁勋表示AI属于每一个人，但OpenAI与Anthropic正收紧模型访问权限，引发开放与封闭路线之争。",
+      "raw_snippet": "International Business Times\n\n# Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access.\n\nNvidia CEO Jensen Huang defended open artificial intelligence in a year-end letter to employees on Monday, as OpenAI and Anthropic move to restrict access to some of their most powerful AI capabilities over safety concerns. [...] While much of the attention surrounding Huang's memo centered on his apology following the scandals that briefly cost him his job, the billionaire executive also addressed a fundamental question facing Silicon Valley: whether advanced artificial intelligence should be widely accessible or controlled by a select group of companies. [...] \"AI helps people do what was once impossible. That's why we must keep AI open. Keeping AI open means empowering individuals, startups, small businesses and established companies to innovate and compete,\" Huang wrote. \"It means bringing everyone along: students and teachers, caregivers and builders, artists and inventors, farmers and entrepreneurs. AI is for all of us.\"",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "IndiaAI Mission与国家癌症网格推出CATCH 2.0，推进AI癌症诊疗",
+      "link": "https://www.newkerala.com/news/a/india-expands-ai-driven-cancer-screening-diagnosis-catch-20-689.htm",
+      "snippet": "IndiaAI Mission联合NCG发布CATCH 2.0，扩大AI驱动的癌症筛查与诊断覆盖，提升医疗可及性。",
+      "raw_snippet": "# India expands AI-driven cancer screening, diagnosis; CATCH 2.0 offers grant up to Rs 1 crore\nNew Delhi, Dec 22\n\nIndia advances adoption of artificial intelligence in cancer screening, diagnosis and treatment, with new initiatives focusing on clinical validation and wider deployment of AI-powered healthcare solutions, a new report has said. [...] Artificial intelligence (AI) is increasingly being used by doctors to identify a subtle change in a medical image or an abnormality in a tissue sample, and then interpret the information to do diagnosis with greater precision. [...] \"India's diagnostic infrastructure is also incorporating advanced imaging systems. In January 2026, Tata Memorial Hospital in Mumbai inaugurated a digital mammography machine equipped with tomosynthesis and artificial intelligence. The technology combines advanced breast imaging with computer-assisted analysis, providing radiologists with additional information for examining suspicious areas,\" the report noted.\n\nTen Out of Ten by Anosh Abraham - Read on Kindle\n\n— IANS",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
