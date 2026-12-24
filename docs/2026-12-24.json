@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "Oracle AI build is fully funded, but payment depends partly on OpenAI",
+      "link": "https://qz.com/oracle-openai-ai-funding-data-centers-payment-122326",
+      "snippet": "So far, OpenAI's latest private funding round has raised roughly $11 billion, un...",
+      "raw_snippet": "So far, OpenAI's latest private funding round has raised roughly $11 billion, under half of what it first sought, and the valuation is below what the company was hoping for, according to The Wall Street Journal. At the end of September, OpenAI's balance sheet held more than $130 billion, yet the company forecast in the spring that cash burn alone would reach roughly $85 billion in 2028. [...] Oraclehad raised $20 billion through stock and senior note offerings and said it has funding for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt. The company has also said it expects fiscal 2027 capital expenditures of $90 billion to $95 billion. [...] OpenAI has struggled to close its latest funding round. It began the effort in September aiming for $30 billion at a valuation of $1.4 trillion or more, before lowering the target to $20 billion at $1.25 trillion. In March, OpenAI wrapped up a $122 billion round that valued it at $852 billion.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "Anthropic's Nasdaq-100 entry reaches retirement funds - TheStreet",
+      "link": "https://www.thestreet.com/investing/anthropic-nasdaq-100-index-investors",
+      "snippet": "Americans who own Nasdaq-100 funds, including through 401(k) plans and individua...",
+      "raw_snippet": "Americans who own Nasdaq-100 funds, including through 401(k) plans and individual retirement accounts, gained indirect exposure to Anthropic, the artificial intelligence (AI) company behind Claude, on Dec. 21 without placing a single trade themselves.\n\nAnthropic joined the Nasdaq-100 before the market opened that day, prompting funds that track the benchmark to adjust their holdings. [...] Also Read: AI legal expert has a sobering warning for Anthropic investors\n\n## How Anthropic entered the Nasdaq-100 just 32 days after going public\n\nAnthropic began trading on the Nasdaq under the ticker ANT on Nov. 19, 2026, in the largest initial public offering (IPO) on record.\n\nThe offering brought in $81.3 billion at $83 per share, valuing the company at $1.5 trillion on a fully diluted basis. Shares closed the first day of trading at $97.17, up 17% from the offering price. [...] \n# Tracking funds face billions in Anthropic stock purchases\nFund managers also adjust their positions in existing index members to accommodate the incoming companies.\n\nMore Anthropic:\n- ‘Big Short’ trader says Anthropic slowdown tests AI boom\n- Anthropic’s IPO comes with an unusual warning on AI’s risk to humanity\n- Anthropic announces big plan to help workers disrupted by AI",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "Drug discovery company Atomwise lands $123M in Series B funding | MobiHealthNews",
+      "link": "https://www.mobihealthnews.com/news/drug-discovery-company-atomwise-lands-123m-series-b-funding",
+      "snippet": "This morning artificial intelligence-based drug discovery platform Atomwise scor...",
+      "raw_snippet": "This morning artificial intelligence-based drug discovery platform Atomwise scored a whopping $123 million in Series B funding led by B Capital Group and Sanabil Investments. DCVC, BV, Tencent, Y Combinator, Dolby Family Venture and AME Cloud Ventures also participated in the funding round.\n\nWHAT IT DOES [...] \n\nThe company uses artificial intelligence, specifically “convolution neural networks,” in order to assist with drug discovery efforts. Its platform, called AtomNet, was designed to go through data and statistics in order to pull out insights.\n\nThe startup developed the tool to help researchers answer questions about different drugs potentials and targets. The tech can comb through data and find patterns. [...] MARKET SNAPSHOT \n\nIt’s no secret that the pharmaceutical world is interested in tapping AI for drug discovery. In May, insitro and Exscientia, both startups focused on using artificial intelligence to drive the discovery of new drugs, raised large sums of money. Insitro scored $143 million and Exscientia landed $60 million. \n\nAnother in the space is BenevolentAI, a U.K. company that also uses AI tech for R&D, which scored $115 million in funds in 2018. \n\nON THE RECORD",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "How Artificial Intelligence Detects Wildfires From Space Using Satellite Images and Data",
+      "link": "https://www.sciencetimes.com/articles/63090/20261223/how-artificial-intelligence-detects-wildfires-space-using-satellite-images-data.htm",
+      "snippet": "# How Satellites and AI Work Together to Identify Wildfires\nAI adds another laye...",
+      "raw_snippet": "# How Satellites and AI Work Together to Identify Wildfires\nAI adds another layer of analysis. Machine learning systems compare new satellite images with earlier observations, looking for changes that resemble fire activity. This helps monitoring teams assess which areas need closer attention. [...] \n# The Technical and Practical Limits of Satellite Wildfire Detection\n- Funding and development challenges: A project presentation sought $52 million in philanthropic support for its initial phase. This was a funding request, not confirmation of the project's current total budget or secured funding.\n- Projected detection targets are not yet routine capabilities: Detecting fires as small as 5 by 5 meters and revisiting locations every 20 minutes are goals for the completed system. Actual performance still requires testing and operational evaluation. [...] \n# FireSat Could Give Fire Agencies an Earlier View of Wildfires\nAI wildfire detection combines satellite infrared imaging with machine learning to identify heat patterns and track developing fires across large areas. FireSat aims to build on existing wildfire monitoring systems by providing more detailed observations and eventually updating them much more frequently. Its approach could give fire agencies additional information about incidents that might otherwise be difficult to observe from the ground.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom | Tom's Hardware",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "snippet": "# How GPUs came to dominate accelerated computing\nOver time, Nvidia's architectu...",
+      "raw_snippet": "# How GPUs came to dominate accelerated computing\nOver time, Nvidia's architectures for data centers focused more on low-precision matrix computations and less on graphics and HPC, which made them perfectly suited for AI workloads, which in turn enabled Nvidia to earn hundreds of billions of dollars and become the world's first $5 trillion company. [...] \n# Why go custom?\nThe rationale behind these devices is primarily economic. When a company deploys a million accelerators, even a $1,000 reduction in the cost of an individual processor translates into $1 billion in capital expenditure (CapEx",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "Breakout moment for Indian deeptech as capital, technology converge | Industry News - Business Standard",
+      "link": "https://www.business-standard.com/industry/news/breakout-moment-for-indian-deeptech-as-capital-technology-converge-126122301197_1.html",
+      "snippet": "# Breakout moment for Indian deeptech as capital, technology converge\n## Capital...",
+      "raw_snippet": "# Breakout moment for Indian deeptech as capital, technology converge\n## Capital meets conviction\nPerhaps the biggest shift for deeptech founders is the falling cost of experimentation. Designing a chip, developing a new material or engineering a spacecraft once meant costly physical testing. Artificial intelligence (AI), digital twins, advanced simulation and Cloud engineering tools now let startups test virtually — evaluating thousands of options before committing to physical prototypes. [...] “A prime example is Modovolo (a US-based drone maker). Our platform reduced its propeller-design optimisation workflow from six to eight months to three to four days,” says BQP’s Founder and CEO\n\nAbhishek Chopra. [...] Falling launch costs and rising demand for Earth observation, communications and national security have strengthened the commercial case.\n\nFounded in 2021, GalaxEye is developing proprietary satellite imaging that blends optical and synthetic aperture radar. According to Cofounder and CEO Suyash Singh, the company’s Mission Drishti took its OptoSAR technology into orbit in May 2026.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Masayuki Son of SoftBank: AI Will Account for 40% of Global GDP by 2040 – Oninvest",
+      "link": "https://en.oninvest.com/article/like-a-religion-softbank-ceo-predicts-ai-and-robots-will-account-for-40-of-global-gdp-by-2040",
+      "snippet": "# \"Like a Religion\": SoftBank CEO Predicts AI and Robots Will Account for 40% of...",
+      "raw_snippet": "# \"Like a Religion\": SoftBank CEO Predicts AI and Robots Will Account for 40% of Global GDP by 2040\nThat is why billionaire Masaeji Son is confident in his $200 billion bet on OpenAI\n\nSoftBank CEO Masayoshi Son / Photo: X/SoftBank\n\nSoftBank CEO Masayoshi Son / Photo: X/SoftBank\n\nBy 2040, artificial intelligence, together with physical robotics, will account for 40% of global GDP and generate approximately $25 trillion in profits. [...] This forecast was made by Masayoshi Son, founder and CEO of the Japanese company SoftBank, according to MarketWatch. The Japanese billionaire outlined his ambitious vision of the technological revolution and its consequences on a podcast hosted by Nikolai Tangen, who heads Norges Bank Investment Management—the company that manages Norway’s sovereign wealth fund, the largest in the world. [...] \n## Context\nMasayoshi Son is Japan’s richest businessman, according to Forbes. The magazine estimates his net worth at $53.5 billion. He founded SoftBank Group, an investment giant that reported a net profit of 5 trillion yen ($31 billion) for the fiscal year ending March 31, 2026.\n\nIn November 2025, SoftBank sold its entire stake in chipmaker Nvidia for nearly $6 billion to finance its investment in OpenAI.\n\nI cried when I sold: SoftBank CEO comments on leaving Nvidia for the first time",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "Anthropic claude gov us government military ai model launch – Breaking News & Latest Updates 2026",
+      "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/680465/anthropic-claude-gov-us-government-military-ai-model-launch",
+      "snippet": "Anthropic on Thursday announced Claude Gov, its product designed specifically fo...",
+      "raw_snippet": "Anthropic on Thursday announced Claude Gov, its product designed specifically for U.S. defense and intelligence agencies. The AI models have looser guardrails for government use and are trained to better analyze classified information.\n\n# Anthropic launches new Claude service for military and intelligence use\n\n﻿It directly competes with OpenAI’s ChatGPT Gov.\n\n﻿It directly competes with OpenAI’s ChatGPT Gov.\n\nSTK269_ANTHROPIC_DSTK269_ANTHROPIC_DHayden Field [...] states due to police use of facial recognition, documented evidence of bias in predictive policing, and discrimination in government algorithms that assess welfare aid. For years, there’s also been an industry-wide controversy over large tech companies like Microsoft, Google and Amazon allowing the military — particularly in Israel — to use their AI products, with campaigns and public protests under the No Tech for Apartheid movement. [...] Claude Gov is Anthropic’s answer to ChatGPT Gov, OpenAI’s product for U.S. government agencies, which it launched in January. It’s also part of a broader trend of AI giants and startups alike looking to bolster their businesses with government agencies, especially in an uncertain regulatory landscape.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "SMX Plans Limited Q2 2027 Launch of Materials AI Platform | SMX Stock News",
+      "link": "https://www.stocktitan.net/news/SMX/smx-takes-artificial-intelligence-beyond-the-digital-world-and-into-id6dwksdbwa9.html",
+      "snippet": "# SMX Takes Artificial Intelligence Beyond the Digital World and Into American I...",
+      "raw_snippet": "# SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry\n## Market move: SMX -17.21% vs previous close. industrial AI platform development\nApplying AI to the physical world, particularly in manufacturing, material science and industrial production, represents a new frontier for American enterprise and an opportunity to rethink how products are developed, produced and brought to market. [...] SMX's proposed platform builds on that tradition by integrating artificial intelligence with established industrial technologies rather than positioning AI as a standalone product.\n\nThe company's molecular marking technology is designed to provide physical materials with persistent identification, while its Digital Material Passport infrastructure links those materials to records of their composition, quality, origin and lifecycle history. [...] The proposed service would assist with material identification, additive selection, product enhancement and preliminary regulatory and compatibility evaluations.\n\nDeveloped by SMX's internal team alongside specialized subcontractors, the platform brings together expertise in artificial intelligence, large language models, conversational AI and scientific data analysis.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "ASML caught in crossfire of AI chip export bill, vows to push back",
+      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "snippet": "As a European company that plays a critical role in advanced chipmaking worldwid...",
+      "raw_snippet": "As a European company that plays a critical role in advanced chipmaking worldwide, ASML is bristling after U.S. lawmakers passed legislation putting it at the center of a clampdown on artificial intelligence chip exports to China.\n\nASML is now plotting the next steps in its pushback plan. [...] Nvidia has been embroiled in scandal since CEO Jensen Huang's affair with an alleged Chinese spy spilled into the public view early last month. [...] Trump, who has been a major ally of Huang and was instrumental in his reinstatement as Nvidia CEO, told the Wall Street Journal on Tuesday that the bill could harm the U.S. chip industry if it becomes law.\n\nU.S. chip export control bill is unacceptable, says EU official Bernd Lange",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}

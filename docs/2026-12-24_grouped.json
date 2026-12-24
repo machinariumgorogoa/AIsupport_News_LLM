@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-24",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "Oracle AI build is fully funded, but payment depends partly on OpenAI",
+          "link": "https://qz.com/oracle-openai-ai-funding-data-centers-payment-122326",
+          "snippet": "So far, OpenAI's latest private funding round has raised roughly $11 billion, un...",
+          "index": 1
+        },
+        {
+          "title": "Anthropic's Nasdaq-100 entry reaches retirement funds - TheStreet",
+          "link": "https://www.thestreet.com/investing/anthropic-nasdaq-100-index-investors",
+          "snippet": "Americans who own Nasdaq-100 funds, including through 401(k) plans and individua...",
+          "index": 2
+        },
+        {
+          "title": "Drug discovery company Atomwise lands $123M in Series B funding | MobiHealthNews",
+          "link": "https://www.mobihealthnews.com/news/drug-discovery-company-atomwise-lands-123m-series-b-funding",
+          "snippet": "This morning artificial intelligence-based drug discovery platform Atomwise scor...",
+          "index": 3
+        },
+        {
+          "title": "How Artificial Intelligence Detects Wildfires From Space Using Satellite Images and Data",
+          "link": "https://www.sciencetimes.com/articles/63090/20261223/how-artificial-intelligence-detects-wildfires-space-using-satellite-images-data.htm",
+          "snippet": "# How Satellites and AI Work Together to Identify Wildfires\nAI adds another laye...",
+          "index": 4
+        },
+        {
+          "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom | Tom's Hardware",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+          "snippet": "# How GPUs came to dominate accelerated computing\nOver time, Nvidia's architectu...",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Breakout moment for Indian deeptech as capital, technology converge | Industry News - Business Standard",
+          "link": "https://www.business-standard.com/industry/news/breakout-moment-for-indian-deeptech-as-capital-technology-converge-126122301197_1.html",
+          "snippet": "# Breakout moment for Indian deeptech as capital, technology converge\n## Capital...",
+          "index": 6
+        },
+        {
+          "title": "Masayuki Son of SoftBank: AI Will Account for 40% of Global GDP by 2040 – Oninvest",
+          "link": "https://en.oninvest.com/article/like-a-religion-softbank-ceo-predicts-ai-and-robots-will-account-for-40-of-global-gdp-by-2040",
+          "snippet": "# \"Like a Religion\": SoftBank CEO Predicts AI and Robots Will Account for 40% of...",
+          "index": 7
+        },
+        {
+          "title": "Anthropic claude gov us government military ai model launch – Breaking News & Latest Updates 2026",
+          "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/680465/anthropic-claude-gov-us-government-military-ai-model-launch",
+          "snippet": "Anthropic on Thursday announced Claude Gov, its product designed specifically fo...",
+          "index": 8
+        },
+        {
+          "title": "SMX Plans Limited Q2 2027 Launch of Materials AI Platform | SMX Stock News",
+          "link": "https://www.stocktitan.net/news/SMX/smx-takes-artificial-intelligence-beyond-the-digital-world-and-into-id6dwksdbwa9.html",
+          "snippet": "# SMX Takes Artificial Intelligence Beyond the Digital World and Into American I...",
+          "index": 9
+        },
+        {
+          "title": "ASML caught in crossfire of AI chip export bill, vows to push back",
+          "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+          "snippet": "As a European company that plays a critical role in advanced chipmaking worldwid...",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
