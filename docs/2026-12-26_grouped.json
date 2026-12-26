@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-26",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "2026年12月26日财经日历：数据发布（AInvest）",
+          "link": "https://www.ainvest.com/market/calendar/economic/dec-26-2026",
+          "snippet": "AInvest发布2026年12月26日财经日历，涵盖经济数据发布、AI图表及市场资讯。",
+          "index": 1
+        },
+        {
+          "title": "第十二届人工智能与应用国际会议（AI 2026）",
+          "link": "https://conferenceinc.net/event/12th-international-conference-artificial-intelligence-applications-ai-dubai-2026",
+          "snippet": "AI 2026将于2026年12月26–27日在阿联酋迪拜举办，聚焦人工智能前沿研究。",
+          "index": 2
+        },
+        {
+          "title": "台北AI工程师Meetup活动",
+          "link": "https://www.meetup.com/ai-engineers-in-taiwan/events/smgkztyjcqbjc",
+          "snippet": "2026年12月26日上午10点，台北将举办AI工程师线下交流Meetup活动。",
+          "index": 3
+        },
+        {
+          "title": "Ascent Valley圣何塞AI与科技Networking活动",
+          "link": "https://www.eventbrite.com/e/ai-tech-networking-event-in-san-jose-by-ascent-valley-tickets-2004731403594",
+          "snippet": "Ascent Valley将于12月25日晚在圣何塞举办AI与科技行业社交Networking活动。",
+          "index": 4
+        },
+        {
+          "title": "ICRAAI 2026：机器人、自动化与人工智能国际会议",
+          "link": "https://www.conferencealert.com/eventdetail/2155822",
+          "snippet": "ICRAAI 2026将于2026年12月26日在捷克布拉格举行，涵盖机器人与AI议题。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "AI联合创始人/CPO招聘（100%远程，m/f/d）",
+          "link": "https://www.cybersecurityjobsite.com/job/5600216/artificial-intelligence-co-founder-cpo-100-percent-remote-m-f-d-",
+          "snippet": "招聘有志创业者担任AI初创公司联合创始人兼CPO，全职远程工作。",
+          "index": 6
+        },
+        {
+          "title": "EWOR GmbH招聘AI联合创始人/销售负责人",
+          "link": "https://remotive.com/remote/jobs/artificial-intelligence/artificial-intelligence-co-founder-head-of-sales-6980866",
+          "snippet": "EWOR GmbH招募AI初创公司联合创始人兼Head of Sales，负责搭建并规模化业务。",
+          "index": 7
+        },
+        {
+          "title": "AI联合创始人/CPO职位（100%远程，m/f/d）",
+          "link": "https://dailyremote.com/remote-job/artificial-intelligence-co-founder-cpo-100-remote-m-f-d-6113933",
+          "snippet": "诚聘AI领域创业者担任联合创始人兼CPO，全面主导AI初创公司建设与运营。",
+          "index": 8
+        },
+        {
+          "title": "AI联合创始人/增长负责人（100%远程）",
+          "link": "https://www.remotedxb.com/job/artificial-intelligence-co-founderhead-of-growth-100-remote-ewor--4363331",
+          "snippet": "招募AI初创公司联合创始人兼Head of Growth，提供薪资与资金支持业务启动扩张。",
+          "index": 9
+        },
+        {
+          "title": "EWOR GmbH：AI联合创始人/销售负责人（100%远程，m/f/d）",
+          "link": "https://eworgmbh.recruitee.com/o/artificial-intelligence-co-founder-head-of-sales-100-remote-mfd-20",
+          "snippet": "EWOR GmbH发布远程职位，招募AI初创公司联合创始人兼Head of Sales。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
