@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-27",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "软银5000亿美元AI豪赌：信贷市场掌握关键",
+          "link": "https://thedarksideoftheboom.substack.com/p/softbanks-500-billion-ai-bet-the",
+          "snippet": "[文章分析称，软银高达5000亿美元的AI投资能否落地，关键掌握在信贷市场与融资条件手中。]",
+          "index": 1
+        },
+        {
+          "title": "人工智能的隐性预算风险：政府采购为何必须适应",
+          "link": "https://www.citygov.com/article/the-hidden-budgetary-risks-of-artificial-intelligence-why-government-procurement-must-adap",
+          "snippet": "[文章揭示AI给政府采购带来的隐性预算风险，呼吁采购流程必须适应技术快速迭代与成本不确定性。]",
+          "index": 2
+        },
+        {
+          "title": "X上AI论文：LLM推理何时应咨询另一模型？基于不确定性的跨源响应获取",
+          "link": "https://x.com/SciFi/status/2136861496642515083",
+          "snippet": "[论文提出基于不确定性的策略，让LLM在推理过程中判断何时应咨询其他模型以获取更可靠答案。]",
+          "index": 3
+        },
+        {
+          "title": "先天性心脏病AI数据：系统综述",
+          "link": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/pd.70342",
+          "snippet": "[该系统性综述评估了先天性心脏病AI数据现状，指出高质量标注数据匮乏及多中心标准化需求迫切。]",
+          "index": 4
+        },
+        {
+          "title": "2035年先进汽车连接与货币化市场将达970亿美元",
+          "link": "https://www.marketsandmarkets.com/PressReleases/advanced-vehicle-connectivity-monetization.asp",
+          "snippet": "[报告预测，受5G、V2X及软件服务化推动，2035年先进汽车连接与货币化市场规模将达970亿美元。]",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "2027年愿望清单：10款值得关注的AI产品",
+          "link": "https://blog.workday.com/en-us/10-ai-products-to-add-to-your-2027-wishlist-fy27-q4.html",
+          "snippet": "[Workday展望未来企业AI产品趋势，推荐10款有望提升工作效率与决策能力的AI工具加入2027年清单。]",
+          "index": 6
+        },
+        {
+          "title": "Parallel：面向AI Agent的网络搜索与研究API",
+          "link": "https://parallel.ai",
+          "snippet": "[Parallel提供专为AI规模构建的网络搜索与研究API，旨在为AI Agent提供更准确、实时的信息检索能力。]",
+          "index": 7
+        },
+        {
+          "title": "AI正悄然让每个人都成为创作者：下一代创作者经济",
+          "link": "https://www.thepodcastsummary.com/episodes/jYb8SDka3aw",
+          "snippet": "[播客探讨AI如何降低创作门槛、重塑创作者经济，并分析优秀设计师为何应敢于忽视群体共识。]",
+          "index": 8
+        },
+        {
+          "title": "OpenAI，我想与你共建Starway——开发者社区功能请求",
+          "link": "https://community.openai.com/t/openai-i-want-to-build-starway-with-you/1449100",
+          "snippet": "[开发者在OpenAI社区发布名为Starway的功能请求，表达希望与OpenAI共同构建该产品的设想。]",
+          "index": 9
+        },
+        {
+          "title": "Pimly：面向Salesforce的产品智能方案",
+          "link": "https://www.pimly.co/old-home-2",
+          "snippet": "[Pimly是一款AI就绪、原生于Salesforce的PIM，帮助企业统一管理产品信息并驱动智能化运营。]",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

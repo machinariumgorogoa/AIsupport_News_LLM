@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-27",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "软银5000亿美元AI豪赌：信贷市场掌握关键",
+      "link": "https://thedarksideoftheboom.substack.com/p/softbanks-500-billion-ai-bet-the",
+      "snippet": "[文章分析称，软银高达5000亿美元的AI投资能否落地，关键掌握在信贷市场与融资条件手中。]",
+      "raw_snippet": "#### Takeaways by The Dark Side of the Boom™\n\n• SoftBank’s stalled IPO exposes a deeper financing problem.\n\n• Nvidia’s credit guarantees come with a significant catch.\n\n• Wall Street is confronting the limits of circular AI financing.\n\n• The cost of capital could determine the winners of the AI revolution.\n\n## SoftBank’s $500 Billion AI Bet\n\nThere comes a point in every great investment supercycle when the evangelists have to leave the room and the credit committee takes over. [...] \n# The $500 billion dream meets the bond market\nThe postponement of SB Energy’s IPO is much more consequential than a temporary interruption to SoftBank’s capital-raising ambitions.\n\nThe proposed listing was effectively the financial ignition switch for several interconnected funding arrangements, including a second $1.5 billion investment from Nvidia and a credit facility of up to $3 billion.\n\nWithout the IPO, those funding channels remain constrained. [...] \n# The Japanese funding machine is no longer running on cheap money\nAccording to Bloomberg, SoftBank’s financing costs more than doubled in its latest quarter, while the cost of insuring its debt against default reached its highest level since 2009 earlier this month.\n\nAt the same time, the group has invested nearly $65 billion in OpenAI.\n\nSoftBank’s capacity to act as the financial lender of last resort for its own AI ecosystem should therefore not be treated as unlimited.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "人工智能的隐性预算风险：政府采购为何必须适应",
+      "link": "https://www.citygov.com/article/the-hidden-budgetary-risks-of-artificial-intelligence-why-government-procurement-must-adap",
+      "snippet": "[文章揭示AI给政府采购带来的隐性预算风险，呼吁采购流程必须适应技术快速迭代与成本不确定性。]",
+      "raw_snippet": "# The Hidden Budgetary Risks of Artificial Intelligence: Why Government Procurement Must Adapt\nIronically, successful implementation could become a source of fiscal instability.\n\nRecognizing AI as an emerging financial management discipline\n\nIn April 2026, the U.S. Government Accountability Office released a report examining federal AI acquisitions. Among the challenges identified were difficulties understanding AI-related costs and obtaining the technical expertise necessary to evaluate proposed solutions. [...] An AI implementation funded through a capital appropriation may appear financially manageable during its initial deployment but create significant recurring operating budget obligations in subsequent fiscal years.\n\nEvery major AI acquisition should include a multiyear total-cost-of-ownership analysis identifying implementation costs, anticipated consumption, recurring support, cybersecurity requirements, workforce training, integration expenses and eventual replacement or transition costs. [...] The availability of capital funding should never be mistaken for long-term affordability.\n7. Establish enterprise-wide AI purchasing and expenditure oversight\nGovernment agencies frequently acquire similar technologies independently, resulting in duplicative expenditures, inconsistent contractual protections and diminished purchasing leverage.\n\nArtificial intelligence presents an opportunity to address this problem before it becomes deeply entrenched.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "X上AI论文：LLM推理何时应咨询另一模型？基于不确定性的跨源响应获取",
+      "link": "https://x.com/SciFi/status/2136861496642515083",
+      "snippet": "[论文提出基于不确定性的策略，让LLM在推理过程中判断何时应咨询其他模型以获取更可靠答案。]",
+      "raw_snippet": "# Artificial Intelligence Papers on X: \"When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisitio…\"\n\nWhen Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition\n\nMinghua Liu, Zichuan Lin\n [𝚌𝚜.𝙰𝙸] [...] Against fixed Phi-4 from scratch]\n- Author: @SciFi (Artificial Intelligence Papers)\n- Posted: 2026-12-26T16:27:36+00:00\n- Views: 113\n- Likes: 0\n- Reposts: 0\n- Replies: 0\n- Quotes: 0\n- Bookmarks: 0\n- Links: [...] \n\n# People\n- @SciFi (Artificial Intelligence Papers) — New Artificial Intelligence papers from  expert systems, theorem proving. Thank you to arXiv for use of its open access interoperability.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "先天性心脏病AI数据：系统综述",
+      "link": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/pd.70342",
+      "snippet": "[该系统性综述评估了先天性心脏病AI数据现状，指出高质量标注数据匮乏及多中心标准化需求迫切。]",
+      "raw_snippet": "# Data for AI in Congenital Heart Defects: Systematic Review\n## 1 Introduction\nAlthough the challenges are amplified where access to specialized fetal cardiology expertise is limited, driving interest in computer-assisted tools to support clinicians \\.\n\nArtificial intelligence (AI) in medicine commonly encompasses machine learning (ML) and its subset, deep learning (DL) \\, which learn patterns from large labeled datasets rather than predefined rules. [...] \n## 4 Discussion\nStandardized acquisition protocols are an important first step toward reproducibility; however, acquisition guidelines were referenced in only 12 studies.\n\nCurrent research therefore remains focused primarily on algorithm optimization rather than developing interoperable data ecosystems that enable large-scale collaboration. [...] \n## Acknowledgments\nThe authors want to thank Thimo Hölter (Berlin Institute of Health at Charité) for reviewing the manuscript and providing insightful comments. Open Access funding enabled and organized by Projekt DEAL.\n\n## Funding\n\nThe authors have nothing to report.\n\n## Ethics Statement\n\nThe authors have nothing to report.\n\n## Consent\n\nThe authors have nothing to report.\n\n## Conflicts of Interest\n\nThe authors declare no conflicts of interest.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "2035年先进汽车连接与货币化市场将达970亿美元",
+      "link": "https://www.marketsandmarkets.com/PressReleases/advanced-vehicle-connectivity-monetization.asp",
+      "snippet": "[报告预测，受5G、V2X及软件服务化推动，2035年先进汽车连接与货币化市场规模将达970亿美元。]",
+      "raw_snippet": "Built on the 'GIVE Growth' principle, we collaborate with several Forbes Global 2000 B2B companies to keep them future-ready. Our insights and strategies are powered by industry experts, cutting-edge AI, and our Market Intelligence Cloud, KnowledgeStore™, which integrates research and provides ecosystem-wide visibility into revenue shifts.\n\nTo find out more, visit www.MarketsandMarkets™.com or follow us on Twitter , LinkedIn and Facebook .",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "2027年愿望清单：10款值得关注的AI产品",
+      "link": "https://blog.workday.com/en-us/10-ai-products-to-add-to-your-2027-wishlist-fy27-q4.html",
+      "snippet": "[Workday展望未来企业AI产品趋势，推荐10款有望提升工作效率与决策能力的AI工具加入2027年清单。]",
+      "raw_snippet": "# 10 AI Products to Add to Your 2027 Wishlist\nMaking a Workday wishlist and checking it twice? Here are 10 AI innovations to add for 2027, from Talent Acquisition Agent to Sana Concierge and Agent Passport.\n\nIn 2005, Workday Co-Founders Aneel Bhusri and Dave Duffield made a bold bet: HR and finance could live in the cloud. That bet changed how the world's largest companies manage their people and money, and it laid the foundation for what's next. [...] Now, as AI continues to reshape the technology industry heading into 2027, Workday is making a bet just as big.\n\n\"We're refounding the company again around AI. We are a new startup,\" said Aneel Bhusri, Workday co-founder and CEO. \"Our goal is AI that augments humans, not replaces them.\" [...] HR and finance teams can ask questions in plain language and get answers from live Workday data, within existing permissions. They can compare external hiring, internal development, contingent labor, and retention investments side by side, including the cost, timing, and risk of each. Then they can act on the approved strategy directly in Workday. Together, the two tools help organizations decide whether to build skills internally or hire externally.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "Parallel：面向AI Agent的网络搜索与研究API",
+      "link": "https://parallel.ai",
+      "snippet": "[Parallel提供专为AI规模构建的网络搜索与研究API，旨在为AI Agent提供更准确、实时的信息检索能力。]",
+      "raw_snippet": "# Web search built for AI scale\n## Better answers start with better web search\nYour agent\nThe company closed a $40M Series B last week and has been hiring aggressively in enterprise sales since, a signal they're moving upmarket. The lead contact joined as VP of Product in January, previously led product at a direct competitor, and published a piece last week flagging retrieval quality as their biggest infrastructure gap.\n\nHigh confidence [...] \n## Pioneers of the agentic web are building with Parallel\n> “You cannot make mistakes in financial services. With Parallel, our banking customers run agents that complete complex KYB checks in minutes, not hours.”\n> \n> Maik Taro Wehmeyer, Co-Founder & CEO, Taktile [...] Image 100: Notion\n\n> ”Parallel provided us with a big upgrade in speed and index coverage. Combined with a 5x improvement in cost efficiency, it was an easy decision to build our agents with them.”\n> \n> Vikas Velagapudi  \n> Founder, Convoke\n\nImage 101: Convoke\n\n> ”You cannot make mistakes in financial services. With Parallel, our banking customers run agents that complete complex KYB checks in minutes, not hours.”\n> \n> Maik Taro Wehmeyer  \n> Co-Founder & CEO, Taktile\n\nImage 102: Taktile",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "AI正悄然让每个人都成为创作者：下一代创作者经济",
+      "link": "https://www.thepodcastsummary.com/episodes/jYb8SDka3aw",
+      "snippet": "[播客探讨AI如何降低创作门槛、重塑创作者经济，并分析优秀设计师为何应敢于忽视群体共识。]",
+      "raw_snippet": "# Jack Brody on Why Great Designers Must Ignore Consensus\nJack Brody explains why product teams need centralized design and explicit permission to reject feedback to build breakout hits.\n\nThe best ideas from 30+ top podcasts, every week.\n\nJack Brody, Chief Product Officer at Suno and former Head of Product at Snap, discusses how artificial intelligence is overturning foundational product management principles. [...] He explores why AI startups should abandon narrow ideal customer profiles, how Suno established an opt-in licensing and revenue-sharing model with major music labels, and why non-deterministic foundation models require starting with technical capabilities rather than user problems. [...] Jack Brody explains why 10x engineering leverage demands more product managers, not fewer, to filter roadmaps and enforce taste.\n\nThe week's best AI, tech, business, science, and culture podcasts in one short read. Free, every Sunday.\n\nYou get both newsletters, The Throughline and The Carry. No spam. Unsubscribe with one click.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "OpenAI，我想与你共建Starway——开发者社区功能请求",
+      "link": "https://community.openai.com/t/openai-i-want-to-build-starway-with-you/1449100",
+      "snippet": "[开发者在OpenAI社区发布名为Starway的功能请求，表达希望与OpenAI共同构建该产品的设想。]",
+      "raw_snippet": "27, 2026, 4:00am &lt;/time&gt; &lt;meta itemprop=\"dateModified\" content=\"2026-12-27T04:00:25Z\"&gt;&lt;/meta&gt; &lt;span&gt;1&lt;/span&gt; &lt;/span&gt; &lt;/div&gt; &lt;div class=\"post\"&gt; &lt;h3&gt;&lt;a class=\"anchor\" href=\"#p-2080208-a-proposal-to-explore-the-social-collaborative-and-economic-dimensions-of-artificial-intelligence-1\"&gt;&lt;/a&gt;A proposal to explore the social, collaborative, and economic dimensions of artificial intelligence.&lt;/h3&gt; &lt;p&gt;Millions of people use [...] yet?&lt;/p&gt; &lt;/blockquote&gt; &lt;p&gt;With the user’s explicit permission, artificial intelligence could use the context they choose to share to discover relevant opportunities within Starway.&lt;/p&gt; &lt;p&gt;For example, ChatGPT could respond with something like this.&lt;/p&gt; &lt;blockquote&gt; &lt;p&gt;I’ve identified three projects that might interest you.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Project A.&lt;/strong&gt; A startup is developing a technology management platform for [...] &lt;p&gt;How many businesses could be created?&lt;/p&gt; &lt;p&gt;How many scientific discoveries could be accelerated?&lt;/p&gt; &lt;p&gt;How many individuals could discover abilities they never realized they possessed?&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Artificial intelligence is helping us discover what we are capable of accomplishing individually. Starway would explore what we are capable of accomplishing together.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;If you are part of OpenAI and have the",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "Pimly：面向Salesforce的产品智能方案",
+      "link": "https://www.pimly.co/old-home-2",
+      "snippet": "[Pimly是一款AI就绪、原生于Salesforce的PIM，帮助企业统一管理产品信息并驱动智能化运营。]",
+      "raw_snippet": "Pimly is the AI-ready, Salesforce-native PIM that makes every rep, service agent, and AI agent a product expert. Product Intelligence for Salesforce.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
