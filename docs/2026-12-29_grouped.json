@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-29",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "AI本周融资动态：Cohere、SK Hynix、SAP Pigment（12月21日至27日）",
+          "link": "https://i10x.ai/news/ai-funding-this-week-cohere-aleph-alpha-sk-hynix-sap-dec-27-2026",
+          "snippet": "[本周AI融资以并购为主，Cohere、SK Hynix及SAP Pigment等交易主导市场。]",
+          "index": 1
+        },
+        {
+          "title": "MK Signal：DB Insurance因Value-Up政策及Fortegra Group收购涨12.89%",
+          "link": "https://www.mk.co.kr/en/stock/12243917",
+          "snippet": "[MK Signal推荐DB Insurance，Value-Up政策与Fortegra收购令股价涨12.89%。]",
+          "index": 2
+        },
+        {
+          "title": "通过EquityZen投资Maven AGI股票，购买Pre-IPO股份",
+          "link": "https://equityzen.com/company/mavenagi",
+          "snippet": "[投资者可通过EquityZen平台认购Maven AGI的Pre-IPO股份，布局AI早期投资。]",
+          "index": 3
+        },
+        {
+          "title": "12月27日值得关注的最佳AI股票",
+          "link": "https://www.marketbeat.com/instant-alerts/list-best-artificial-intelligence-stocks-to-follow-now-december-27th-2026-12-27",
+          "snippet": "[AI股票指公开交易的人工智能企业股份，当前多家公司值得投资者关注。]",
+          "index": 4
+        },
+        {
+          "title": "MarketBeat即时股市快讯：电动汽车板块动态",
+          "link": "https://www.marketbeat.com/instant-alerts/artificial-intelligence-stocks-to-consider-may-5th-2026-05-05",
+          "snippet": "[MarketBeat即时新闻提醒，7分钟前发布电动汽车相关市场行情。]",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Satya Nadella借文艺复兴反思：AI时代未必是黄金时期",
+          "link": "https://www.firstpost.com/tech/not-necessarily-a-golden-time-to-be-alive-satya-nadella-draws-lessons-from-the-renaissance-for-ai-14069348.html",
+          "snippet": "[微软CEO Satya Nadella从文艺复兴中汲取教训，警示当前AI发展未必是人类最美好时代。]",
+          "index": 6
+        },
+        {
+          "title": "Meta发布Muse Spark模型API，新AI模型瞄准coding竞争",
+          "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/963193/meta-muse-spark-model-api",
+          "snippet": "[Meta称其新AI模型已具备在coding任务上竞争的实力，并推出相关API。]",
+          "index": 7
+        },
+        {
+          "title": "2026年该雇社媒经理还是使用AI？InVideo AI工具对比",
+          "link": "https://mymarky.com/blog/should-i-hire-social-media-manager-or-use-ai-2025",
+          "snippet": "[文章对比雇用社交媒体经理与使用InVideo AI等工具的成本与效果，助力决策。]",
+          "index": 8
+        },
+        {
+          "title": "MarketBeat即时股市快讯：电动汽车行情（23分钟前）",
+          "link": "https://www.marketbeat.com/instant-alerts/astrazeneca-spotlights-2025-growth-2026-launch-wave-and-80b-2030-goal-at-jpm-conference-2026-01-15",
+          "snippet": "[MarketBeat 23分钟前发布即时提醒，关注电动汽车板块最新市场动态。]",
+          "index": 9
+        },
+        {
+          "title": "AI安全组织METR发布Anthropic风险评估报告",
+          "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/1028046/an-anthropic-risk-assessment-from-ai-safety-organization-metr-is-out",
+          "snippet": "[AI安全机构METR与Anthropic沟通后发布风险评估，引发AI安全领域关注。]",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
