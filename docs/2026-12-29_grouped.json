@@ -9,33 +9,33 @@
       "name": "融资速报",
       "items": [
         {
-          "title": "AI本周融资动态：Cohere、SK Hynix、SAP Pigment（12月21日至27日）",
-          "link": "https://i10x.ai/news/ai-funding-this-week-cohere-aleph-alpha-sk-hynix-sap-dec-27-2026",
-          "snippet": "[本周AI融资以并购为主，Cohere、SK Hynix及SAP Pigment等交易主导市场。]",
+          "title": "SB Energy IPO延迟或影响5000亿美元俄亥俄州AI数据中心",
+          "link": "http://www.newswatchman.com/news/softbank-ipo-delay-could-affect-ohio-ai-data-center/article_af1e2219-8c6f-45e9-90f8-06dd9032b36c.html",
+          "snippet": "[前身为朴茨茅斯气体扩散厂（A-Plant）的场地，可能因SB Energy上市推迟而受波及。]",
           "index": 1
         },
         {
-          "title": "MK Signal：DB Insurance因Value-Up政策及Fortegra Group收购涨12.89%",
-          "link": "https://www.mk.co.kr/en/stock/12243917",
-          "snippet": "[MK Signal推荐DB Insurance，Value-Up政策与Fortegra收购令股价涨12.89%。]",
+          "title": "阿什顿·库彻在十亿美元回报与公众反对声中庆贺Anthropic IPO（2026）",
+          "link": "https://custommapposter.com/article/ashton-kutcher-celebrates-anthropic-ipo-amid-billion-dollar-payday-and-public-backlash/17691",
+          "snippet": "[名人风险投资回报往往能引发市场狂热，但也可能招致舆论强烈反弹。]",
           "index": 2
         },
         {
-          "title": "通过EquityZen投资Maven AGI股票，购买Pre-IPO股份",
-          "link": "https://equityzen.com/company/mavenagi",
-          "snippet": "[投资者可通过EquityZen平台认购Maven AGI的Pre-IPO股份，布局AI早期投资。]",
+          "title": "资助开发保护个人权利的AI工具",
+          "link": "https://eufundingportal.eu/ai-tools-grants-individual-rights",
+          "snippet": "[该资金支持开源和隐私增强型AI工具的开发，以保障个人权利。]",
           "index": 3
         },
         {
-          "title": "12月27日值得关注的最佳AI股票",
-          "link": "https://www.marketbeat.com/instant-alerts/list-best-artificial-intelligence-stocks-to-follow-now-december-27th-2026-12-27",
-          "snippet": "[AI股票指公开交易的人工智能企业股份，当前多家公司值得投资者关注。]",
+          "title": "Mistral AI披露安全漏洞，要求用户轮换凭证",
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+          "snippet": "[这家总部位于巴黎的AI公司建议用户更新密码等登录凭据，以防数据泄露风险。]",
           "index": 4
         },
         {
-          "title": "MarketBeat即时股市快讯：电动汽车板块动态",
-          "link": "https://www.marketbeat.com/instant-alerts/artificial-intelligence-stocks-to-consider-may-5th-2026-05-05",
-          "snippet": "[MarketBeat即时新闻提醒，7分钟前发布电动汽车相关市场行情。]",
+          "title": "IndraMind同意收购Graphext的AI分析资产",
+          "link": "https://www.unite.ai/indramind-agrees-to-acquire-graphexts-ai-analytics-assets",
+          "snippet": "[该交易将使IndraMind获得Graphext的人工智能分析相关资产与能力。]",
           "index": 5
         }
       ]
@@ -44,33 +44,33 @@
       "name": "行业动态-大模型",
       "items": [
         {
-          "title": "Satya Nadella借文艺复兴反思：AI时代未必是黄金时期",
-          "link": "https://www.firstpost.com/tech/not-necessarily-a-golden-time-to-be-alive-satya-nadella-draws-lessons-from-the-renaissance-for-ai-14069348.html",
-          "snippet": "[微软CEO Satya Nadella从文艺复兴中汲取教训，警示当前AI发展未必是人类最美好时代。]",
+          "title": "A.I. Insurance的MacArthur：AI由丰富且结构良好的数据驱动",
+          "link": "https://www.ambest.com/video/MediaArchive.aspx?lid=1738722900923337611&vid=6310654711112",
+          "snippet": "[创始人兼CEO卡梅隆·麦克阿瑟表示，高质量、井然有序的数据是人工智能发展的核心燃料。]",
           "index": 6
         },
         {
-          "title": "Meta发布Muse Spark模型API，新AI模型瞄准coding竞争",
-          "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/963193/meta-muse-spark-model-api",
-          "snippet": "[Meta称其新AI模型已具备在coding任务上竞争的实力，并推出相关API。]",
+          "title": "AI Startup Jobs——浏览pre-IPO AI企业的已记录职位",
+          "link": "https://aistartupjobs.com",
+          "snippet": "[这是一个免费求职平台，已追踪63,513条pre-IPO人工智能公司的职位记录。]",
           "index": 7
         },
         {
-          "title": "2026年该雇社媒经理还是使用AI？InVideo AI工具对比",
-          "link": "https://mymarky.com/blog/should-i-hire-social-media-manager-or-use-ai-2025",
-          "snippet": "[文章对比雇用社交媒体经理与使用InVideo AI等工具的成本与效果，助力决策。]",
+          "title": "Otter.ai CEO：未来AI将几乎持续聆听并记录我们的话语",
+          "link": "https://fortune.com/2026/12/28/otter-ai-will-listen-to-us-and-record-what-we-say-in-the-future",
+          "snippet": "[他同时表示，公司计划利用AI技术帮助用户更好地管理隐私问题。]",
           "index": 8
         },
         {
-          "title": "MarketBeat即时股市快讯：电动汽车行情（23分钟前）",
-          "link": "https://www.marketbeat.com/instant-alerts/astrazeneca-spotlights-2025-growth-2026-launch-wave-and-80b-2030-goal-at-jpm-conference-2026-01-15",
-          "snippet": "[MarketBeat 23分钟前发布即时提醒，关注电动汽车板块最新市场动态。]",
+          "title": "企业是否因AI而缩减招聘？",
+          "link": "https://libertystreeteconomics.newyorkfed.org/2025/09/are-businesses-scaling-back-hiring-due-to-ai",
+          "snippet": "[生成式AI虚拟助手工具在提示工程师等岗位的应用，可能正在影响企业的用人需求。]",
           "index": 9
         },
         {
-          "title": "AI安全组织METR发布Anthropic风险评估报告",
-          "link": "https://thevergetoday.pages.dev/ai-artificial-intelligence/1028046/an-anthropic-risk-assessment-from-ai-safety-organization-metr-is-out",
-          "snippet": "[AI安全机构METR与Anthropic沟通后发布风险评估，引发AI安全领域关注。]",
+          "title": "数据与人工智能｜法国巴黎银行",
+          "link": "https://group.bnpparibas/en/tech-innovation/artificial-intelligence-and-data",
+          "snippet": "[通过AI与数据分析，银行能够更深入地理解每位客户的需求。]",
           "index": 10
         }
       ]
