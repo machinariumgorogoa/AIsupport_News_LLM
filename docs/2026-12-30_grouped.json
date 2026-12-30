@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-30",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "$800B AI Record Year: Nvidia Bets, India's $3.1B Deeptech & 5M Scans (Dec 29, 2026 · 11 PM IST) - DEV Community",
+          "link": "https://dev.to/jhparmar/800b-ai-record-year-nvidia-bets-indias-31b-deeptech-5m-scans-dec-29-2026-11-pm-ist-3nna",
+          "snippet": "Here is the real story behind the biggest capital and deployment year in tech hi...",
+          "index": 1
+        },
+        {
+          "title": "Anthropic (ANT) Debuts At $93.5 Billion In One Of 2026’s Biggest IPOs",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-debuts-93-5-150907782.html",
+          "snippet": "# Anthropic (ANT) Debuts At $93.5 Billion In One Of 2026’s Biggest IPOs\n- Anthro...",
+          "index": 2
+        },
+        {
+          "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+          "link": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data",
+          "snippet": "And we just keep breaking records. SpaceX, fresh off its record-breaking IPO, fo...",
+          "index": 3
+        },
+        {
+          "title": "AI Mergers and Acquisitions in Government Contracting",
+          "link": "https://www.govconwire.com/articles/ai-mergers-acquisitions-government-contracting",
+          "snippet": "Mergers and acquisitions are providing government contractors and technology com...",
+          "index": 4
+        },
+        {
+          "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch",
+          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+          "snippet": "# The billion-dollar-round club\nAnthropic: In November 2025, Nvidia made its fir...",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Nvidia's 139 Startup Deals in 2026 Underwrite the Entire AI Industry — AI In Context",
+          "link": "https://aiincontext.com/articles/nvidia-s-139-startup-deals-underwrite-the-entire-ai-industry",
+          "snippet": "# Nvidia's 139 startup deals in 2026 underwrite the entire AI industry\n## What a...",
+          "index": 6
+        },
+        {
+          "title": "House calls Musk, Amodei, Altman and Zuckerberg to AI hearing",
+          "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "snippet": "The leaders of the top artificial intelligence companies have agreed to testify ...",
+          "index": 7
+        },
+        {
+          "title": "Clair Health raises $11.6M for women's hormone-monitoring wearable and more funding news | MobiHealthNews",
+          "link": "https://www.healthcareitnews.com/news/clair-health-raises-116m-womens-hormone-monitoring-wearable-and-more-funding-news",
+          "snippet": "Person standing on a city street\n\nPhoto: filadendron/Getty Images\n\nClair Health,...",
+          "index": 8
+        },
+        {
+          "title": "Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027 - Newsweek",
+          "link": "https://www.newsweek.com/microsoft-ai-chief-warns-of-alien-intelligence-by-end-of-2027-12894069",
+          "snippet": "Microsoft AI CEO Mustafa Suleyman has predicted that AI will be more capable tha...",
+          "index": 9
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027 | TechCrunch",
+          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+          "snippet": "# Enterprise AI: Is it worth the cost?\nBusinesses are beginning to question whet...",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
