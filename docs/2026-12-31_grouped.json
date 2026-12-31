@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-31",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "AI政府承包领域并购升温",
+          "link": "https://www.govconwire.com/articles/ai-mergers-acquisitions-government-contracting",
+          "snippet": "并购正为政府承包商提供规模、AI能力与市场准入，推动国防及公共服务智能化整合。",
+          "index": 1
+        },
+        {
+          "title": "OpenAI会在2026年底前IPO吗？预测概率仅0.1%",
+          "link": "https://fundingpredicts.com/market/will-openai-ipo-by-december-31-2026",
+          "snippet": "预测市场合约价格显示，OpenAI在2026年底前IPO的概率仅约0.1%，投资者更押注其保持私有化融资。",
+          "index": 2
+        },
+        {
+          "title": "AI与生物科技助推M&A热潮，十亿美元级初创收购激增",
+          "link": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data",
+          "snippet": "AI和生物科技推动并购创新高，十亿美元级初创收购激增，SpaceX等巨头继续刷新纪录。",
+          "index": 3
+        },
+        {
+          "title": "具身智能行业老股出售｜Moonshot AI Pre-IPO老股收购｜资本信息留言板第185期",
+          "link": "https://eu.36kr.com/en/p/3929011297746054",
+          "snippet": "资本信息留言板关注具身智能与Moonshot AI Pre-IPO老股转让，基金LP份额交易活跃。",
+          "index": 4
+        },
+        {
+          "title": "OpenAI 2026年底估值几何？——Decrypt",
+          "link": "https://decrypt.co/predict/openai-s-valuation-end-of-december-2026--prydb",
+          "snippet": "预测市场讨论OpenAI 2026年底估值，流通股数量将依据场外交易或行权情况确定。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "科技巨头CEO将于2月就AI问题在众议院作证",
+          "link": "https://abcnews.com/Business/big-tech-ceos-testify-house-february-artificial-intelligence/story?id=139258227",
+          "snippet": "大型科技公司CEO定于2月赴美国众议院，就人工智能监管、市场竞争及社会影响等议题接受国会质询。",
+          "index": 6
+        },
+        {
+          "title": "英伟达获批15亿新台币办公楼开发项目",
+          "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870360",
+          "snippet": "英伟达获准在台湾投资15亿新台币建设办公楼，同时当局还批准了其他八项外商投资计划。",
+          "index": 7
+        },
+        {
+          "title": "ABC《本周》12-27-26访谈实录：Geoffrey Hinton等嘉宾",
+          "link": "https://abcnews.com/Politics/week-transcript-12-27-26-geoffrey-hinton-sen/story?id=139074509",
+          "snippet": "该期节目邀请图灵奖得主Geoffrey Hinton等嘉宾，讨论AI安全、环境与社会等重大议题。",
+          "index": 8
+        },
+        {
+          "title": "Parallel｜面向AI Agent的网络搜索与研究API",
+          "link": "https://parallel.ai",
+          "snippet": "Parallel提供专为AI规模构建的网络搜索与研究API，助力AI Agent获取更优质、实时的信息。",
+          "index": 9
+        },
+        {
+          "title": "印度科技行业：AI必须兑现的五个证明点",
+          "link": "https://shattered.io/india-tech-sector-2027-ai-measurable-business-outcomes-three-leaders-dec-30",
+          "snippet": "微软Rajiv Kumar指出，印度AI需从试点走向大规模应用，文章列出五个关键验证点。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

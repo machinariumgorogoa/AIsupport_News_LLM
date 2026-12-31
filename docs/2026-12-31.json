@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "AI政府承包领域并购升温",
+      "link": "https://www.govconwire.com/articles/ai-mergers-acquisitions-government-contracting",
+      "snippet": "并购正为政府承包商提供规模、AI能力与市场准入，推动国防及公共服务智能化整合。",
+      "raw_snippet": "Mergers and acquisitions are providing government contractors and technology companies with opportunities to expand their artificial intelligence capabilities, acquire specialized technical expertise and broaden their customer relationships across the federal market.\n\n2027 Artificial Intelligence Summit tile ad. The GovCon event will explore federal AI innovation and technology opportunities. [...] Recent GovCon M&A activity includes acquisitions of AI software developers, government contracting technology platforms, data analytics providers and defense technology companies. While artificial intelligence is a primary focus of some transactions, it is also one component of broader business combinations involving cloud computing, digital modernization, intelligence processing and mission software. [...] \n# Which Broader Defense Technology Deals Include AI Capabilities?\nPrivate equity investment is another factor in the consolidation of federal technology providers. In August, Veritas Capital’s Vantage Fund agreed to acquire Steampunk and combine the company with portfolio company MetroStar Systems. The planned combination brings together MetroStar’s artificial intelligence and digital transformation expertise with Steampunk’s user-centered delivery approach, known as Design Intelligence.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "OpenAI会在2026年底前IPO吗？预测概率仅0.1%",
+      "link": "https://fundingpredicts.com/market/will-openai-ipo-by-december-31-2026",
+      "snippet": "预测市场合约价格显示，OpenAI在2026年底前IPO的概率仅约0.1%，投资者更押注其保持私有化融资。",
+      "raw_snippet": "Prices are quoted in cents on the dollar. A contract at 62¢ pays $1 if the outcome happens and $0 if it does not, so the price reads directly as a probability — 62¢ implies roughly a 62% chance. The gap between your own estimate and the market's is the entire edge. [...] This market will resolve to \"Yes\" if OpenAI completes an Initial Public Offering (IPO) by the listed date, 11:59 PM ET, as confirmed by official company announcements and credible news sources. Otherwise, this market will resolve to \"No\".\n\nThe IPO refers to the first sale of stock by the listed company to the public on any recognized stock exchange.\n\nIf OpenAI is acquired by another company that is already public, this market will immediately resolve to \"No.\" [...] Deal markets price the one thing an equity chart cannot: whether the transaction actually closes. Merger-arb desks have traded this spread for decades — a prediction market exposes the same probability without the borrow, financing or deal-break tail.\n\nStart from your own probability, not from the price. Write down what you think the odds are before you look at the book; if your number and the market's are within a few points of each other, there is no trade worth the spread.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "AI与生物科技助推M&A热潮，十亿美元级初创收购激增",
+      "link": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data",
+      "snippet": "AI和生物科技推动并购创新高，十亿美元级初创收购激增，SpaceX等巨头继续刷新纪录。",
+      "raw_snippet": "And we just keep breaking records. SpaceX, fresh off its record-breaking IPO, formalized plans in June to purchase Anysphere, the startup behind the popular AI coding tool Cursor, for $60 billion in an all-stock transaction. The deal marked one of the largest acquisitions of a venture-backed startup in recent years and the biggest so far in 2026. [...] \n# Active acquirers\nEnterprise software giant Salesforce 1 agreed to pay a combined $6.3 billion for AI customer service platform Fin ($3.6 billion) and contact center AI startup Cresta ($2.7 billion). Ride-hailing giant Uber acquired corporate catering marketplace ezCater for $2.3 billion and luxury chauffeur service Blacklane for $1.1 billion, for a combined $3.4 billion. [...] \n# Related reading:\n## Related Crunchbase query:\n\n- Crunchbase Predicts: What Startup Buyers Will Look For In 2027\n- Acquirers Are Snapping Up Boom-Era Startups That Haven’t Raised Funding In Years\n- Crunchbase Data Shows AI’s Most Active Startups Are Becoming Serial Acquirers\nIllustration: Dom Guzman\n\nStay up to date with recent funding rounds, acquisitions, and more with the Crunchbase Daily.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "具身智能行业老股出售｜Moonshot AI Pre-IPO老股收购｜资本信息留言板第185期",
+      "link": "https://eu.36kr.com/en/p/3929011297746054",
+      "snippet": "资本信息留言板关注具身智能与Moonshot AI Pre-IPO老股转让，基金LP份额交易活跃。",
+      "raw_snippet": "# 9. Transfer of LP stakes in funds holding shares of Moonshot AI (expected valuation of over USD 500 billion)\nTransaction Method: Entry structure required, with management fees and carry\n\nContact: zcjy@36kr.com\n\n## 10. Transfer of LP stakes in funds holding shares of Shenzhen Fastprint Circuit Tech (expected valuation to be negotiated in person)\n\nSeller Nature: Direct seller\n\nTransaction Price: Expected valuation to be negotiated in person\n\nAsset Size: Approximately HKD 50 million or equivalent USD stakes\n\nTransaction Method: LP stakes, with management fees and carry\n\nContact: zcjy@36kr.com [...] \n# 2. Transfer of LP stakes in the special fund of Zongmu Tech, a leading enterprise in intelligent driving [...] \nAsset Introduction: The company has a domestically leading 200mm semiconductor silicon wafer production base in terms of technology and scale, as well as an industry-advanced fully automated intelligent production line for 300mm semiconductor silicon wafers, and has become one of the leading enterprises in the production and sales of large-size silicon wafers in mainland China.\n\nTransaction Price: Expected valuation to be negotiated in person\n\nAsset Size: Approximately RMB 15 million stakes",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "OpenAI 2026年底估值几何？——Decrypt",
+      "link": "https://decrypt.co/predict/openai-s-valuation-end-of-december-2026--prydb",
+      "snippet": "预测市场讨论OpenAI 2026年底估值，流通股数量将依据场外交易或行权情况确定。",
+      "raw_snippet": "The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).\n\nIf the listed company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies. [...] If the listed company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity prior to the end of the period, only NPM valuations and applicable public market capitalizations achieved prior to completion of the transaction will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution. [...] The resolution source for this market is NPM data published here:. The resolution source for any period following an IPO, direct listing, or relevant corporate action, will be official exchange trading data and publicly reported share counts.\n\nRevisions to previously published NPM data made after their initial release will not be considered, unless made to correct clearly erroneous data.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "科技巨头CEO将于2月就AI问题在众议院作证",
+      "link": "https://abcnews.com/Business/big-tech-ceos-testify-house-february-artificial-intelligence/story?id=139258227",
+      "snippet": "大型科技公司CEO定于2月赴美国众议院，就人工智能监管、市场竞争及社会影响等议题接受国会质询。",
+      "raw_snippet": "# Big Tech CEOs will testify before House in February on artificial intelligence\nThe hearing will feature testimony from OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, Meta CEO Mark Zuckerberg, SpaceX CEO Elon Musk and Google parent company Alphabet CEO Sundar Pichai, according to an announcement issued Tuesday by the incoming Democratic members of the House Committee on Energy and Commerce. [...] Control of Congress will soon pass to Democrats, many of whom criticized the potential negative impacts from AI. The next session of Congress begins on Jan. 3, just weeks before the hearing on AI, slated for Feb. 9.\n\nImage 3\n\nSam Altman, Co-Founder and Chief Executive Officer, OpenAI, testifies before a Senate Committee on Commerce, Science, and Transportation hearing on Capitol Hill in Washington, May 8, 2025.\n\nJose Luis Magana/AP [...] \n## Popular Reads\nIn response to Amodei's blog post in September, Demis Hassabis, co-founder and chair of AI lab Google DeepMind, said on X at the time, \"Dario's essay points towards the right path forward. The details need working through, but the direction is correct for meeting this critical moment.\"\n\nImage 11\n\nCEO of Meta Platforms Mark Zuckerberg, center, attends a meeting on artificial intelligencein the East Room of the White House on September 29, 2026 in Washington, DC.\n\nKevin Dietsch/Getty Images",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "英伟达获批15亿新台币办公楼开发项目",
+      "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870360",
+      "snippet": "英伟达获准在台湾投资15亿新台币建设办公楼，同时当局还批准了其他八项外商投资计划。",
+      "raw_snippet": "Also yesterday, the ministry said it had approved eight outbound investment applications worth about US $1.39 billion, including one by iPhone assembler and artificial intelligence (AI) server maker Hon Hai Precision Industry Co (鴻海精密) to inject US$188 million into its US subsidiary Foxconn Assembly Holding Corp. [...] TRADE LEVERAGE: Beijing was reportedly considering an outright ban on rare earth exports if US President Donald Trump signed a bill to tighten restrictions US President Donald Trump said on Thursday that he would sign legislation tightening restrictions on China’s access to advanced US artificial intelligence (AI) chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world’s two biggest economies. [...] In\n\nSUPPLY CHAINS: The Acer founder said he did not expect new US licensing rules to prompt Taiwanese server makers to shift production to the US or Europe Taiwan’s “silicon shield” would remain intact and its sovereignty unchanged, Acer Group (宏碁集團) founder Stan Shih (施振榮) said yesterday, after US President Donald Trump reportedly warned that a US bill to restrict exports of artificial intelligence (AI) chips could trigger World War III.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "ABC《本周》12-27-26访谈实录：Geoffrey Hinton等嘉宾",
+      "link": "https://abcnews.com/Politics/week-transcript-12-27-26-geoffrey-hinton-sen/story?id=139074509",
+      "snippet": "该期节目邀请图灵奖得主Geoffrey Hinton等嘉宾，讨论AI安全、环境与社会等重大议题。",
+      "raw_snippet": "# 'This Week' Transcript 12-27-26: Geoffrey Hinton, Sen. Bernie Sanders, Erin Brockovich & Nicole Perlroth\nANNOUNCER: \"This Week with George Stephanopoulos\" starts right now.\n\n(BEGIN VIDEOTAPE)\n\nGEORGE STEPHANOPOULOS, ABC \"THIS WEEK\" ANCHOR: The A.I. revolution.\n\nSAM ALTMAN, OPENAI CEO: We are now, like in the singularity, like this is the moment.\n\nELON MUSK, SPACEX CEO: I can't see any way to really stop this incredible momentum.\n\nSTEPHANOPOULOS: Dire warnings.\n\nUNIDENTIFIED MALE: Safety is not keeping pace with the power of A.I.\n\nUNIDENTIFIED MALE: This makes nuclear weapons look like nothing. [...] AMODEI: I think a lot of the time the human-to-human skills that I think not only are not going to go away but are going to be ascendant in the workplace in a world of artificial intelligence.\n\nJARVIS (voice-over): But perhaps one of the most consequential developments this year in A.I. came not from the technology itself, but stunning revelations about the man at the center of it -- news of Nvidia CEO Jensen Huang's affair with Alice Wong, an alleged Chinese spy. [...] HUANG: We have developed and deployed a new technology called Fleet Intelligence to help detect and prevent chip smuggling.\n\nJARVIS (voice-over): In the midst of it all, another A.I. giant, Anthropic, going public with the largest IPO in history.\n\nCEO Dario Amadei, \"Time Magazine's\" Person of the Year, simultaneously pushing the groundbreaking technology forward --",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "Parallel｜面向AI Agent的网络搜索与研究API",
+      "link": "https://parallel.ai",
+      "snippet": "Parallel提供专为AI规模构建的网络搜索与研究API，助力AI Agent获取更优质、实时的信息。",
+      "raw_snippet": "# Web search built for AI scale\n## Better answers start with better web search\nYour agent\nThe company closed a $40M Series B last week and has been hiring aggressively in enterprise sales since, a signal they're moving upmarket. The lead contact joined as VP of Product in January, previously led product at a direct competitor, and published a piece last week flagging retrieval quality as their biggest infrastructure gap.\n\nHigh confidence [...] \n## Pioneers of the agentic web are building with Parallel\n> “You cannot make mistakes in financial services. With Parallel, our banking customers run agents that complete complex KYB checks in minutes, not hours.”\n> \n> Maik Taro Wehmeyer, Co-Founder & CEO, Taktile [...] Image 100: Notion\n\n> ”Parallel provided us with a big upgrade in speed and index coverage. Combined with a 5x improvement in cost efficiency, it was an easy decision to build our agents with them.”\n> \n> Vikas Velagapudi  \n> Founder, Convoke\n\nImage 101: Convoke\n\n> ”You cannot make mistakes in financial services. With Parallel, our banking customers run agents that complete complex KYB checks in minutes, not hours.”\n> \n> Maik Taro Wehmeyer  \n> Co-Founder & CEO, Taktile\n\nImage 102: Taktile",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "印度科技行业：AI必须兑现的五个证明点",
+      "link": "https://shattered.io/india-tech-sector-2027-ai-measurable-business-outcomes-three-leaders-dec-30",
+      "snippet": "微软Rajiv Kumar指出，印度AI需从试点走向大规模应用，文章列出五个关键验证点。",
+      "raw_snippet": "# Microsoft’s Rajiv Kumar: from pilots to large-scale use\nRajiv Kumar of Microsoft argued that specialized models and stronger reasoning can help take AI from pilots to large-scale use. The pilot-to-scale gap is the oldest problem in enterprise software, and AI has not escaped it. A demo that impresses a steering committee often fails when it meets messy data, long approval chains and users who never asked for it. [...] \n# Salesforce South Asia’s Arundhati Bhattacharya: business value at scale\nArundhati Bhattacharya, President and CEO of Salesforce South Asia, said the AI conversation was shifting from adoption and maturity toward delivering business value at scale. The sentence works as a compact history of the past few years. First came the question of whether to adopt. Then came the question of how mature an organization’s AI practice was. Now comes the question of what the business gets. [...] \n# Expectations, not results: the caveat that matters\n| Source | Role | What was said | Still unconfirmed |\n|---|---|---|---|\n| Rajiv Kumar | Microsoft | Specialized models and stronger reasoning can move AI from pilots to large-scale use | Model names and performance figures |\n| Arundhati Bhattacharya | President and CEO, Salesforce South Asia | AI conversation shifting from adoption and maturity toward business value at scale | Any quantified result |",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
