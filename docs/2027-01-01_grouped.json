@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-01",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "The Future of Business Valuation in the AI Era | CLA",
+          "link": "https://www.claemirates.com/blogs/future-of-valuation-ai-era",
+          "snippet": "# The Future of Valuation in the AI Era\n## Introduction\nToday, Artificial Intell...",
+          "index": 1
+        },
+        {
+          "title": "Embodied Intelligence Industry Old Equity Shares for Sale | Moonshot AI Pre-IPO Old Equity Shares Acquisition | Capital Information Message Board Issue 185",
+          "link": "https://eu.36kr.com/en/p/3929011297746054",
+          "snippet": "# 9. Transfer of LP stakes in funds holding shares of Moonshot AI (expected valu...",
+          "index": 2
+        },
+        {
+          "title": "A 2027 Look Ahead for Global Health | Think Global Health",
+          "link": "https://www.thinkglobalhealth.org/article/a-2027-look-ahead-for-global-health",
+          "snippet": "Change is the only constant in global health, and 2027 is certain to follow that...",
+          "index": 3
+        },
+        {
+          "title": "a16z generative ai - Albizu University",
+          "link": "https://www.albizu.edu/bez-rubriki/a16z-generative-ai",
+          "snippet": "# Story Partners with Stability AI to Empower Open-Source Innovation for Creator...",
+          "index": 4
+        },
+        {
+          "title": "Menos AI: funding rounds | Fuel Intelligence",
+          "link": "https://www.fuel.ventures/companies/menos-ai",
+          "snippet": "Menos AI: 2 funding rounds totalling $10m, based in San José. Latest in Sept 2026, led by Copper Sky Capital. Dates, amounts, investors and",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "Many of You Are Refounding Your Company in Early 2027. That’s Great. But You’re Very, Very Late. | SaaStrAI",
+          "link": "https://www.saastr.com/many-of-you-are-refounding-your-company-in-early-2027-thats-great-but-youre-very-very-late",
+          "snippet": "In the past 60 days, more founders and CEOs have said they’re “refounding” their...",
+          "index": 6
+        },
+        {
+          "title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
+          "link": "https://www.spokesman.com/stories/2026/dec/31/artificial-intelligence-trailblazer-says-ai-must-b",
+          "snippet": "# Artificial Intelligence trailblazer says AI must be stopped from earning money...",
+          "index": 7
+        },
+        {
+          "title": "2026 was the year that AI became impossible to ignore - OPB",
+          "link": "https://www.opb.org/article/2026/12/31/2026-was-the-year-that-ai-became-impossible-to-ignore",
+          "snippet": "Meta CEO Mark Zuckerberg holds his phone and speaks to an AI agent during the Me...",
+          "index": 8
+        },
+        {
+          "title": "Parallel | Web Search and Research APIs for AI Agents",
+          "link": "https://parallel.ai",
+          "snippet": "# Web search built for AI scale\n## Better answers start with better web search\nY...",
+          "index": 9
+        },
+        {
+          "title": "SB 11: Transparency in Frontier Artificial Intelligence Act: frontier artificial intelligence developers: moratorium: research and development tax credits. | Digital Democracy",
+          "link": "https://calmatters.digitaldemocracy.org/bills/ca_202720280sb11",
+          "snippet": "(e)(1)A violation of this section shall be subject to a civil penalty of up to o...",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}
