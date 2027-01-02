@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-02",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "categories": [
+    {
+      "name": "融资速报",
+      "items": [
+        {
+          "title": "Manifold AI完成4500万美元A1轮融资，估值超10亿美元",
+          "link": "https://aifundingtracker.com/manifold-ai-raises-about-45-million-in-a-series-a1-at-a-valuation-above-1-billion",
+          "snippet": "人工智能初创企业Manifold AI完成约3亿元人民币、折合4500万美元的A1轮融资，估值突破10亿美元。",
+          "index": 1
+        },
+        {
+          "title": "OpenAI预计2027年算力成本900亿美元，IPO压力加剧",
+          "link": "https://custommapposter.com/article/openai-90b-compute-costs-ipo-push-cash-burn-explained/16443",
+          "snippet": "OpenAI到2027年算力支出或达900亿美元，巨额现金消耗正加速其IPO计划。",
+          "index": 2
+        },
+        {
+          "title": "xAI以约800亿美元收购X（原Twitter）",
+          "link": "https://www.c-sharpcorner.com/news/xai-acquires-x-in-80-billion-deal",
+          "snippet": "xAI以约800亿美元收购社交平台X，意在整合AI技术与海量用户数据资源。",
+          "index": 3
+        },
+        {
+          "title": "报道称DeepSeek拟在沪IPO，目标估值2500亿美元",
+          "link": "https://www.krugmaninsights.com/deals/ecm/deepseek-reportedly-targets-250bn-valuation-in-shanghai-ipo-2026",
+          "snippet": "中国AI初创企业DeepSeek据传计划在上海上市，目标估值约2500亿美元，以支持大模型研发与扩张。",
+          "index": 4
+        },
+        {
+          "title": "AI公司吸金占美国初创企业6185亿美元融资的80%",
+          "link": "https://insight.tmcnet.com/insight/ai-captures-80-of-record-6185b-in-us-startup-funding-f0ed1f",
+          "snippet": "美国初创企业融资总额创纪录达6185亿美元，约八成流向AI公司，资本高度集中于人工智能赛道。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "name": "行业动态-大模型",
+      "items": [
+        {
+          "title": "北洛根创业者创办两家AI公司",
+          "link": "https://www.hjnews.com/news/north-logan-founder-starts-two-ai-companies/article_6e7f31e2-4bda-4f92-afac-9b6d033f96e2.html",
+          "snippet": "美国犹他州北洛根一位创始人接连创立两家AI企业，布局人工智能解决方案，展现地方科技创业活力。",
+          "index": 6
+        },
+        {
+          "title": "前谷歌CEO施密特：智能竞赛是字面意义上的竞赛",
+          "link": "https://www.tiktok.com/@businessblurb/video/7725807054144687374",
+          "snippet": "埃里克·施密特表示，全球AI竞争已是真实的“智能竞赛”，算力与人才成为争夺核心资源。",
+          "index": 7
+        },
+        {
+          "title": "中国起草法案反制外国对AI企业的限制",
+          "link": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870474",
+          "snippet": "中国发布首部综合性人工智能法律草案，拟建立反制机制，应对外国对本国AI企业的歧视性限制措施。",
+          "index": 8
+        },
+        {
+          "title": "芯片出口带动韩国连续19个月出口增长",
+          "link": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870472",
+          "snippet": "AI需求拉动韩国半导体出口强劲，带动整体出口连续第19个月增长，显示全球芯片市场景气。",
+          "index": 9
+        },
+        {
+          "title": "甲骨文与博通拟向OpenAI押注157亿美元",
+          "link": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai",
+          "snippet": "甲骨文与博通为OpenAI安排157亿美元资金，押注AI基础设施，帮助其应对巨额算力开支与IPO压力。",
+          "index": 10
+        }
+      ]
+    }
+  ]
+}

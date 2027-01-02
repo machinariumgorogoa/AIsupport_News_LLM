@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-02",
+  "header": {
+    "title": "🤖 AI业界动态早报",
+    "subtitle": "machinariumAIsupport | 每日早8点自动推送"
+  },
+  "news": [
+    {
+      "title": "Manifold AI完成4500万美元A1轮融资，估值超10亿美元",
+      "link": "https://aifundingtracker.com/manifold-ai-raises-about-45-million-in-a-series-a1-at-a-valuation-above-1-billion",
+      "snippet": "人工智能初创企业Manifold AI完成约3亿元人民币、折合4500万美元的A1轮融资，估值突破10亿美元。",
+      "raw_snippet": "Manifold AI has raised more than 300 million yuan, about $45 million, in a Series A1 round. The Beijing company announced the deal on December 31, 2026, and said it is now valued above $1 billion.\n\nManifold AI builds world models, which let a robot predict the result of a move before making it. Total funding has passed 1 billion yuan, according to PEdaily. [...] \n# Manifold AI valuation: what the $1 billion figure means\nThe disclosure is new. An OFweek article published before the round said Manifold AI had never released a valuation, and that unicorn labels came from media reports.\n\nManifold AI funding: robotic arm beside details of a $45 million Series A1 and a valuation above $1 billion\n\nAt $1 billion, Manifold AI would sit far below the companies on this ranking of AI valuations. It would still be high for a company founded in 2025. [...] \n\n## Six rounds before the Series A1\n36Kr counted six rounds worth nearly 1 billion yuan in the company’s first year or so. The Series A1 would make seven on that count.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 1
+    },
+    {
+      "title": "OpenAI预计2027年算力成本900亿美元，IPO压力加剧",
+      "link": "https://custommapposter.com/article/openai-90b-compute-costs-ipo-push-cash-burn-explained/16443",
+      "snippet": "OpenAI到2027年算力支出或达900亿美元，巨额现金消耗正加速其IPO计划。",
+      "raw_snippet": "# The $90 Billion Reality Check: When AI Ambition Meets the Gravity of Cash\n## When Insiders Hesitate and Banks Tighten Up\nIf you take a step back and think about it, fundraising friction tells you more than press releases ever will. Seeking $20 billion at a $1.25 trillion valuation, landing $11 billion last month, and seeing some existing backers pass—while banks reportedly hesitate on a $5.2 billion credit line expansion—sends a unmistakable signal. In my view, even seasoned insiders and lenders who love AI are starting to price in execution risk. [...] What this really suggests is a subtle mood shift on Wall Street and in Silicon Valley. A $1.25 trillion valuation demands near-perfection, and when existing investors step back or lenders get cautious, it shows that capital is becoming more selective even for the most famous name in generative AI. That dynamic also explains why accelerating an IPO starts looking less like a victory lap and more like a strategic necessity to access public equity. [...] \n## Conclusion\nNone of this means artificial intelligence is a fad—far from it, the technology is reshaping work and software in real ways. Still, watching a company juggle $90 billion-plus compute estimates, slowing recent revenue growth, hesitant backers, and potential IPO acceleration leaves me wondering about the endgame. When the bill for the future arrives this early and this large, the real test is no longer who can build the smartest model—it is who can afford to keep the lights on.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 2
+    },
+    {
+      "title": "xAI以约800亿美元收购X（原Twitter）",
+      "link": "https://www.c-sharpcorner.com/news/xai-acquires-x-in-80-billion-deal",
+      "snippet": "xAI以约800亿美元收购社交平台X，意在整合AI技术与海量用户数据资源。",
+      "raw_snippet": "x\n\n### xAI Acquires X (formerly Twitter)\n\nxAI, the artificial intelligence company, has officially acquired X, which was formerly known as Twitter. This marks a significant shift as both companies combine their resources and technologies.\n\n> Good job, guys ?? \n> \n> March 29, 2025 [...] \n\n# Transaction Valuation\nThe deal, announced by Elon Musk, values the two companies at a combined total of $80 billion. The agreement was made through an all-stock exchange, which means no cash was exchanged, only stock shares.\n\n### Valuation Breakdown\n\nAfter accounting for debts, the value of xAI is set at $80 billion, while X (formerly Twitter) is valued at $33 billion. This difference in valuation reflects the financial health and contributions of each company. [...] \n\n# Strategic Integration of AI Technology\nThe acquisition is seen as a strategic move to enhance X’s platform by integrating XAI’s advanced artificial intelligence technologies. This will likely improve the user experience and bring innovative AI features to X.\n\n### Elon Musk's Continued Leadership\n\nElon Musk will continue as the CEO of X after the acquisition. This ensures continuity in leadership and vision for the future of the platform, even with the change in ownership.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 3
+    },
+    {
+      "title": "报道称DeepSeek拟在沪IPO，目标估值2500亿美元",
+      "link": "https://www.krugmaninsights.com/deals/ecm/deepseek-reportedly-targets-250bn-valuation-in-shanghai-ipo-2026",
+      "snippet": "中国AI初创企业DeepSeek据传计划在上海上市，目标估值约2500亿美元，以支持大模型研发与扩张。",
+      "raw_snippet": "Deal details for DeepSeek reportedly targets $250bn valuation in Shanghai IPO\n\n# DeepSeek reportedly targets $250bn valuation in Shanghai IPO\n\nIn-Progress\n\n·\n\nECM\n\nIn-Progress\n\n·\n\nECM\n\n·\n\nTMT\n\n›\n\nArtificial Intelligence\n\n·\n\nChina\n\n·\n\nAPAC\n\nMemberMemberMember\n\nAnnounced Dec 10\n\nFirms involved\n\nCompletion Probability\n\n45%Low\n\n45%Low\n\nResearched by\n\nKrugman Research [...] \n\nThe Hangzhou AI lab's models are used by developers to build chatbots and software that can reason through difficult tasks. DeepSeek is reportedly targeting a\n\n$250bnequity valuation for an initial public offering on Shanghai's STAR Market, [...] \n## Firms involved\nHangzhou Chengli Enterprise Management Consulting Partnership (Limited Partnership)Private investment holding partnership\n\nNational Artificial Intelligence Industry Investment Fund Partnership (Limited Partnership)July private shareholder\n\nContemporary Amperex TechnologyReported June private investor\n\n#### Other participants\n\nTianjin Lisi Mingtang Enterprise Management Consulting Partnership (Limited Partnership)General partner of Lisi Xingling private fund",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 4
+    },
+    {
+      "title": "AI公司吸金占美国初创企业6185亿美元融资的80%",
+      "link": "https://insight.tmcnet.com/insight/ai-captures-80-of-record-6185b-in-us-startup-funding-f0ed1f",
+      "snippet": "美国初创企业融资总额创纪录达6185亿美元，约八成流向AI公司，资本高度集中于人工智能赛道。",
+      "raw_snippet": "# Key Takeaways\nArtificial intelligence companies attracted four out of every five venture capital dollars invested in U.S. startups in 2026, driving annual funding to a record $618.5 billion and reshaping the distribution of private technology investment. [...] \n# Five Deals Dominated the First Quarter\nThe company announced on March 31, 2026 that it had closed a financing round with $122 billion in committed capital at an $852 billion post-money valuation. Amazon, Nvidia and SoftBank anchored the investment, with Microsoft and numerous institutional investors participating.\n\nThat single financing represented approximately 19.7% of the preliminary full-year U.S. venture investment total. [...] Anthropic separately announced a $30 billion Series G on February 12, 2026, led by GIC and Coatue, valuing the company at $380 billion after the investment.\n\nAnthropic Chief Financial Officer Krishna Rao described the company's commercial priorities in the announcement, saying, \"Claude is increasingly becoming critical to how businesses work,\" as he outlined demand from enterprise customers.",
+      "is_chinese": false,
+      "source_type": "funding",
+      "index": 5
+    },
+    {
+      "title": "北洛根创业者创办两家AI公司",
+      "link": "https://www.hjnews.com/news/north-logan-founder-starts-two-ai-companies/article_6e7f31e2-4bda-4f92-afac-9b6d033f96e2.html",
+      "snippet": "美国犹他州北洛根一位创始人接连创立两家AI企业，布局人工智能解决方案，展现地方科技创业活力。",
+      "raw_snippet": "# North Logan founder starts two AI companies\n HJ news\n\nNorth Logan entrepreneur Cody Johnson has started two artificial intelligence companies — one that answers business phone calls in his own voice and one that grades business decisions — and he says neither has a paying customer yet.\n\nJohnson, who is CEO and founder of both EchoCody AI and North Star Intel, said he built them alone and funded them himself.\n\n“I bootstrapped the whole thing,” he said. [...] EchoCody AI is the phone side. Its assistant answers calls around the clock in English, Spanish and Portuguese, using a voice built from Johnson’s own recording. He said the assistant tells callers at the start that it is an AI. It then finds out what the caller needs, qualifies the person using rules the business has approved, checks availability, books or routes the request and writes the record to the business’s customer management system. [...] His thinking on automation has appeared in print before. In a Sept. 17 LA Voice article on responsible AI use, Johnson said companies should set clear rules for what a system may do, when it should hand off to a person and who is accountable if something goes wrong, according to the article.\n\n“AI can scale operations, but it can also scale operational mistakes,” Johnson said in that article.\n\nJohnson said he has yet to prove either company, but he believes he is headed in the right direction.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 6
+    },
+    {
+      "title": "前谷歌CEO施密特：智能竞赛是字面意义上的竞赛",
+      "link": "https://www.tiktok.com/@businessblurb/video/7725807054144687374",
+      "snippet": "埃里克·施密特表示，全球AI竞争已是真实的“智能竞赛”，算力与人才成为争夺核心资源。",
+      "raw_snippet": "Former Google CEO, Eric Schmidt: The race for intelligence is literally the race for a millennium #ai #tech #future #usa #china.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 7
+    },
+    {
+      "title": "中国起草法案反制外国对AI企业的限制",
+      "link": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870474",
+      "snippet": "中国发布首部综合性人工智能法律草案，拟建立反制机制，应对外国对本国AI企业的歧视性限制措施。",
+      "raw_snippet": "China published a draft of its first comprehensive law governing artificial intelligence, pledging to keep the technology under human control and authorizing Beijing to hit back at “discriminatory” foreign restrictions that undermine the country’s interests. [...] China and the US have been locked in a race for AI supremacy, despite the technology’s potential risks. Just last month, US President Donald Trump said he would allow new restrictions on China’s access to artificial intelligence chips and equipment to make them to become law following unanimous passage of the measures in the US House and Senate. [...] SUPPLY CHAINS: The Acer founder said he did not expect new US licensing rules to prompt Taiwanese server makers to shift production to the US or Europe Taiwan’s “silicon shield” would remain intact and its sovereignty unchanged, Acer Group (宏碁集團) founder Stan Shih (施振榮) said yesterday, after US President Donald Trump reportedly warned that a US bill to restrict exports of artificial intelligence (AI) chips could trigger World War III.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 8
+    },
+    {
+      "title": "芯片出口带动韩国连续19个月出口增长",
+      "link": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870472",
+      "snippet": "AI需求拉动韩国半导体出口强劲，带动整体出口连续第19个月增长，显示全球芯片市场景气。",
+      "raw_snippet": "SUPPLY CHAINS: The Acer founder said he did not expect new US licensing rules to prompt Taiwanese server makers to shift production to the US or Europe Taiwan’s “silicon shield” would remain intact and its sovereignty unchanged, Acer Group (宏碁集團) founder Stan Shih (施振榮) said yesterday, after US President Donald Trump reportedly warned that a US bill to restrict exports of artificial intelligence (AI) chips could trigger World War III.",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 9
+    },
+    {
+      "title": "甲骨文与博通拟向OpenAI押注157亿美元",
+      "link": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai",
+      "snippet": "甲骨文与博通为OpenAI安排157亿美元资金，押注AI基础设施，帮助其应对巨额算力开支与IPO压力。",
+      "raw_snippet": "Oracle has spent the past year trying to convince investors that it can afford its place in the artificial intelligence boom.\n\nIts data centers cost a fortune, its cash is actually going out faster than it is coming in, and much of its future now depends on just one very well-known customer. Now, a new report suggests that help is coming from an unexpected direction, according to CNBC. [...] \n# Two filings tell the same story without naming names\nThat is an analyst’s view, not a confirmation, but it still aligns with what The Information was told.\n\nCEO of OpenAI Sam Altman is followed by reporters as he leaves the Rayburn House Office Building in Washington, DC.\n\nKevin Dietsch / Getty Images [...] \n# The loan gives Oracle time, not free money\nOracle is not required to use it, either. Its finance chief said the company does not even have to draw on the facility. That’s relevant for a business whose investors have developed a strong, nervous concern about every new commitment it makes.\n\nMore AI:\n- Palantir CEO Alex Karp sends strong warning to wealthy Americans\n- JPMorgan CEO Jamie Dimon sends timely advice to American workers\n- Wall Street veteran warns Anthropic stock investors about Nvidia",
+      "is_chinese": false,
+      "source_type": "people",
+      "index": 10
+    }
+  ]
+}
